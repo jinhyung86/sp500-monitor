@@ -1968,6 +1968,59 @@
       },
       "sec_at": 0,
       "yahoo_at": 1795813523.3612263
+    },
+    "CBRE": {
+      "data": {
+        "sector": "Real Estate",
+        "industry": "Real Estate Services",
+        "analyst_buy_count": 12,
+        "analyst_buy_pct": 92.3,
+        "analyst_total": 13,
+        "pe": 29.526766,
+        "price_target_usd": 170.25,
+        "revenue_usd": 40550000000.0,
+        "operating_income_usd": 1294000000.0,
+        "net_income_usd": 1157000000.0,
+        "statement_period": "2025-12-31",
+        "financial_source": "Yahoo Finance annual income statement (unofficial)",
+        "estimated_revenue_usd": 51786356020.0,
+        "estimate_period": "+1y",
+        "estimate_source": "Yahoo Finance analyst revenue estimates (unofficial)",
+        "estimated_net_income_usd": 2560906149.11892,
+        "estimated_net_income_method": "EPS consensus x current shares (approximation)",
+        "analyst_count_source": "Yahoo Finance recommendation trend (unofficial)",
+        "analyst_consensus": "Buy",
+        "market_source": "Yahoo Finance (unofficial)",
+        "source": "SEC EDGAR / Yahoo Finance"
+      },
+      "sec_at": 0,
+      "yahoo_at": 1796072719.0939744
+    },
+    "GILD": {
+      "data": {
+        "sector": "Healthcare",
+        "industry": "Drug Manufacturers - General",
+        "analyst_buy_count": 23,
+        "analyst_buy_pct": 79.3,
+        "analyst_total": 29,
+        "price_target_usd": 175.92308,
+        "revenue_usd": 29442000000.0,
+        "operating_income_usd": 11701000000.0,
+        "net_income_usd": 8510000000.0,
+        "statement_period": "2025-12-31",
+        "financial_source": "Yahoo Finance annual income statement (unofficial)",
+        "estimated_revenue_usd": 33567465500.0,
+        "estimate_period": "+1y",
+        "estimate_source": "Yahoo Finance analyst revenue estimates (unofficial)",
+        "estimated_net_income_usd": 12555588091.32394,
+        "estimated_net_income_method": "EPS consensus x current shares (approximation)",
+        "analyst_count_source": "Yahoo Finance recommendation trend (unofficial)",
+        "analyst_consensus": "Buy",
+        "market_source": "Yahoo Finance (unofficial)",
+        "source": "SEC EDGAR / Yahoo Finance"
+      },
+      "sec_at": 0,
+      "yahoo_at": 1796072719.0939744
     }
   }
 }
