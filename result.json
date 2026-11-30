@@ -1,13 +1,13 @@
 {
   "run": {
-    "started_utc": "2026-11-30T15:05:23+00:00",
-    "finished_utc": "2026-11-30T15:05:27+00:00",
-    "started_kst": "2026-12-01T00:05:23+09:00",
-    "finished_kst": "2026-12-01T00:05:27+09:00",
-    "started_et": "2026-11-30T10:05:23-05:00",
+    "started_utc": "2026-11-30T16:05:22+00:00",
+    "finished_utc": "2026-11-30T16:05:24+00:00",
+    "started_kst": "2026-12-01T01:05:22+09:00",
+    "finished_kst": "2026-12-01T01:05:24+09:00",
+    "started_et": "2026-11-30T11:05:22-05:00",
     "mode": "intraday_delayed_sip",
     "market_open_estimate": true,
-    "historical_data_end_utc": "2026-11-30T14:49:23+00:00"
+    "historical_data_end_utc": "2026-11-30T15:49:22+00:00"
   },
   "sources": {
     "constituents": "wikipedia",
@@ -109,8 +109,8 @@
       "10d": 0,
       "20d": 0
     },
-    "candidate_price_breakouts": 2,
-    "candidate_volume_validations": 2,
+    "candidate_price_breakouts": 1,
+    "candidate_volume_validations": 1,
     "data_shortage_count": 2,
     "data_shortage_symbols": [
       "HONA",
@@ -121,7 +121,7 @@
     "http_requests": {
       "daily": 14,
       "snapshots": 7,
-      "intraday_5m": 4
+      "intraday_5m": 2
     }
   },
   "confirmed_signals": [],
@@ -2646,7 +2646,7 @@
       "analyst_buy_count": 9,
       "analyst_buy_pct": 36.0,
       "analyst_total": 25,
-      "pe": 13.295128,
+      "pe": 13.246057,
       "price_target_usd": 375.6087,
       "revenue_usd": 60071000000.0,
       "net_income_usd": 10310000000.0,
