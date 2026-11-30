@@ -2021,6 +2021,87 @@
       },
       "sec_at": 0,
       "yahoo_at": 1796072719.0939744
+    },
+    "AWK": {
+      "data": {
+        "sector": "Utilities",
+        "industry": "Utilities - Regulated Water",
+        "analyst_buy_count": 2,
+        "analyst_buy_pct": 16.7,
+        "analyst_total": 12,
+        "pe": 26.253012,
+        "price_target_usd": 141.4,
+        "revenue_usd": 5140000000.0,
+        "operating_income_usd": 1879000000.0,
+        "net_income_usd": 1111000000.0,
+        "statement_period": "2025-12-31",
+        "financial_source": "Yahoo Finance annual income statement (unofficial)",
+        "estimated_revenue_usd": 5819803800.0,
+        "estimate_period": "+1y",
+        "estimate_source": "Yahoo Finance analyst revenue estimates (unofficial)",
+        "estimated_net_income_usd": 1313593000.9475,
+        "estimated_net_income_method": "EPS consensus x current shares (approximation)",
+        "analyst_count_source": "Yahoo Finance recommendation trend (unofficial)",
+        "analyst_consensus": "Hold",
+        "market_source": "Yahoo Finance (unofficial)",
+        "source": "SEC EDGAR / Yahoo Finance"
+      },
+      "sec_at": 0,
+      "yahoo_at": 1796076327.1658802
+    },
+    "HON": {
+      "data": {
+        "sector": "Industrials",
+        "industry": "Conglomerates",
+        "analyst_buy_count": 14,
+        "analyst_buy_pct": 58.3,
+        "analyst_total": 24,
+        "pe": 11.147044,
+        "price_target_usd": 253.86957,
+        "revenue_usd": 37442000000.0,
+        "operating_income_usd": 6567000000.0,
+        "net_income_usd": 4729000000.0,
+        "statement_period": "2025-12-31",
+        "financial_source": "Yahoo Finance annual income statement (unofficial)",
+        "estimated_revenue_usd": 20509140220.0,
+        "estimate_period": "+1y",
+        "estimate_source": "Yahoo Finance analyst revenue estimates (unofficial)",
+        "estimated_net_income_usd": 3134127995.45706,
+        "estimated_net_income_method": "EPS consensus x current shares (approximation)",
+        "analyst_count_source": "Yahoo Finance recommendation trend (unofficial)",
+        "analyst_consensus": "Buy",
+        "market_source": "Yahoo Finance (unofficial)",
+        "source": "SEC EDGAR / Yahoo Finance"
+      },
+      "sec_at": 0,
+      "yahoo_at": 1796076327.1658802
+    },
+    "LIN": {
+      "data": {
+        "sector": "Basic Materials",
+        "industry": "Specialty Chemicals",
+        "analyst_buy_count": 24,
+        "analyst_buy_pct": 80.0,
+        "analyst_total": 30,
+        "pe": 34.685417,
+        "price_target_usd": 557.2,
+        "revenue_usd": 33986000000.0,
+        "operating_income_usd": 9254000000.0,
+        "net_income_usd": 6898000000.0,
+        "statement_period": "2025-12-31",
+        "financial_source": "Yahoo Finance annual income statement (unofficial)",
+        "estimated_revenue_usd": 38402556590.0,
+        "estimate_period": "+1y",
+        "estimate_source": "Yahoo Finance analyst revenue estimates (unofficial)",
+        "estimated_net_income_usd": 8400080855.41471,
+        "estimated_net_income_method": "EPS consensus x current shares (approximation)",
+        "analyst_count_source": "Yahoo Finance recommendation trend (unofficial)",
+        "analyst_consensus": "Buy",
+        "market_source": "Yahoo Finance (unofficial)",
+        "source": "SEC EDGAR / Yahoo Finance"
+      },
+      "sec_at": 0,
+      "yahoo_at": 1796076327.1658802
     }
   }
 }
