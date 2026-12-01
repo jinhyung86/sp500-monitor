@@ -1,20 +1,20 @@
 {
   "run": {
-    "started_utc": "2026-12-01T14:05:23+00:00",
-    "finished_utc": "2026-12-01T14:05:24+00:00",
-    "started_kst": "2026-12-01T23:05:23+09:00",
-    "finished_kst": "2026-12-01T23:05:24+09:00",
-    "started_et": "2026-12-01T09:05:23-05:00",
-    "mode": "after_close_daily",
-    "market_open_estimate": false,
-    "historical_data_end_utc": "2026-12-01T13:49:23+00:00"
+    "started_utc": "2026-12-01T15:05:20+00:00",
+    "finished_utc": "2026-12-01T15:05:23+00:00",
+    "started_kst": "2026-12-02T00:05:20+09:00",
+    "finished_kst": "2026-12-02T00:05:23+09:00",
+    "started_et": "2026-12-01T10:05:20-05:00",
+    "mode": "intraday_delayed_sip",
+    "market_open_estimate": true,
+    "historical_data_end_utc": "2026-12-01T14:49:20+00:00"
   },
   "sources": {
     "constituents": "wikipedia",
     "constituent_warning": null,
     "market_data": "Alpaca Market Data",
     "historical_feed": "sip",
-    "snapshot_feed": null,
+    "snapshot_feed": "delayed_sip",
     "adjustment": "split"
   },
   "criteria": {
@@ -77,7 +77,7 @@
     "unique_requested_count": 503,
     "breakout_calc_complete": {
       "21": 503,
-      "42": 502,
+      "42": 503,
       "63": 502,
       "126": 501
     },
@@ -109,8 +109,8 @@
       "10d": 0,
       "20d": 0
     },
-    "candidate_price_breakouts": 0,
-    "candidate_volume_validations": 0,
+    "candidate_price_breakouts": 3,
+    "candidate_volume_validations": 3,
     "data_shortage_count": 2,
     "data_shortage_symbols": [
       "HONA",
@@ -120,8 +120,8 @@
     "unrequested_symbols": [],
     "http_requests": {
       "daily": 14,
-      "snapshots": 0,
-      "intraday_5m": 0
+      "snapshots": 7,
+      "intraday_5m": 6
     }
   },
   "confirmed_signals": [],
@@ -344,11 +344,11 @@
   "failures": [
     {
       "symbol": "HONA",
-      "reason": "daily bars insufficient: 117 (need 127 for 126-day scan)"
+      "reason": "daily bars insufficient: 117 (need 126 for 126-day scan)"
     },
     {
       "symbol": "VYLR",
-      "reason": "daily bars insufficient: 42 (need 127 for 126-day scan)"
+      "reason": "daily bars insufficient: 42 (need 126 for 126-day scan)"
     }
   ],
   "seen_signal_keys": [
