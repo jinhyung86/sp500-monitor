@@ -4,12 +4,7 @@
 ## 신규 상단 돌파 신호
 
 <table><thead><tr><th>종목</th><th>회사명<br>테마</th><th>점수<br>투자의견</th><th>가격(USD)<br>목표가(USD)</th><th>기술지표</th><th>거래량<br>실적(십억 USD)</th><th>추세<br>예상(십억 USD)</th><th>기간<br>실적기준일</th></tr></thead><tbody>
-<tr><td rowspan="2">TECH</td><td>바이오테크네</td><td>44.2점 · 상단돌파</td><td>72.99</td><td rowspan="2">상단 72.94</td><td>거래량 1.83x</td><td>-</td><td>63일</td></tr>
-<tr><td>바이오</td><td>Hold · 매수 0/13 · 매수비율 0.0%</td><td>70.50 · 여력 -3.4%</td><td>1.22B / 0.27B (+22.4%) / 0.18B (+15.0%)</td><td>1.40B (+14.9%) /  / 0.36B (+26.0%) · 순이익 근사치(EPS×주식수)</td><td>2026-06-30 </td></tr>
-<tr><td rowspan="2">TECH</td><td>바이오테크네</td><td>40.9점 · 상단돌파</td><td>72.99</td><td rowspan="2">상단 72.94</td><td>거래량 1.83x</td><td>-</td><td>42일</td></tr>
-<tr><td>바이오</td><td>Hold · 매수 0/13 · 매수비율 0.0%</td><td>70.50 · 여력 -3.4%</td><td>1.22B / 0.27B (+22.4%) / 0.18B (+15.0%)</td><td>1.40B (+14.9%) /  / 0.36B (+26.0%) · 순이익 근사치(EPS×주식수)</td><td>2026-06-30 </td></tr>
-<tr><td rowspan="2">TECH</td><td>바이오테크네</td><td>37.5점 · 상단돌파</td><td>72.99</td><td rowspan="2">상단 72.94</td><td>거래량 1.83x</td><td>-</td><td>21일</td></tr>
-<tr><td>바이오</td><td>Hold · 매수 0/13 · 매수비율 0.0%</td><td>70.50 · 여력 -3.4%</td><td>1.22B / 0.27B (+22.4%) / 0.18B (+15.0%)</td><td>1.40B (+14.9%) /  / 0.36B (+26.0%) · 순이익 근사치(EPS×주식수)</td><td>2026-06-30 </td></tr>
+<tr><td colspan="8">없음</td></tr>
 </tbody></table>
 
 ## 박스권 하단 후보
@@ -21,7 +16,7 @@
 ## 박스권 상단 감시 후보 (85점 이상)
 
 <table><thead><tr><th>종목</th><th>회사명<br>테마</th><th>점수<br>투자의견</th><th>가격(USD)<br>목표가(USD)</th><th>기술지표</th><th>거래량<br>실적(십억 USD)</th><th>추세<br>예상(십억 USD)</th><th>기간<br>실적기준일</th></tr></thead><tbody>
-<tr><td rowspan="2">VRSN</td><td>베리사인</td><td>100.0점 · A등급</td><td>327.87</td><td rowspan="2">위치 100.0% · 상단 327.88</td><td>거래량 1.36x</td><td>5일 3.35%</td><td>21일</td></tr>
+<tr><td rowspan="2">VRSN</td><td>베리사인</td><td>100.0점 · A등급</td><td>327.87</td><td rowspan="2">위치 100.0% · 상단 327.88</td><td>거래량 1.40x</td><td>5일 3.35%</td><td>21일</td></tr>
 <tr><td>인프라 소프트웨어</td><td>Buy · 매수 3/5 · 매수비율 60.0%</td><td>339.60 · 여력 3.6%</td><td>1.66B / 1.12B (+67.7%) / 0.83B (+49.8%)</td><td>1.94B (+17.2%) /  / 0.98B (+50.3%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
 <tr><td rowspan="2">TECH</td><td>바이오테크네</td><td>99.6점 · A등급</td><td>72.99</td><td rowspan="2">위치 98.9% · 상단 73.00</td><td>거래량 1.37x</td><td>5일 0.25%</td><td>63일</td></tr>
 <tr><td>바이오</td><td>Hold · 매수 0/13 · 매수비율 0.0%</td><td>70.50 · 여력 -3.4%</td><td>1.22B / 0.27B (+22.4%) / 0.18B (+15.0%)</td><td>1.40B (+14.9%) /  / 0.36B (+26.0%) · 순이익 근사치(EPS×주식수)</td><td>2026-06-30 </td></tr>
@@ -29,19 +24,19 @@
 <tr><td>유틸리티</td><td>Hold · 매수 0/9 · 매수비율 0.0%</td><td>15.00 · 여력 -0.3%</td><td>12.23B / 1.97B (+16.1%) / 0.91B (+7.4%)</td><td>13.44B (+9.9%) /  / 1.70B (+12.7%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
 <tr><td rowspan="2">TEL</td><td>TE Connectivity</td><td>95.6점 · B등급</td><td>221.15</td><td rowspan="2">위치 89.1% · 상단 223.93</td><td>거래량 1.16x</td><td>5일 5.96%</td><td>21일</td></tr>
 <tr><td>전자부품</td><td>Buy · 매수 13/19 · 매수비율 68.4%</td><td>258.37 · 여력 16.8%</td><td>19.89B / 4.14B (+20.8%) / 3.25B (+16.4%)</td><td>23.99B (+20.6%) /  / 4.34B (+18.1%) · 순이익 근사치(EPS×주식수)</td><td>2026-09-30 </td></tr>
-<tr><td rowspan="2">KMI</td><td>Kinder Morgan</td><td>93.2점 · C등급</td><td>32.82</td><td rowspan="2">위치 82.9% · 상단 33.44</td><td>거래량 1.25x</td><td>5일 5.60%</td><td>21일</td></tr>
+<tr><td rowspan="2">KMI</td><td>Kinder Morgan</td><td>93.2점 · C등급</td><td>32.82</td><td rowspan="2">위치 82.9% · 상단 33.44</td><td>거래량 1.28x</td><td>5일 5.60%</td><td>21일</td></tr>
 <tr><td>에너지</td><td>Buy · 매수 13/25 · 매수비율 52.0%</td><td>37.36 · 여력 13.8%</td><td>16.94B / 4.72B (+27.9%) / 3.06B (+18.0%)</td><td>18.52B (+9.4%) /  / 3.43B (+18.5%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
 <tr><td rowspan="2">INVH</td><td>Invitation Homes</td><td>92.5점 · C등급</td><td>27.62</td><td rowspan="2">위치 81.2% · 상단 28.05</td><td>거래량 1.12x</td><td>5일 1.40%</td><td>42일</td></tr>
 <tr><td>주거용 리츠</td><td>Buy · 매수 14/25 · 매수비율 56.0%</td><td>32.54 · 여력 17.8%</td><td>2.73B / 0.75B (+27.6%) / 0.59B (+21.5%)</td><td>2.98B (+9.2%) /  / 0.40B (+13.3%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
-<tr><td rowspan="2">TRGP</td><td>Targa Resources</td><td>90.8점 · C등급</td><td>300.56</td><td rowspan="2">위치 76.9% · 상단 312.38</td><td>거래량 1.36x</td><td>5일 6.14%</td><td>21일</td></tr>
+<tr><td rowspan="2">TRGP</td><td>Targa Resources</td><td>90.8점 · C등급</td><td>300.56</td><td rowspan="2">위치 76.9% · 상단 312.38</td><td>거래량 1.37x</td><td>5일 6.14%</td><td>21일</td></tr>
 <tr><td>에너지</td><td>Strong_buy · 매수 22/22 · 매수비율 100.0%</td><td>335.47 · 여력 11.6%</td><td>17.03B / 3.33B (+19.6%) / 1.92B (+11.3%)</td><td>23.53B (+38.2%) /  / 2.63B (+11.2%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
 <tr><td rowspan="2">FRT</td><td>Federal Realty Investment Trust</td><td>88.3점 · C등급</td><td>112.59</td><td rowspan="2">위치 70.8% · 상단 115.99</td><td>거래량 1.10x</td><td>5일 0.04%</td><td>42일</td></tr>
 <tr><td>리테일 리츠</td><td>Buy · 매수 13/19 · 매수비율 68.4%</td><td>127.00 · 여력 12.8%</td><td>1.28B / 0.46B (+35.9%) / 0.41B (+32.1%)</td><td>1.44B (+12.9%) /  / 0.27B (+18.9%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
 <tr><td rowspan="2">AWK</td><td>American Water Works</td><td>88.2점 · C등급</td><td>150.94</td><td rowspan="2">위치 70.5% · 상단 154.06</td><td>거래량 1.21x</td><td>5일 0.36%</td><td>21일</td></tr>
 <tr><td>유틸리티</td><td>Hold · 매수 2/12 · 매수비율 16.7%</td><td>141.40 · 여력 -6.3%</td><td>5.14B / 1.88B (+36.6%) / 1.11B (+21.6%)</td><td>5.82B (+13.2%) /  / 1.31B (+22.6%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
-<tr><td rowspan="2">WAT</td><td>Waters Corporation</td><td>88.1점 · C등급</td><td>469.71</td><td rowspan="2">위치 70.3% · 상단 483.33</td><td>거래량 1.19x</td><td>5일 1.63%</td><td>21일</td></tr>
+<tr><td rowspan="2">WAT</td><td>Waters Corporation</td><td>88.1점 · C등급</td><td>469.71</td><td rowspan="2">위치 70.3% · 상단 483.33</td><td>거래량 1.20x</td><td>5일 1.63%</td><td>21일</td></tr>
 <tr><td>진단·연구</td><td>Buy · 매수 18/24 · 매수비율 75.0%</td><td>505.46 · 여력 7.6%</td><td>3.17B / 0.80B (+25.4%) / 0.64B (+20.3%)</td><td>7.17B (+126.4%) /  / 1.62B (+22.6%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
-<tr><td rowspan="2">F</td><td>포드 모터</td><td>88.1점 · C등급</td><td>12.32</td><td rowspan="2">위치 70.2% · 상단 12.86</td><td>거래량 1.19x</td><td>5일 3.10%</td><td>42일</td></tr>
+<tr><td rowspan="2">F</td><td>포드 모터</td><td>88.1점 · C등급</td><td>12.32</td><td rowspan="2">위치 70.2% · 상단 12.86</td><td>거래량 1.21x</td><td>5일 3.10%</td><td>42일</td></tr>
 <tr><td>자동차 제조</td><td>Buy · 매수 9/21 · 매수비율 42.9%</td><td>14.96 · 여력 21.5%</td><td>187.27B / -9.17B (-4.9%) / -8.18B (-4.4%)</td><td>180.70B (-3.5%) /  / 7.32B (+4.0%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
 </tbody></table>
 
@@ -72,8 +67,8 @@
 - VYLR: daily bars insufficient: 43 (need 127 for 126-day scan)
 
 ## 실행 결과 요약
-- 실행 시작(KST): 2026-12-02T06:05:22+09:00
-- 실행 종료(KST): 2026-12-02T06:05:25+09:00
+- 실행 시작(KST): 2026-12-02T07:05:29+09:00
+- 실행 종료(KST): 2026-12-02T07:05:30+09:00
 - 모드: after_close_daily
 - 전체 대상: 503
 - 고유 요청: 503
