@@ -16,9 +16,9 @@
 ## 박스권 상단 감시 후보 (85점 이상)
 
 <table><thead><tr><th>종목</th><th>회사명<br>테마</th><th>점수<br>투자의견</th><th>가격(USD)<br>목표가(USD)</th><th>기술지표</th><th>거래량<br>실적(십억 USD)</th><th>추세<br>예상(십억 USD)</th><th>기간<br>실적기준일</th></tr></thead><tbody>
-<tr><td rowspan="2">VRSN</td><td>베리사인</td><td>100.0점 · A등급</td><td>327.87</td><td rowspan="2">위치 100.0% · 상단 327.88</td><td>거래량 1.41x</td><td>5일 3.35%</td><td>21일</td></tr>
+<tr><td rowspan="2">VRSN</td><td>베리사인</td><td>100.0점 · A등급</td><td>327.87</td><td rowspan="2">위치 100.0% · 상단 327.88</td><td>거래량 1.40x</td><td>5일 3.35%</td><td>21일</td></tr>
 <tr><td>인프라 소프트웨어</td><td>Buy · 매수 3/5 · 매수비율 60.0%</td><td>339.60 · 여력 3.6%</td><td>1.66B / 1.12B (+67.7%) / 0.83B (+49.8%)</td><td>1.94B (+17.2%) /  / 0.98B (+50.3%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
-<tr><td rowspan="2">TECH</td><td>바이오테크네</td><td>99.6점 · A등급</td><td>72.99</td><td rowspan="2">위치 98.9% · 상단 73.00</td><td>거래량 1.40x</td><td>5일 0.25%</td><td>63일</td></tr>
+<tr><td rowspan="2">TECH</td><td>바이오테크네</td><td>99.6점 · A등급</td><td>72.99</td><td rowspan="2">위치 98.9% · 상단 73.00</td><td>거래량 1.39x</td><td>5일 0.25%</td><td>63일</td></tr>
 <tr><td>바이오</td><td>Hold · 매수 0/13 · 매수비율 0.0%</td><td>70.50 · 여력 -3.4%</td><td>1.22B / 0.27B (+22.4%) / 0.18B (+15.0%)</td><td>1.40B (+14.9%) /  / 0.36B (+26.0%) · 순이익 근사치(EPS×주식수)</td><td>2026-06-30 </td></tr>
 <tr><td rowspan="2">AES</td><td>AES Corporation</td><td>99.2점 · A등급</td><td>15.04</td><td rowspan="2">위치 98.1% · 상단 15.05</td><td>거래량 1.36x</td><td>5일 0.13%</td><td>126일</td></tr>
 <tr><td>유틸리티</td><td>Hold · 매수 0/9 · 매수비율 0.0%</td><td>15.00 · 여력 -0.3%</td><td>12.23B / 1.97B (+16.1%) / 0.91B (+7.4%)</td><td>13.44B (+9.9%) /  / 1.70B (+12.7%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
@@ -67,8 +67,8 @@
 - VYLR: daily bars insufficient: 43 (need 127 for 126-day scan)
 
 ## 실행 결과 요약
-- 실행 시작(KST): 2026-12-02T17:05:23+09:00
-- 실행 종료(KST): 2026-12-02T17:05:26+09:00
+- 실행 시작(KST): 2026-12-02T18:05:22+09:00
+- 실행 종료(KST): 2026-12-02T18:05:23+09:00
 - 모드: after_close_daily
 - 전체 대상: 503
 - 고유 요청: 503
