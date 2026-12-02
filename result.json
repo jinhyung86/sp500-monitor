@@ -1,20 +1,20 @@
 {
   "run": {
-    "started_utc": "2026-12-02T14:05:21+00:00",
-    "finished_utc": "2026-12-02T14:05:23+00:00",
-    "started_kst": "2026-12-02T23:05:21+09:00",
-    "finished_kst": "2026-12-02T23:05:23+09:00",
-    "started_et": "2026-12-02T09:05:21-05:00",
-    "mode": "after_close_daily",
-    "market_open_estimate": false,
-    "historical_data_end_utc": "2026-12-02T13:49:21+00:00"
+    "started_utc": "2026-12-02T15:05:20+00:00",
+    "finished_utc": "2026-12-02T15:05:25+00:00",
+    "started_kst": "2026-12-03T00:05:20+09:00",
+    "finished_kst": "2026-12-03T00:05:25+09:00",
+    "started_et": "2026-12-02T10:05:20-05:00",
+    "mode": "intraday_delayed_sip",
+    "market_open_estimate": true,
+    "historical_data_end_utc": "2026-12-02T14:49:20+00:00"
   },
   "sources": {
     "constituents": "wikipedia",
     "constituent_warning": null,
     "market_data": "Alpaca Market Data",
     "historical_feed": "sip",
-    "snapshot_feed": null,
+    "snapshot_feed": "delayed_sip",
     "adjustment": "split"
   },
   "criteria": {
@@ -109,8 +109,8 @@
       "10d": 0,
       "20d": 0
     },
-    "candidate_price_breakouts": 0,
-    "candidate_volume_validations": 0,
+    "candidate_price_breakouts": 12,
+    "candidate_volume_validations": 12,
     "data_shortage_count": 2,
     "data_shortage_symbols": [
       "HONA",
@@ -120,79 +120,66 @@
     "unrequested_symbols": [],
     "http_requests": {
       "daily": 14,
-      "snapshots": 0,
-      "intraday_5m": 0
+      "snapshots": 7,
+      "intraday_5m": 22
     }
   },
   "confirmed_signals": [
     {
       "period": 21,
-      "box_high": 72.935,
-      "box_low": 72.59,
-      "box_width": 0.004752720760435203,
-      "first_close": 72.66,
-      "last_close": 72.88,
-      "first_last_move": 0.003027800715661888,
+      "box_high": 999.49,
+      "box_low": 887.04,
+      "box_width": 0.12676993145743154,
+      "first_close": 961.26,
+      "last_close": 977.83,
+      "first_last_move": 0.01723779206458187,
       "valid_box": true,
-      "breakout_date": "2026-12-01",
-      "close": 72.99,
-      "prev_close": 72.88,
-      "volume": 6611382.0,
-      "avg20_volume": 3486188.0,
-      "volume_ratio": 1.8964502201258222,
+      "price": 1008.17,
+      "prev_close": 977.83,
+      "symbol": "REGN",
+      "name": "Regeneron Pharmaceuticals",
+      "mode": "intraday",
+      "last_5m_time_et": "2026-12-02T09:45-05:00",
+      "current_cum_volume": 122847.0,
+      "prior_session_count": 20,
+      "same_time_avg_volume": 66067.65,
+      "volume_ratio": 1.8594122842268495,
       "confirmed": true,
       "strong": false,
-      "symbol": "TECH",
-      "name": "바이오테크네",
-      "mode": "after_close",
-      "signal_key": "TECH:21:72.9350:2026-12-01"
-    },
-    {
-      "period": 42,
-      "box_high": 72.935,
-      "box_low": 72.38,
-      "box_width": 0.007667864050842965,
-      "first_close": 72.4,
-      "last_close": 72.88,
-      "first_last_move": 0.006629834254143541,
-      "valid_box": true,
-      "breakout_date": "2026-12-01",
-      "close": 72.99,
-      "prev_close": 72.88,
-      "volume": 6611382.0,
-      "avg20_volume": 3486188.0,
-      "volume_ratio": 1.8964502201258222,
-      "confirmed": true,
-      "strong": false,
-      "symbol": "TECH",
-      "name": "바이오테크네",
-      "mode": "after_close",
-      "signal_key": "TECH:42:72.9350:2026-12-01"
-    },
-    {
-      "period": 63,
-      "box_high": 72.935,
-      "box_low": 72.08,
-      "box_width": 0.011861820199777995,
-      "first_close": 72.18,
-      "last_close": 72.88,
-      "first_last_move": 0.009697977279024439,
-      "valid_box": true,
-      "breakout_date": "2026-12-01",
-      "close": 72.99,
-      "prev_close": 72.88,
-      "volume": 6611382.0,
-      "avg20_volume": 3486188.0,
-      "volume_ratio": 1.8964502201258222,
-      "confirmed": true,
-      "strong": false,
-      "symbol": "TECH",
-      "name": "바이오테크네",
-      "mode": "after_close",
-      "signal_key": "TECH:63:72.9350:2026-12-01"
+      "signal_key": "REGN:21:999.4900:2026-12-02T09:45-05:00",
+      "quality_score": 50.7,
+      "sector": "Health Care",
+      "industry": "Biotechnology"
     }
   ],
-  "new_breakout_signals": [],
+  "new_breakout_signals": [
+    {
+      "period": 21,
+      "box_high": 999.49,
+      "box_low": 887.04,
+      "box_width": 0.12676993145743154,
+      "first_close": 961.26,
+      "last_close": 977.83,
+      "first_last_move": 0.01723779206458187,
+      "valid_box": true,
+      "price": 1008.17,
+      "prev_close": 977.83,
+      "symbol": "REGN",
+      "name": "Regeneron Pharmaceuticals",
+      "mode": "intraday",
+      "last_5m_time_et": "2026-12-02T09:45-05:00",
+      "current_cum_volume": 122847.0,
+      "prior_session_count": 20,
+      "same_time_avg_volume": 66067.65,
+      "volume_ratio": 1.8594122842268495,
+      "confirmed": true,
+      "strong": false,
+      "signal_key": "REGN:21:999.4900:2026-12-02T09:45-05:00",
+      "quality_score": 50.7,
+      "sector": "Health Care",
+      "industry": "Biotechnology"
+    }
+  ],
   "upper_box_watch_candidates": [
     {
       "period": 21,
@@ -457,11 +444,11 @@
   "failures": [
     {
       "symbol": "HONA",
-      "reason": "daily bars insufficient: 118 (need 127 for 126-day scan)"
+      "reason": "daily bars insufficient: 118 (need 126 for 126-day scan)"
     },
     {
       "symbol": "VYLR",
-      "reason": "daily bars insufficient: 43 (need 127 for 126-day scan)"
+      "reason": "daily bars insufficient: 43 (need 126 for 126-day scan)"
     }
   ],
   "seen_signal_keys": [
@@ -2256,6 +2243,7 @@
     "PYPL:42:57.9500:2026-11-02T13:45-05:00",
     "PYPL:42:57.9500:2026-11-02T14:45-05:00",
     "REG:42:76.9700:2026-11-05T09:45-05:00",
+    "REGN:21:999.4900:2026-12-02T09:45-05:00",
     "REGN:42:859.3400:2026-10-30",
     "REGN:42:859.3400:2026-10-30T09:45-04:00",
     "REGN:42:859.3400:2026-10-30T10:45-04:00",
@@ -2971,6 +2959,29 @@
       "market_source": "Yahoo Finance (unofficial)",
       "source": "SEC EDGAR / Yahoo Finance"
     },
+    "REGN": {
+      "sector": "Healthcare",
+      "industry": "Biotechnology",
+      "analyst_buy_count": 19,
+      "analyst_buy_pct": 67.9,
+      "analyst_total": 28,
+      "pe": 22.217285,
+      "price_target_usd": 993.7407,
+      "revenue_usd": 14342900000.0,
+      "operating_income_usd": 3702000000.0,
+      "net_income_usd": 4504900000.0,
+      "statement_period": "2025-12-31",
+      "financial_source": "Yahoo Finance annual income statement (unofficial)",
+      "estimated_revenue_usd": 20242469910.0,
+      "estimate_period": "+1y",
+      "estimate_source": "Yahoo Finance analyst revenue estimates (unofficial)",
+      "estimated_net_income_usd": 6311967512.91257,
+      "estimated_net_income_method": "EPS consensus x current shares (approximation)",
+      "analyst_count_source": "Yahoo Finance recommendation trend (unofficial)",
+      "analyst_consensus": "Buy",
+      "market_source": "Yahoo Finance (unofficial)",
+      "source": "SEC EDGAR / Yahoo Finance"
+    },
     "TECH": {
       "sector": "Healthcare",
       "industry": "Biotechnology",
@@ -3096,9 +3107,9 @@
     "missing_actuals": 0,
     "missing_forecasts": 0,
     "sec_companyfacts_requests_this_run": 0,
-    "yahoo_symbol_requests_this_run": 0,
+    "yahoo_symbol_requests_this_run": 1,
     "fmp_requests_this_run": 0,
-    "cache_stocks": 81,
+    "cache_stocks": 82,
     "errors": [
       "SEC ticker map: HTTPError"
     ]
