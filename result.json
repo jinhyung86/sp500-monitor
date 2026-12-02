@@ -1,13 +1,13 @@
 {
   "run": {
-    "started_utc": "2026-12-02T19:05:20+00:00",
-    "finished_utc": "2026-12-02T19:05:27+00:00",
-    "started_kst": "2026-12-03T04:05:20+09:00",
-    "finished_kst": "2026-12-03T04:05:27+09:00",
-    "started_et": "2026-12-02T14:05:20-05:00",
+    "started_utc": "2026-12-02T20:05:21+00:00",
+    "finished_utc": "2026-12-02T20:05:29+00:00",
+    "started_kst": "2026-12-03T05:05:21+09:00",
+    "finished_kst": "2026-12-03T05:05:29+09:00",
+    "started_et": "2026-12-02T15:05:21-05:00",
     "mode": "intraday_delayed_sip",
     "market_open_estimate": true,
-    "historical_data_end_utc": "2026-12-02T18:49:20+00:00"
+    "historical_data_end_utc": "2026-12-02T19:49:21+00:00"
   },
   "sources": {
     "constituents": "wikipedia",
@@ -109,8 +109,8 @@
       "10d": 0,
       "20d": 0
     },
-    "candidate_price_breakouts": 20,
-    "candidate_volume_validations": 17,
+    "candidate_price_breakouts": 23,
+    "candidate_volume_validations": 20,
     "data_shortage_count": 2,
     "data_shortage_symbols": [
       "HONA",
@@ -121,65 +121,11 @@
     "http_requests": {
       "daily": 14,
       "snapshots": 7,
-      "intraday_5m": 34
+      "intraday_5m": 40
     }
   },
-  "confirmed_signals": [
-    {
-      "period": 21,
-      "box_high": 19.09,
-      "box_low": 15.94,
-      "box_width": 0.197616060225847,
-      "first_close": 17.94,
-      "last_close": 19.05,
-      "first_last_move": 0.061872909698996725,
-      "valid_box": true,
-      "price": 19.27,
-      "prev_close": 19.05,
-      "symbol": "NCLH",
-      "name": "Norwegian Cruise Line Holdings",
-      "mode": "intraday",
-      "last_5m_time_et": "2026-12-02T13:45-05:00",
-      "current_cum_volume": 13008393.0,
-      "prior_session_count": 20,
-      "same_time_avg_volume": 8437347.7,
-      "volume_ratio": 1.5417632960651841,
-      "confirmed": true,
-      "strong": false,
-      "signal_key": "NCLH:21:19.0900:2026-12-02T13:45-05:00",
-      "quality_score": 39.1,
-      "sector": "Consumer Discretionary",
-      "industry": "Hotels, Resorts & Cruise Lines"
-    }
-  ],
-  "new_breakout_signals": [
-    {
-      "period": 21,
-      "box_high": 19.09,
-      "box_low": 15.94,
-      "box_width": 0.197616060225847,
-      "first_close": 17.94,
-      "last_close": 19.05,
-      "first_last_move": 0.061872909698996725,
-      "valid_box": true,
-      "price": 19.27,
-      "prev_close": 19.05,
-      "symbol": "NCLH",
-      "name": "Norwegian Cruise Line Holdings",
-      "mode": "intraday",
-      "last_5m_time_et": "2026-12-02T13:45-05:00",
-      "current_cum_volume": 13008393.0,
-      "prior_session_count": 20,
-      "same_time_avg_volume": 8437347.7,
-      "volume_ratio": 1.5417632960651841,
-      "confirmed": true,
-      "strong": false,
-      "signal_key": "NCLH:21:19.0900:2026-12-02T13:45-05:00",
-      "quality_score": 39.1,
-      "sector": "Consumer Discretionary",
-      "industry": "Hotels, Resorts & Cruise Lines"
-    }
-  ],
+  "confirmed_signals": [],
+  "new_breakout_signals": [],
   "upper_box_watch_candidates": [
     {
       "period": 21,
@@ -2961,29 +2907,6 @@
       "estimate_period": "+1y",
       "estimate_source": "Yahoo Finance analyst revenue estimates (unofficial)",
       "estimated_net_income_usd": 3428631954.64932,
-      "estimated_net_income_method": "EPS consensus x current shares (approximation)",
-      "analyst_count_source": "Yahoo Finance recommendation trend (unofficial)",
-      "analyst_consensus": "Buy",
-      "market_source": "Yahoo Finance (unofficial)",
-      "source": "SEC EDGAR / Yahoo Finance"
-    },
-    "NCLH": {
-      "sector": "Consumer Cyclical",
-      "industry": "Travel Services",
-      "analyst_buy_count": 10,
-      "analyst_buy_pct": 38.5,
-      "analyst_total": 26,
-      "pe": 10.737569,
-      "price_target_usd": 19.625,
-      "revenue_usd": 9827592000.0,
-      "operating_income_usd": 1560868000.0,
-      "net_income_usd": 423246000.0,
-      "statement_period": "2025-12-31",
-      "financial_source": "Yahoo Finance annual income statement (unofficial)",
-      "estimated_revenue_usd": 10585377920.0,
-      "estimate_period": "+1y",
-      "estimate_source": "Yahoo Finance analyst revenue estimates (unofficial)",
-      "estimated_net_income_usd": 649626745.9347,
       "estimated_net_income_method": "EPS consensus x current shares (approximation)",
       "analyst_count_source": "Yahoo Finance recommendation trend (unofficial)",
       "analyst_consensus": "Buy",
