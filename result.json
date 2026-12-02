@@ -1,13 +1,13 @@
 {
   "run": {
-    "started_utc": "2026-12-02T22:05:21+00:00",
-    "finished_utc": "2026-12-02T22:05:23+00:00",
-    "started_kst": "2026-12-03T07:05:21+09:00",
-    "finished_kst": "2026-12-03T07:05:23+09:00",
-    "started_et": "2026-12-02T17:05:21-05:00",
+    "started_utc": "2026-12-02T23:05:24+00:00",
+    "finished_utc": "2026-12-02T23:05:26+00:00",
+    "started_kst": "2026-12-03T08:05:24+09:00",
+    "finished_kst": "2026-12-03T08:05:26+09:00",
+    "started_et": "2026-12-02T18:05:24-05:00",
     "mode": "after_close_daily",
     "market_open_estimate": false,
-    "historical_data_end_utc": "2026-12-02T21:49:21+00:00"
+    "historical_data_end_utc": "2026-12-02T22:49:24+00:00"
   },
   "sources": {
     "constituents": "wikipedia",
@@ -93,11 +93,11 @@
       "63": 502,
       "126": 501
     },
-    "upper_box_watch_candidate_count": 12,
+    "upper_box_watch_candidate_count": 13,
     "upper_box_watch_tier_counts": {
       "A": 2,
       "B": 8,
-      "C": 2
+      "C": 3
     },
     "uptrend_calc_complete": {
       "5": 503,
@@ -256,7 +256,7 @@
       "recent_5_return_pct": 4.243,
       "ma5_above_ma20": true,
       "ma5_rising": true,
-      "volume_growth_ratio": 2.217,
+      "volume_growth_ratio": 2.218,
       "watch_score": 97.7,
       "symbol": "GEN",
       "name": "Gen Digital",
@@ -302,7 +302,7 @@
       "recent_5_return_pct": 2.805,
       "ma5_above_ma20": true,
       "ma5_rising": true,
-      "volume_growth_ratio": 1.115,
+      "volume_growth_ratio": 1.118,
       "watch_score": 97.2,
       "symbol": "AMGN",
       "name": "Amgen",
@@ -417,7 +417,7 @@
       "recent_5_return_pct": 4.57,
       "ma5_above_ma20": true,
       "ma5_rising": true,
-      "volume_growth_ratio": 1.417,
+      "volume_growth_ratio": 1.423,
       "watch_score": 95.7,
       "symbol": "VRSN",
       "name": "베리사인",
@@ -463,12 +463,35 @@
       "recent_5_return_pct": 2.077,
       "ma5_above_ma20": true,
       "ma5_rising": true,
-      "volume_growth_ratio": 1.15,
+      "volume_growth_ratio": 1.286,
       "watch_score": 93.4,
       "symbol": "DD",
       "name": "DuPont",
       "sector": "Industrials",
       "industry": "Industrial Conglomerates"
+    },
+    {
+      "period": 63,
+      "box_high": 62.47,
+      "box_low": 53.9,
+      "box_width": 0.15899814471243046,
+      "first_close": 60.47,
+      "last_close": 60.91,
+      "first_last_move": 0.007276335372912168,
+      "valid_box": true,
+      "as_of_date": "2026-12-02",
+      "close": 60.91,
+      "box_position": 0.8179696616102681,
+      "tier": "C",
+      "recent_5_return_pct": 5.035,
+      "ma5_above_ma20": true,
+      "ma5_rising": true,
+      "volume_growth_ratio": 1.11,
+      "watch_score": 92.7,
+      "symbol": "FOX",
+      "name": "Fox Corporation (Class B)",
+      "sector": "Communication Services",
+      "industry": "Broadcasting"
     }
   ],
   "lower_box_candidates": [],
@@ -2981,6 +3004,21 @@
       "market_source": "Yahoo Finance (unofficial)",
       "source": "SEC EDGAR / Yahoo Finance"
     },
+    "FOX": {
+      "sector": "Communication Services",
+      "industry": "Entertainment",
+      "pe": 12.769392,
+      "revenue_usd": 17126000000.0,
+      "operating_income_usd": 3496000000.0,
+      "net_income_usd": 1685000000.0,
+      "statement_period": "2026-06-30",
+      "financial_source": "Yahoo Finance annual income statement (unofficial)",
+      "market_source": "Yahoo Finance (unofficial)",
+      "analyst_buy_count": null,
+      "analyst_buy_pct": null,
+      "analyst_total": null,
+      "source": "SEC EDGAR / Yahoo Finance"
+    },
     "GEN": {
       "sector": "Technology",
       "industry": "Software - Infrastructure",
@@ -3150,7 +3188,7 @@
   "fundamentals_source": "SEC EDGAR + Yahoo Finance (unofficial), cached",
   "fundamentals_api_usage": {
     "missing_actuals": 0,
-    "missing_forecasts": 0,
+    "missing_forecasts": 1,
     "sec_companyfacts_requests_this_run": 0,
     "yahoo_symbol_requests_this_run": 1,
     "fmp_requests_this_run": 0,
