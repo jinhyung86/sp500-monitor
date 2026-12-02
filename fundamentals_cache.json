@@ -2452,6 +2452,33 @@
       },
       "sec_at": 0,
       "yahoo_at": 1796245526.6576364
+    },
+    "AMGN": {
+      "data": {
+        "sector": "Healthcare",
+        "industry": "Drug Manufacturers - General",
+        "analyst_buy_count": 13,
+        "analyst_buy_pct": 37.1,
+        "analyst_total": 35,
+        "pe": 27.965218,
+        "price_target_usd": 443.779,
+        "revenue_usd": 36751000000.0,
+        "operating_income_usd": 9080000000.0,
+        "net_income_usd": 7711000000.0,
+        "statement_period": "2025-12-31",
+        "financial_source": "Yahoo Finance annual income statement (unofficial)",
+        "estimated_revenue_usd": 41305381920.0,
+        "estimate_period": "+1y",
+        "estimate_source": "Yahoo Finance analyst revenue estimates (unofficial)",
+        "estimated_net_income_usd": 13616527211.217001,
+        "estimated_net_income_method": "EPS consensus x current shares (approximation)",
+        "analyst_count_source": "Yahoo Finance recommendation trend (unofficial)",
+        "analyst_consensus": "Hold",
+        "market_source": "Yahoo Finance (unofficial)",
+        "source": "SEC EDGAR / Yahoo Finance"
+      },
+      "sec_at": 0,
+      "yahoo_at": 1796249123.9750564
     }
   }
 }

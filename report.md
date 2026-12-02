@@ -24,17 +24,19 @@
 <tr><td>인프라 소프트웨어</td><td>Buy · 매수 5/11 · 매수비율 45.5%</td><td>32.27 · 여력 2.6%</td><td>5.00B / 2.15B (+43.1%) / 0.97B (+19.5%)</td><td>5.86B (+17.1%) /  / 1.98B (+33.8%) · 순이익 근사치(EPS×주식수)</td><td>2026-03-31 </td></tr>
 <tr><td rowspan="2">AWK</td><td>American Water Works</td><td>97.4점 · B등급</td><td>153.38</td><td rowspan="2">위치 93.5% · 상단 154.06</td><td>거래량 1.19x</td><td>5일 0.35%</td><td>21일</td></tr>
 <tr><td>유틸리티</td><td>Hold · 매수 2/12 · 매수비율 16.7%</td><td>141.40 · 여력 -7.8%</td><td>5.14B / 1.88B (+36.6%) / 1.11B (+21.6%)</td><td>5.82B (+13.2%) /  / 1.31B (+22.6%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
+<tr><td rowspan="2">AMGN</td><td>Amgen</td><td>97.2점 · B등급</td><td>482.40</td><td rowspan="2">위치 93.0% · 상단 485.99</td><td>거래량 1.11x</td><td>5일 2.81%</td><td>21일</td></tr>
+<tr><td>제약</td><td>Hold · 매수 13/35 · 매수비율 37.1%</td><td>443.78 · 여력 -8.0%</td><td>36.75B / 9.08B (+24.7%) / 7.71B (+21.0%)</td><td>41.31B (+12.4%) /  / 13.62B (+33.0%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
 <tr><td rowspan="2">KMI</td><td>Kinder Morgan</td><td>97.0점 · B등급</td><td>33.50</td><td rowspan="2">위치 92.5% · 상단 33.80</td><td>거래량 1.37x</td><td>5일 5.71%</td><td>21일</td></tr>
 <tr><td>에너지</td><td>Buy · 매수 13/25 · 매수비율 52.0%</td><td>37.36 · 여력 11.5%</td><td>16.94B / 4.72B (+27.9%) / 3.06B (+18.0%)</td><td>18.52B (+9.4%) /  / 3.43B (+18.5%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
-<tr><td rowspan="2">TRGP</td><td>Targa Resources</td><td>96.6점 · B등급</td><td>307.45</td><td rowspan="2">위치 91.6% · 상단 311.69</td><td>거래량 1.42x</td><td>5일 7.68%</td><td>21일</td></tr>
+<tr><td rowspan="2">TRGP</td><td>Targa Resources</td><td>96.6점 · B등급</td><td>307.45</td><td rowspan="2">위치 91.6% · 상단 311.69</td><td>거래량 1.43x</td><td>5일 7.68%</td><td>21일</td></tr>
 <tr><td>에너지</td><td>Strong_buy · 매수 22/22 · 매수비율 100.0%</td><td>335.47 · 여력 9.1%</td><td>17.03B / 3.33B (+19.6%) / 1.92B (+11.3%)</td><td>23.53B (+38.2%) /  / 2.63B (+11.2%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
 <tr><td rowspan="2">EIX</td><td>Edison International</td><td>96.0점 · B등급</td><td>63.53</td><td rowspan="2">위치 90.0% · 상단 64.09</td><td>거래량 1.18x</td><td>5일 0.22%</td><td>21일</td></tr>
 <tr><td>규제 전력</td><td>Hold · 매수 3/16 · 매수비율 18.8%</td><td>64.25 · 여력 1.1%</td><td>19.32B / 5.24B (+27.1%) / 4.70B (+24.3%)</td><td>19.43B (+0.6%) /  / 2.50B (+12.9%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
-<tr><td rowspan="2">WAT</td><td>Waters Corporation</td><td>95.9점 · B등급</td><td>480.60</td><td rowspan="2">위치 89.7% · 상단 485.52</td><td>거래량 1.19x</td><td>5일 5.64%</td><td>21일</td></tr>
+<tr><td rowspan="2">WAT</td><td>Waters Corporation</td><td>95.9점 · B등급</td><td>480.60</td><td rowspan="2">위치 89.7% · 상단 485.52</td><td>거래량 1.21x</td><td>5일 5.64%</td><td>21일</td></tr>
 <tr><td>진단·연구</td><td>Buy · 매수 18/24 · 매수비율 75.0%</td><td>505.46 · 여력 5.2%</td><td>3.17B / 0.80B (+25.4%) / 0.64B (+20.3%)</td><td>7.17B (+126.4%) /  / 1.62B (+22.6%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
 <tr><td rowspan="2">VRSN</td><td>베리사인</td><td>95.7점 · B등급</td><td>334.07</td><td rowspan="2">위치 89.3% · 상단 338.28</td><td>거래량 1.42x</td><td>5일 4.57%</td><td>21일</td></tr>
 <tr><td>인프라 소프트웨어</td><td>Buy · 매수 3/5 · 매수비율 60.0%</td><td>339.60 · 여력 1.7%</td><td>1.66B / 1.12B (+67.7%) / 0.83B (+49.8%)</td><td>1.94B (+17.2%) /  / 0.98B (+50.3%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
-<tr><td rowspan="2">IBM</td><td>IBM</td><td>93.4점 · C등급</td><td>252.66</td><td rowspan="2">위치 83.5% · 상단 258.59</td><td>거래량 1.18x</td><td>5일 3.77%</td><td>21일</td></tr>
+<tr><td rowspan="2">IBM</td><td>IBM</td><td>93.4점 · C등급</td><td>252.66</td><td rowspan="2">위치 83.5% · 상단 258.59</td><td>거래량 1.19x</td><td>5일 3.77%</td><td>21일</td></tr>
 <tr><td>IT 서비스</td><td>Buy · 매수 13/26 · 매수비율 50.0%</td><td>260.31 · 여력 3.0%</td><td>67.54B / 12.49B (+18.5%) / 10.59B (+15.7%)</td><td>73.21B (+8.4%) /  / 12.52B (+17.1%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
 <tr><td rowspan="2">DD</td><td>DuPont</td><td>93.4점 · C등급</td><td>156.81</td><td rowspan="2">위치 83.4% · 상단 159.48</td><td>거래량 1.15x</td><td>5일 2.08%</td><td>21일</td></tr>
 <tr><td>소재</td><td>Buy · 매수 14/18 · 매수비율 77.8%</td><td>172.47 · 여력 10.0%</td><td>6.85B / 0.86B (+12.6%) / -0.78B (-11.4%)</td><td>7.50B (+9.5%) /  / 1.08B (+14.4%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
@@ -67,8 +69,8 @@
 - VYLR: daily bars insufficient: 44 (need 127 for 126-day scan)
 
 ## 실행 결과 요약
-- 실행 시작(KST): 2026-12-03T06:05:24+09:00
-- 실행 종료(KST): 2026-12-03T06:05:26+09:00
+- 실행 시작(KST): 2026-12-03T07:05:21+09:00
+- 실행 종료(KST): 2026-12-03T07:05:23+09:00
 - 모드: after_close_daily
 - 전체 대상: 503
 - 고유 요청: 503
