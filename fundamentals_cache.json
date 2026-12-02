@@ -2291,6 +2291,59 @@
       },
       "sec_at": 0,
       "yahoo_at": 1796223925.1815937
+    },
+    "NCLH": {
+      "data": {
+        "sector": "Consumer Cyclical",
+        "industry": "Travel Services",
+        "analyst_buy_count": 10,
+        "analyst_buy_pct": 38.5,
+        "analyst_total": 26,
+        "pe": 10.737569,
+        "price_target_usd": 19.625,
+        "revenue_usd": 9827592000.0,
+        "operating_income_usd": 1560868000.0,
+        "net_income_usd": 423246000.0,
+        "statement_period": "2025-12-31",
+        "financial_source": "Yahoo Finance annual income statement (unofficial)",
+        "estimated_revenue_usd": 10585377920.0,
+        "estimate_period": "+1y",
+        "estimate_source": "Yahoo Finance analyst revenue estimates (unofficial)",
+        "estimated_net_income_usd": 649626745.9347,
+        "estimated_net_income_method": "EPS consensus x current shares (approximation)",
+        "analyst_count_source": "Yahoo Finance recommendation trend (unofficial)",
+        "analyst_consensus": "Buy",
+        "market_source": "Yahoo Finance (unofficial)",
+        "source": "SEC EDGAR / Yahoo Finance"
+      },
+      "sec_at": 0,
+      "yahoo_at": 1796227524.0882385
+    },
+    "NDSN": {
+      "data": {
+        "sector": "Industrials",
+        "industry": "Specialty Industrial Machinery",
+        "analyst_buy_count": 4,
+        "analyst_buy_pct": 57.1,
+        "analyst_total": 7,
+        "pe": 33.08251,
+        "price_target_usd": 349.7143,
+        "revenue_usd": 2791687000.0,
+        "operating_income_usd": 724270000.0,
+        "net_income_usd": 484474000.0,
+        "statement_period": "2025-10-31",
+        "financial_source": "Yahoo Finance annual income statement (unofficial)",
+        "estimated_revenue_usd": 3213673430.0,
+        "estimate_period": "+1y",
+        "estimate_source": "Yahoo Finance analyst revenue estimates (unofficial)",
+        "estimated_net_income_usd": 723137070.86676,
+        "estimated_net_income_method": "EPS consensus x current shares (approximation)",
+        "analyst_count_source": "Yahoo Finance recommendation trend (unofficial)",
+        "market_source": "Yahoo Finance (unofficial)",
+        "source": "SEC EDGAR / Yahoo Finance"
+      },
+      "sec_at": 0,
+      "yahoo_at": 1796227524.0882385
     }
   }
 }

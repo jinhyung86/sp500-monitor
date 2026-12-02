@@ -4,8 +4,12 @@
 ## 신규 상단 돌파 신호
 
 <table><thead><tr><th>종목</th><th>회사명<br>테마</th><th>점수<br>투자의견</th><th>가격(USD)<br>목표가(USD)</th><th>기술지표</th><th>거래량<br>실적(십억 USD)</th><th>추세<br>예상(십억 USD)</th><th>기간<br>실적기준일</th></tr></thead><tbody>
-<tr><td rowspan="2">REGN</td><td>Regeneron Pharmaceuticals</td><td>50.7점 · 상단돌파</td><td>1,008.17</td><td rowspan="2">상단 999.49</td><td>거래량 1.86x</td><td>-</td><td>21일</td></tr>
-<tr><td>바이오</td><td>Buy · 매수 19/28 · 매수비율 67.9%</td><td>993.74 · 여력 -1.4%</td><td>14.34B / 3.70B (+25.8%) / 4.50B (+31.4%)</td><td>20.24B (+41.1%) /  / 6.31B (+31.2%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
+<tr><td rowspan="2">NCLH</td><td>Norwegian Cruise Line Holdings</td><td>78.5점 · 상단돌파 · 강함</td><td>19.41</td><td rowspan="2">상단 19.09</td><td>거래량 2.13x</td><td>-</td><td>21일</td></tr>
+<tr><td>경기소비재</td><td>Buy · 매수 10/26 · 매수비율 38.5%</td><td>19.62 · 여력 1.1%</td><td>9.83B / 1.56B (+15.9%) / 0.42B (+4.3%)</td><td>10.59B (+7.7%) /  / 0.65B (+6.1%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
+<tr><td rowspan="2">REGN</td><td>Regeneron Pharmaceuticals</td><td>32.1점 · 상단돌파</td><td>1,002.12</td><td rowspan="2">상단 999.49</td><td>거래량 1.62x</td><td>-</td><td>21일</td></tr>
+<tr><td>바이오</td><td>Buy · 매수 19/28 · 매수비율 67.9%</td><td>993.74 · 여력 -0.8%</td><td>14.34B / 3.70B (+25.8%) / 4.50B (+31.4%)</td><td>20.24B (+41.1%) /  / 6.31B (+31.2%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
+<tr><td rowspan="2">NDSN</td><td>Nordson Corporation</td><td>30.6점 · 상단돌파</td><td>336.38</td><td rowspan="2">상단 335.80</td><td>거래량 1.62x</td><td>-</td><td>21일</td></tr>
+<tr><td>산업재</td><td>매수 4/7 · 매수비율 57.1%</td><td>349.71 · 여력 4.0%</td><td>2.79B / 0.72B (+25.9%) / 0.48B (+17.4%)</td><td>3.21B (+15.1%) /  / 0.72B (+22.5%) · 순이익 근사치(EPS×주식수)</td><td>2025-10-31 </td></tr>
 </tbody></table>
 
 ## 박스권 하단 후보
@@ -68,14 +72,14 @@
 - VYLR: daily bars insufficient: 43 (need 126 for 126-day scan)
 
 ## 실행 결과 요약
-- 실행 시작(KST): 2026-12-03T00:05:20+09:00
-- 실행 종료(KST): 2026-12-03T00:05:25+09:00
+- 실행 시작(KST): 2026-12-03T01:05:18+09:00
+- 실행 종료(KST): 2026-12-03T01:05:24+09:00
 - 모드: intraday_delayed_sip
 - 전체 대상: 503
 - 고유 요청: 503
 - 상단돌파 계산 완료(21 / 42 / 63 / 126): 503 / 503 / 502 / 501
 - 하단후보 계산 완료(21 / 42 / 63 / 126): 503 / 503 / 502 / 501
-- 후보 5분봉 검증: 12
+- 후보 5분봉 검증: 18
 - 자료부족: 2
 - 미요청: 0
 
