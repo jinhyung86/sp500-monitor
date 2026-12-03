@@ -16,7 +16,7 @@
 ## 박스권 상단 감시 후보 (85점 이상)
 
 <table><thead><tr><th>종목</th><th>회사명<br>테마</th><th>점수<br>투자의견</th><th>가격(USD)<br>목표가(USD)</th><th>기술지표</th><th>거래량<br>실적(십억 USD)</th><th>추세<br>예상(십억 USD)</th><th>기간<br>실적기준일</th></tr></thead><tbody>
-<tr><td rowspan="2">TECH</td><td>바이오테크네</td><td>99.6점 · A등급</td><td>72.99</td><td rowspan="2">위치 98.9% · 상단 73.00</td><td>거래량 1.39x</td><td>5일 0.25%</td><td>63일</td></tr>
+<tr><td rowspan="2">TECH</td><td>바이오테크네</td><td>99.6점 · A등급</td><td>72.99</td><td rowspan="2">위치 98.9% · 상단 73.00</td><td>거래량 1.20x</td><td>5일 0.47%</td><td>63일</td></tr>
 <tr><td>바이오</td><td>Hold · 매수 0/13 · 매수비율 0.0%</td><td>70.50 · 여력 -3.4%</td><td>1.22B / 0.27B (+22.4%) / 0.18B (+15.0%)</td><td>1.40B (+14.9%) /  / 0.36B (+26.0%) · 순이익 근사치(EPS×주식수)</td><td>2026-06-30 </td></tr>
 <tr><td rowspan="2">AES</td><td>AES Corporation</td><td>99.2점 · A등급</td><td>15.04</td><td rowspan="2">위치 98.1% · 상단 15.05</td><td>거래량 1.36x</td><td>5일 0.13%</td><td>126일</td></tr>
 <tr><td>유틸리티</td><td>Hold · 매수 0/9 · 매수비율 0.0%</td><td>15.00 · 여력 -0.3%</td><td>12.23B / 1.97B (+16.1%) / 0.91B (+7.4%)</td><td>13.44B (+9.9%) /  / 1.70B (+12.7%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
@@ -38,7 +38,7 @@
 <tr><td>인프라 소프트웨어</td><td>Buy · 매수 3/5 · 매수비율 60.0%</td><td>339.60 · 여력 1.7%</td><td>1.66B / 1.12B (+67.7%) / 0.83B (+49.8%)</td><td>1.94B (+17.2%) /  / 0.98B (+50.3%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
 <tr><td rowspan="2">IBM</td><td>IBM</td><td>93.4점 · C등급</td><td>252.66</td><td rowspan="2">위치 83.5% · 상단 258.59</td><td>거래량 1.19x</td><td>5일 3.77%</td><td>21일</td></tr>
 <tr><td>IT 서비스</td><td>Buy · 매수 13/26 · 매수비율 50.0%</td><td>260.31 · 여력 3.0%</td><td>67.54B / 12.49B (+18.5%) / 10.59B (+15.7%)</td><td>73.21B (+8.4%) /  / 12.52B (+17.1%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
-<tr><td rowspan="2">DD</td><td>DuPont</td><td>93.4점 · C등급</td><td>156.81</td><td rowspan="2">위치 83.4% · 상단 159.48</td><td>거래량 1.29x</td><td>5일 2.08%</td><td>21일</td></tr>
+<tr><td rowspan="2">DD</td><td>DuPont</td><td>93.4점 · C등급</td><td>156.81</td><td rowspan="2">위치 83.4% · 상단 159.48</td><td>거래량 1.22x</td><td>5일 2.08%</td><td>21일</td></tr>
 <tr><td>소재</td><td>Buy · 매수 14/18 · 매수비율 77.8%</td><td>172.47 · 여력 10.0%</td><td>6.85B / 0.86B (+12.6%) / -0.78B (-11.4%)</td><td>7.50B (+9.5%) /  / 1.08B (+14.4%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
 <tr><td rowspan="2">FOX</td><td>Fox Corporation (Class B)</td><td>92.7점 · C등급</td><td>60.91</td><td rowspan="2">위치 81.8% · 상단 62.47</td><td>거래량 1.11x</td><td>5일 5.04%</td><td>63일</td></tr>
 <tr><td>엔터테인먼트</td><td></td><td></td><td>17.13B / 3.50B (+20.4%) / 1.69B (+9.8%)</td><td></td><td>2026-06-30 </td></tr>
@@ -71,8 +71,8 @@
 - VYLR: daily bars insufficient: 44 (need 127 for 126-day scan)
 
 ## 실행 결과 요약
-- 실행 시작(KST): 2026-12-03T17:05:21+09:00
-- 실행 종료(KST): 2026-12-03T17:05:23+09:00
+- 실행 시작(KST): 2026-12-03T18:05:20+09:00
+- 실행 종료(KST): 2026-12-03T18:05:22+09:00
 - 모드: after_close_daily
 - 전체 대상: 503
 - 고유 요청: 503
