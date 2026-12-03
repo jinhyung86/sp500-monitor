@@ -1044,7 +1044,7 @@
       "data": {
         "sector": "Communication Services",
         "industry": "Entertainment",
-        "pe": 12.559749,
+        "pe": 12.607966,
         "revenue_usd": 17126000000.0,
         "operating_income_usd": 3496000000.0,
         "net_income_usd": 1685000000.0,
@@ -1057,7 +1057,7 @@
         "source": "SEC EDGAR / Yahoo Finance"
       },
       "sec_at": 0,
-      "yahoo_at": 1796328345.2871811
+      "yahoo_at": 1796331922.7957735
     },
     "FOXA": {
       "data": {
@@ -2613,6 +2613,60 @@
       },
       "sec_at": 0,
       "yahoo_at": 1796317525.7119153
+    },
+    "BMY": {
+      "data": {
+        "sector": "Healthcare",
+        "industry": "Drug Manufacturers - General",
+        "analyst_buy_count": 10,
+        "analyst_buy_pct": 35.7,
+        "analyst_total": 28,
+        "pe": 13.997783,
+        "price_target_usd": 65.375,
+        "revenue_usd": 48195000000.0,
+        "operating_income_usd": 13724000000.0,
+        "net_income_usd": 7054000000.0,
+        "statement_period": "2025-12-31",
+        "financial_source": "Yahoo Finance annual income statement (unofficial)",
+        "estimated_revenue_usd": 48801101900.0,
+        "estimate_period": "+1y",
+        "estimate_source": "Yahoo Finance analyst revenue estimates (unofficial)",
+        "estimated_net_income_usd": 13671970284.935051,
+        "estimated_net_income_method": "EPS consensus x current shares (approximation)",
+        "analyst_count_source": "Yahoo Finance recommendation trend (unofficial)",
+        "analyst_consensus": "Buy",
+        "market_source": "Yahoo Finance (unofficial)",
+        "source": "SEC EDGAR / Yahoo Finance"
+      },
+      "sec_at": 0,
+      "yahoo_at": 1796331922.7957735
+    },
+    "LII": {
+      "data": {
+        "sector": "Industrials",
+        "industry": "Building Products & Equipment",
+        "analyst_buy_count": 2,
+        "analyst_buy_pct": 11.1,
+        "analyst_total": 18,
+        "pe": 16.189838,
+        "price_target_usd": 369.6154,
+        "revenue_usd": 5195300000.0,
+        "operating_income_usd": 1053200000.0,
+        "net_income_usd": 805800000.0,
+        "statement_period": "2025-12-31",
+        "financial_source": "Yahoo Finance annual income statement (unofficial)",
+        "estimated_revenue_usd": 5792551420.0,
+        "estimate_period": "+1y",
+        "estimate_source": "Yahoo Finance analyst revenue estimates (unofficial)",
+        "estimated_net_income_usd": 796260412.11063,
+        "estimated_net_income_method": "EPS consensus x current shares (approximation)",
+        "analyst_count_source": "Yahoo Finance recommendation trend (unofficial)",
+        "analyst_consensus": "Hold",
+        "market_source": "Yahoo Finance (unofficial)",
+        "source": "SEC EDGAR / Yahoo Finance"
+      },
+      "sec_at": 0,
+      "yahoo_at": 1796331922.7957735
     }
   }
 }
