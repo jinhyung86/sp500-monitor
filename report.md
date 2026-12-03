@@ -4,12 +4,7 @@
 ## 신규 상단 돌파 신호
 
 <table><thead><tr><th>종목</th><th>회사명<br>테마</th><th>점수<br>투자의견</th><th>가격(USD)<br>목표가(USD)</th><th>기술지표</th><th>거래량<br>실적(십억 USD)</th><th>추세<br>예상(십억 USD)</th><th>기간<br>실적기준일</th></tr></thead><tbody>
-<tr><td rowspan="2">BIIB</td><td>바이오젠</td><td>83.3점 · 상단돌파 · 강함</td><td>308.25</td><td rowspan="2">상단 269.98</td><td>거래량 5.29x</td><td>-</td><td>21일</td></tr>
-<tr><td>제약</td><td>Buy · 매수 25/36 · 매수비율 69.4%</td><td>269.45 · 여력 -12.6%</td><td>9.89B / 2.47B (+25.0%) / 1.29B (+13.1%)</td><td>10.77B (+8.9%) /  / 2.40B (+22.3%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
-<tr><td rowspan="2">FFIV</td><td>F5, Inc.</td><td>83.3점 · 상단돌파 · 강함</td><td>391.90</td><td rowspan="2">상단 338.34</td><td>거래량 3.49x</td><td>-</td><td>21일</td></tr>
-<tr><td>인프라 소프트웨어</td><td>Hold · 매수 4/13 · 매수비율 30.8%</td><td>436.33 · 여력 11.3%</td><td>3.42B / 0.83B (+24.2%) / 0.72B (+21.1%)</td><td>3.96B (+16.0%) /  / 1.14B (+28.8%) · 순이익 근사치(EPS×주식수)</td><td>2026-09-30 </td></tr>
-<tr><td rowspan="2">IBM</td><td>IBM</td><td>83.3점 · 상단돌파 · 강함</td><td>274.67</td><td rowspan="2">상단 258.59</td><td>거래량 3.03x</td><td>-</td><td>21일</td></tr>
-<tr><td>IT 서비스</td><td>Buy · 매수 13/26 · 매수비율 50.0%</td><td>260.31 · 여력 -5.2%</td><td>67.54B / 12.49B (+18.5%) / 10.59B (+15.7%)</td><td>73.21B (+8.4%) /  / 12.52B (+17.1%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
+<tr><td colspan="8">없음</td></tr>
 </tbody></table>
 
 ## 박스권 하단 후보
@@ -41,9 +36,9 @@
 <tr><td>에너지</td><td>Buy · 매수 13/25 · 매수비율 52.0%</td><td>37.36 · 여력 12.8%</td><td>16.94B / 4.72B (+27.9%) / 3.06B (+18.0%)</td><td>18.52B (+9.4%) /  / 3.43B (+18.5%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
 <tr><td rowspan="2">BMY</td><td>Bristol Myers Squibb</td><td>89.7점 · C등급</td><td>63.13</td><td rowspan="2">위치 74.3% · 상단 65.54</td><td>거래량 1.11x</td><td>5일 3.29%</td><td>42일</td></tr>
 <tr><td>제약</td><td>Buy · 매수 10/28 · 매수비율 35.7%</td><td>65.38 · 여력 3.6%</td><td>48.20B / 13.72B (+28.5%) / 7.05B (+14.6%)</td><td>48.80B (+1.3%) /  / 13.67B (+28.0%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
-<tr><td rowspan="2">FOX</td><td>Fox Corporation (Class B)</td><td>89.1점 · C등급</td><td>60.14</td><td rowspan="2">위치 72.8% · 상단 62.47</td><td>거래량 1.13x</td><td>5일 2.16%</td><td>63일</td></tr>
+<tr><td rowspan="2">FOX</td><td>Fox Corporation (Class B)</td><td>89.1점 · C등급</td><td>60.14</td><td rowspan="2">위치 72.8% · 상단 62.47</td><td>거래량 1.17x</td><td>5일 2.16%</td><td>63일</td></tr>
 <tr><td>엔터테인먼트</td><td></td><td></td><td>17.13B / 3.50B (+20.4%) / 1.69B (+9.8%)</td><td></td><td>2026-06-30 </td></tr>
-<tr><td rowspan="2">VRSN</td><td>베리사인</td><td>88.1점 · C등급</td><td>326.59</td><td rowspan="2">위치 70.2% · 상단 338.28</td><td>거래량 1.34x</td><td>5일 2.00%</td><td>21일</td></tr>
+<tr><td rowspan="2">VRSN</td><td>베리사인</td><td>88.1점 · C등급</td><td>326.59</td><td rowspan="2">위치 70.2% · 상단 338.28</td><td>거래량 1.35x</td><td>5일 2.00%</td><td>21일</td></tr>
 <tr><td>인프라 소프트웨어</td><td>Buy · 매수 3/5 · 매수비율 60.0%</td><td>339.60 · 여력 4.0%</td><td>1.66B / 1.12B (+67.7%) / 0.83B (+49.8%)</td><td>1.94B (+17.2%) /  / 0.98B (+50.3%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
 </tbody></table>
 
@@ -74,8 +69,8 @@
 - VYLR: daily bars insufficient: 45 (need 127 for 126-day scan)
 
 ## 실행 결과 요약
-- 실행 시작(KST): 2026-12-04T06:05:21+09:00
-- 실행 종료(KST): 2026-12-04T06:05:22+09:00
+- 실행 시작(KST): 2026-12-04T07:05:20+09:00
+- 실행 종료(KST): 2026-12-04T07:05:22+09:00
 - 모드: after_close_daily
 - 전체 대상: 503
 - 고유 요청: 503
