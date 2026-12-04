@@ -1,13 +1,13 @@
 {
   "run": {
-    "started_utc": "2026-12-04T08:05:20+00:00",
-    "finished_utc": "2026-12-04T08:05:22+00:00",
-    "started_kst": "2026-12-04T17:05:20+09:00",
-    "finished_kst": "2026-12-04T17:05:22+09:00",
-    "started_et": "2026-12-04T03:05:20-05:00",
+    "started_utc": "2026-12-04T09:05:22+00:00",
+    "finished_utc": "2026-12-04T09:05:24+00:00",
+    "started_kst": "2026-12-04T18:05:22+09:00",
+    "finished_kst": "2026-12-04T18:05:24+09:00",
+    "started_et": "2026-12-04T04:05:22-05:00",
     "mode": "after_close_daily",
     "market_open_estimate": false,
-    "historical_data_end_utc": "2026-12-04T07:49:20+00:00"
+    "historical_data_end_utc": "2026-12-04T08:49:22+00:00"
   },
   "sources": {
     "constituents": "wikipedia",
@@ -181,9 +181,9 @@
       "breakout_date": "2026-12-03",
       "close": 274.67,
       "prev_close": 252.66,
-      "volume": 13620959.0,
+      "volume": 13620957.0,
       "avg20_volume": 4409160.75,
-      "volume_ratio": 3.0892407358928793,
+      "volume_ratio": 3.0892402822918172,
       "confirmed": true,
       "strong": true,
       "symbol": "IBM",
@@ -3017,7 +3017,7 @@
     "FOX": {
       "sector": "Communication Services",
       "industry": "Entertainment",
-      "pe": 12.795745,
+      "pe": 12.607966,
       "revenue_usd": 17126000000.0,
       "operating_income_usd": 3496000000.0,
       "net_income_usd": 1685000000.0,
