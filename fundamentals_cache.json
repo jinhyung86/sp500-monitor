@@ -287,17 +287,17 @@
         "analyst_buy_count": 25,
         "analyst_total": 30,
         "analyst_buy_pct": 83.3,
-        "price_target_usd": 111.64481,
-        "pe": 60.470932,
+        "price_target_usd": 114.20037,
+        "pe": 62.93895,
         "pb": null,
         "ps": null,
         "revenue_usd": 6067600000.0,
         "operating_income_usd": 1636200000.0,
         "net_income_usd": 1073500000.0,
         "statement_period": "2025-12-31",
-        "estimated_revenue_usd": 7477998080.0,
+        "estimated_revenue_usd": 7480033790.0,
         "estimated_operating_income_usd": null,
-        "estimated_net_income_usd": 1945995500.0,
+        "estimated_net_income_usd": 1956995250.0,
         "estimate_period": "+1y",
         "source": "Financial Modeling Prep",
         "fetched_utc": "2026-11-11T07:34:43+00:00",
@@ -308,7 +308,7 @@
         "estimated_net_income_method": "EPS consensus x current shares (approximation)"
       },
       "sec_at": 1794383404.9407027,
-      "yahoo_at": 1794387928.399552
+      "yahoo_at": 1796403941.3329632
     },
     "HD": {
       "data": {
@@ -1044,7 +1044,7 @@
       "data": {
         "sector": "Communication Services",
         "industry": "Entertainment",
-        "pe": 13.288794,
+        "pe": 13.170214,
         "revenue_usd": 17126000000.0,
         "operating_income_usd": 3496000000.0,
         "net_income_usd": 1685000000.0,
@@ -1057,7 +1057,7 @@
         "source": "SEC EDGAR / Yahoo Finance"
       },
       "sec_at": 0,
-      "yahoo_at": 1796400326.9031029
+      "yahoo_at": 1796403941.3329632
     },
     "FOXA": {
       "data": {
