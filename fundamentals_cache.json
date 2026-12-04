@@ -595,19 +595,19 @@
         "industry": "Biotechnology",
         "analyst_consensus": "Hold",
         "analyst_buy_count": 0,
-        "analyst_total": 13,
+        "analyst_total": 5,
         "analyst_buy_pct": 0.0,
-        "price_target_usd": 70.5,
-        "pe": 66.807335,
+        "price_target_usd": 72.33333,
+        "pe": 66.963295,
         "pb": null,
         "ps": null,
         "revenue_usd": 1215039000.0,
         "operating_income_usd": 272611000.0,
         "net_income_usd": 181862000.0,
         "statement_period": "2026-06-30",
-        "estimated_revenue_usd": 1396674440.0,
+        "estimated_revenue_usd": 1411177660.0,
         "estimated_operating_income_usd": null,
-        "estimated_net_income_usd": 363245600.76391006,
+        "estimated_net_income_usd": 358688398.77364,
         "estimate_period": "+1y",
         "source": "Financial Modeling Prep",
         "fetched_utc": "2026-11-11T07:35:01+00:00",
@@ -618,7 +618,7 @@
         "analyst_count_source": "Yahoo Finance recommendation trend (unofficial)"
       },
       "sec_at": 1794383404.9407027,
-      "yahoo_at": 1795813523.3612263
+      "yahoo_at": 1796421922.1039689
     },
     "TKO": {
       "data": {
@@ -1057,7 +1057,7 @@
         "source": "SEC EDGAR / Yahoo Finance"
       },
       "sec_at": 0,
-      "yahoo_at": 1796418321.700259
+      "yahoo_at": 1796421922.1039689
     },
     "FOXA": {
       "data": {
@@ -1950,7 +1950,7 @@
         "analyst_buy_count": 3,
         "analyst_buy_pct": 60.0,
         "analyst_total": 5,
-        "pe": 34.46717,
+        "pe": 36.24275,
         "price_target_usd": 339.6,
         "revenue_usd": 1656600000.0,
         "operating_income_usd": 1121000000.0,
@@ -1968,7 +1968,7 @@
         "source": "SEC EDGAR / Yahoo Finance"
       },
       "sec_at": 0,
-      "yahoo_at": 1795813523.3612263
+      "yahoo_at": 1796421922.1039689
     },
     "CBRE": {
       "data": {
