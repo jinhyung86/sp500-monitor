@@ -32,19 +32,19 @@
 <tr><td>주거용 리츠</td><td>Buy · 매수 10/23 · 매수비율 43.5%</td><td>71.78 · 여력 8.1%</td><td>3.04B / 0.92B (+30.2%) / 1.05B (+34.6%)</td><td>6.57B (+116.0%) /  / 0.31B (+4.7%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
 <tr><td rowspan="2">BMY</td><td>Bristol Myers Squibb</td><td>96.6점 · B등급</td><td>64.88</td><td rowspan="2">위치 91.4% · 상단 65.54</td><td>거래량 1.23x</td><td>5일 4.39%</td><td>21일</td></tr>
 <tr><td>제약</td><td>Buy · 매수 10/28 · 매수비율 35.7%</td><td>65.38 · 여력 0.8%</td><td>48.20B / 13.72B (+28.5%) / 7.05B (+14.6%)</td><td>48.80B (+1.3%) /  / 13.67B (+28.0%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
-<tr><td rowspan="2">PEG</td><td>Public Service Enterprise Group</td><td>96.1점 · B등급</td><td>76.26</td><td rowspan="2">위치 90.3% · 상단 77.34</td><td>거래량 1.12x</td><td>5일 2.17%</td><td>63일</td></tr>
+<tr><td rowspan="2">PEG</td><td>Public Service Enterprise Group</td><td>96.1점 · B등급</td><td>76.26</td><td rowspan="2">위치 90.3% · 상단 77.34</td><td>거래량 1.19x</td><td>5일 2.17%</td><td>63일</td></tr>
 <tr><td>규제 전력</td><td>Buy · 매수 8/22 · 매수비율 36.4%</td><td>81.39 · 여력 6.7%</td><td>12.17B / 2.98B (+24.5%) / 2.11B (+17.3%)</td><td>13.25B (+8.9%) /  / 2.31B (+17.4%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
 <tr><td rowspan="2">CASY</td><td>Casey&#x27;s</td><td>96.1점 · B등급</td><td>722.52</td><td rowspan="2">위치 90.2% · 상단 727.76</td><td>거래량 1.11x</td><td>5일 5.16%</td><td>21일</td></tr>
 <tr><td>경기소비재</td><td>Buy · 매수 17/22 · 매수비율 77.3%</td><td>788.19 · 여력 9.1%</td><td>17.56B / 1.03B (+5.9%) / 0.71B (+4.1%)</td><td>21.25B (+21.0%) /  / 0.87B (+4.1%) · 순이익 근사치(EPS×주식수)</td><td>2026-04-30 </td></tr>
 <tr><td rowspan="2">UDR</td><td>UDR</td><td>96.0점 · B등급</td><td>37.37</td><td rowspan="2">위치 89.9% · 상단 37.85</td><td>거래량 1.25x</td><td>5일 3.15%</td><td>63일</td></tr>
 <tr><td>주거용 리츠</td><td>Buy · 매수 10/22 · 매수비율 45.5%</td><td>39.93 · 여력 6.8%</td><td>1.71B / 0.32B (+18.8%) / 0.38B (+22.1%)</td><td>1.73B (+0.8%) /  / 0.18B (+10.3%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
-<tr><td rowspan="2">SRE</td><td>Sempra</td><td>95.5점 · B등급</td><td>81.83</td><td rowspan="2">위치 88.7% · 상단 82.58</td><td>거래량 1.26x</td><td>5일 3.77%</td><td>21일</td></tr>
+<tr><td rowspan="2">SRE</td><td>Sempra</td><td>95.5점 · B등급</td><td>81.83</td><td rowspan="2">위치 88.7% · 상단 82.58</td><td>거래량 1.27x</td><td>5일 3.77%</td><td>21일</td></tr>
 <tr><td>유틸리티</td><td>Buy · 매수 17/21 · 매수비율 81.0%</td><td>96.70 · 여력 18.2%</td><td>13.70B / 3.08B (+22.5%) / 1.84B (+13.4%)</td><td>13.59B (-0.8%) /  / 3.59B (+26.4%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
 <tr><td rowspan="2">LH</td><td>Labcorp</td><td>95.1점 · B등급</td><td>381.83</td><td rowspan="2">위치 87.7% · 상단 385.51</td><td>거래량 1.11x</td><td>5일 3.08%</td><td>21일</td></tr>
 <tr><td>진단·연구</td><td>Buy · 매수 13/17 · 매수비율 76.5%</td><td>391.00 · 여력 2.4%</td><td>13.95B / 1.52B (+10.9%) / 0.88B (+6.3%)</td><td>15.62B (+12.0%) /  / 1.59B (+10.2%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
 <tr><td rowspan="2">AWK</td><td>American Water Works</td><td>95.0점 · B등급</td><td>157.04</td><td rowspan="2">위치 87.6% · 상단 158.66</td><td>거래량 1.14x</td><td>5일 2.96%</td><td>21일</td></tr>
 <tr><td>유틸리티</td><td>Hold · 매수 2/12 · 매수비율 16.7%</td><td>141.40 · 여력 -10.0%</td><td>5.14B / 1.88B (+36.6%) / 1.11B (+21.6%)</td><td>5.82B (+13.2%) /  / 1.31B (+22.6%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
-<tr><td rowspan="2">NDSN</td><td>Nordson Corporation</td><td>94.9점 · B등급</td><td>336.23</td><td rowspan="2">위치 87.2% · 상단 340.68</td><td>거래량 1.26x</td><td>5일 3.46%</td><td>63일</td></tr>
+<tr><td rowspan="2">NDSN</td><td>Nordson Corporation</td><td>94.9점 · B등급</td><td>336.23</td><td rowspan="2">위치 87.2% · 상단 340.68</td><td>거래량 1.29x</td><td>5일 3.46%</td><td>63일</td></tr>
 <tr><td>산업재</td><td>매수 4/7 · 매수비율 57.1%</td><td>349.71 · 여력 4.0%</td><td>2.79B / 0.72B (+25.9%) / 0.48B (+17.4%)</td><td>3.21B (+15.1%) /  / 0.72B (+22.5%) · 순이익 근사치(EPS×주식수)</td><td>2025-10-31 </td></tr>
 <tr><td rowspan="2">CHD</td><td>Church &amp; Dwight</td><td>94.8점 · B등급</td><td>114.27</td><td rowspan="2">위치 86.9% · 상단 115.46</td><td>거래량 1.13x</td><td>5일 2.56%</td><td>21일</td></tr>
 <tr><td>필수소비재</td><td>Buy · 매수 10/20 · 매수비율 50.0%</td><td>111.83 · 여력 -2.1%</td><td>6.20B / 1.08B (+17.4%) / 0.74B (+11.9%)</td><td>6.52B (+5.0%) /  / 0.96B (+14.7%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
@@ -58,7 +58,7 @@
 <tr><td>응용 소프트웨어</td><td>Hold · 매수 6/20 · 매수비율 30.0%</td><td>304.94 · 여력 -4.7%</td><td>21.95B / 5.78B (+26.3%) / 4.41B (+20.1%)</td><td>24.61B (+12.1%) /  / 5.34B (+21.7%) · 순이익 근사치(EPS×주식수)</td><td>2026-06-30 </td></tr>
 <tr><td rowspan="2">JBHT</td><td>J.B. Hunt</td><td>92.5점 · C등급</td><td>237.04</td><td rowspan="2">위치 81.1% · 상단 242.06</td><td>거래량 1.21x</td><td>5일 2.02%</td><td>42일</td></tr>
 <tr><td>산업재</td><td>Buy · 매수 15/24 · 매수비율 62.5%</td><td>279.52 · 여력 17.9%</td><td>12.00B / 0.87B (+7.2%) / 0.60B (+5.0%)</td><td>15.47B (+28.9%) /  / 0.92B (+5.9%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
-<tr><td rowspan="2">CME</td><td>CME 그룹</td><td>91.8점 · C등급</td><td>319.43</td><td rowspan="2">위치 79.5% · 상단 324.28</td><td>거래량 1.11x</td><td>5일 0.71%</td><td>21일</td></tr>
+<tr><td rowspan="2">CME</td><td>CME 그룹</td><td>91.8점 · C등급</td><td>319.43</td><td rowspan="2">위치 79.5% · 상단 324.28</td><td>거래량 1.16x</td><td>5일 0.71%</td><td>21일</td></tr>
 <tr><td>금융</td><td>Buy · 매수 9/17 · 매수비율 52.9%</td><td>318.12 · 여력 -0.4%</td><td>6.52B / 4.23B (+64.9%) / 4.07B (+62.5%)</td><td>7.47B (+14.5%) /  / 4.74B (+63.5%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
 <tr><td rowspan="2">GRMN</td><td>Garmin</td><td>91.2점 · C등급</td><td>290.02</td><td rowspan="2">위치 78.0% · 상단 297.79</td><td>거래량 1.13x</td><td>5일 1.04%</td><td>63일</td></tr>
 <tr><td>기술</td><td>Hold · 매수 3/9 · 매수비율 33.3%</td><td>299.00 · 여력 3.1%</td><td>7.25B / 1.88B (+25.9%) / 1.66B (+23.0%)</td><td>9.14B (+26.1%) /  / 2.21B (+24.2%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
@@ -68,11 +68,11 @@
 <tr><td>산업재</td><td>매수 10/15 · 매수비율 66.7%</td><td>262.93 · 여력 11.1%</td><td>3.46B / 0.72B (+20.8%) / 0.48B (+14.0%)</td><td>3.95B (+14.3%) /  / 0.72B (+18.3%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
 <tr><td rowspan="2">STLD</td><td>Steel Dynamics</td><td>90.0점 · C등급</td><td>232.91</td><td rowspan="2">위치 75.0% · 상단 242.64</td><td>거래량 1.28x</td><td>5일 6.13%</td><td>21일</td></tr>
 <tr><td>소재</td><td>Buy · 매수 9/14 · 매수비율 64.3%</td><td>270.46 · 여력 16.1%</td><td>18.18B / 1.60B (+8.8%) / 1.19B (+6.5%)</td><td>25.94B (+42.7%) /  / 3.31B (+12.7%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
-<tr><td rowspan="2">ODFL</td><td>Old Dominion</td><td>89.7점 · C등급</td><td>181.92</td><td rowspan="2">위치 74.2% · 상단 188.14</td><td>거래량 1.11x</td><td>5일 3.43%</td><td>21일</td></tr>
+<tr><td rowspan="2">ODFL</td><td>Old Dominion</td><td>89.7점 · C등급</td><td>181.92</td><td rowspan="2">위치 74.2% · 상단 188.14</td><td>거래량 1.12x</td><td>5일 3.43%</td><td>21일</td></tr>
 <tr><td>산업재</td><td>Buy · 매수 11/24 · 매수비율 45.8%</td><td>213.95 · 여력 17.6%</td><td>5.50B / 1.36B (+24.8%) / 1.02B (+18.6%)</td><td>6.54B (+19.0%) /  / 1.39B (+21.3%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
 <tr><td rowspan="2">MSCI</td><td>MSCI</td><td>89.0점 · C등급</td><td>660.72</td><td rowspan="2">위치 72.5% · 상단 681.04</td><td>거래량 1.19x</td><td>5일 3.53%</td><td>21일</td></tr>
 <tr><td>금융</td><td>Strong_buy · 매수 17/19 · 매수비율 89.5%</td><td>689.94 · 여력 4.4%</td><td>3.13B / 1.71B (+54.7%) / 1.20B (+38.4%)</td><td>3.84B (+22.6%) /  / 1.60B (+41.7%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
-<tr><td rowspan="2">KMI</td><td>Kinder Morgan</td><td>88.6점 · C등급</td><td>33.23</td><td rowspan="2">위치 71.4% · 상단 34.75</td><td>거래량 1.51x</td><td>5일 3.91%</td><td>126일</td></tr>
+<tr><td rowspan="2">KMI</td><td>Kinder Morgan</td><td>88.6점 · C등급</td><td>33.23</td><td rowspan="2">위치 71.4% · 상단 34.75</td><td>거래량 1.52x</td><td>5일 3.91%</td><td>126일</td></tr>
 <tr><td>에너지</td><td>Buy · 매수 13/25 · 매수비율 52.0%</td><td>37.36 · 여력 12.4%</td><td>16.94B / 4.72B (+27.9%) / 3.06B (+18.0%)</td><td>18.52B (+9.4%) /  / 3.43B (+18.5%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
 <tr><td rowspan="2">O</td><td>Realty Income</td><td>85.0점 · B등급</td><td>60.25</td><td rowspan="2">위치 87.6% · 상단 60.68</td><td>거래량 1.14x</td><td>5일 1.06%</td><td>21일</td></tr>
 <tr><td>리테일 리츠</td><td>Hold · 매수 7/25 · 매수비율 28.0%</td><td>63.82 · 여력 5.9%</td><td>5.75B / 2.59B (+45.1%) / 1.06B (+18.4%)</td><td>6.27B (+9.1%) /  / 1.51B (+24.0%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
@@ -108,8 +108,8 @@
 - VYLR: daily bars insufficient: 46 (need 127 for 126-day scan)
 
 ## 실행 결과 요약
-- 실행 시작(KST): 2026-12-05T07:05:20+09:00
-- 실행 종료(KST): 2026-12-05T07:05:22+09:00
+- 실행 시작(KST): 2026-12-05T08:05:17+09:00
+- 실행 종료(KST): 2026-12-05T08:05:19+09:00
 - 모드: after_close_daily
 - 전체 대상: 503
 - 고유 요청: 503
