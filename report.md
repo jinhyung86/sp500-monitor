@@ -4,7 +4,16 @@
 ## 신규 상단 돌파 신호
 
 <table><thead><tr><th>종목</th><th>회사명<br>테마</th><th>점수<br>투자의견</th><th>가격(USD)<br>목표가(USD)</th><th>기술지표</th><th>거래량<br>실적(십억 USD)</th><th>추세<br>예상(십억 USD)</th><th>기간<br>실적기준일</th></tr></thead><tbody>
-<tr><td colspan="8">없음</td></tr>
+<tr><td rowspan="2">LDOS</td><td>Leidos</td><td>74.4점 · 상단돌파 · 강함</td><td>144.07</td><td rowspan="2">상단 142.07</td><td>거래량 2.32x</td><td>-</td><td>21일</td></tr>
+<tr><td>IT 서비스</td><td>Buy · 매수 6/17 · 매수비율 35.3%</td><td>153.73 · 여력 6.7%</td><td>17.17B / 2.10B (+12.2%) / 1.45B (+8.4%)</td><td>18.53B (+7.9%) /  / 1.44B (+7.8%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
+<tr><td rowspan="2">LII</td><td>Lennox International</td><td>71.5점 · 상단돌파 · 강함</td><td>373.99</td><td rowspan="2">상단 369.50</td><td>거래량 2.39x</td><td>-</td><td>21일</td></tr>
+<tr><td>산업재</td><td>Hold · 매수 2/18 · 매수비율 11.1%</td><td>369.62 · 여력 -1.2%</td><td>5.20B / 1.05B (+20.3%) / 0.81B (+15.5%)</td><td>5.79B (+11.5%) /  / 0.80B (+13.7%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
+<tr><td rowspan="2">ULTA</td><td>Ulta Beauty</td><td>62.8점 · 상단돌파 · 강함</td><td>678.32</td><td rowspan="2">상단 674.04</td><td>거래량 7.57x</td><td>-</td><td>21일</td></tr>
+<tr><td>경기소비재</td><td>Buy · 매수 19/28 · 매수비율 67.9%</td><td>681.32 · 여력 0.4%</td><td>12.39B / 1.55B (+12.5%) / 1.15B (+9.3%)</td><td>13.97B (+12.7%) /  / 1.38B (+9.9%) · 순이익 근사치(EPS×주식수)</td><td>2026-01-31 </td></tr>
+<tr><td rowspan="2">GEN</td><td>Gen Digital</td><td>44.7점 · 상단돌파</td><td>32.06</td><td rowspan="2">상단 31.82</td><td>거래량 1.75x</td><td>-</td><td>21일</td></tr>
+<tr><td>인프라 소프트웨어</td><td>Buy · 매수 5/11 · 매수비율 45.5%</td><td>32.27 · 여력 0.7%</td><td>5.00B / 2.15B (+43.1%) / 0.97B (+19.5%)</td><td>5.86B (+17.1%) /  / 1.98B (+33.8%) · 순이익 근사치(EPS×주식수)</td><td>2026-03-31 </td></tr>
+<tr><td rowspan="2">VRSN</td><td>베리사인</td><td>42.9점 · 상단돌파</td><td>340.09</td><td rowspan="2">상단 338.28</td><td>거래량 1.79x</td><td>-</td><td>21일</td></tr>
+<tr><td>인프라 소프트웨어</td><td>Buy · 매수 3/5 · 매수비율 60.0%</td><td>339.60 · 여력 -0.1%</td><td>1.66B / 1.12B (+67.7%) / 0.83B (+49.8%)</td><td>1.94B (+17.2%) /  / 0.98B (+50.3%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
 </tbody></table>
 
 ## 박스권 하단 후보
@@ -67,18 +76,18 @@
 ※ 각 종목 첫 줄은 기술적 지표, 둘째 줄은 테마·애널리스트·재무정보입니다. 실적/예상 값은 매출·영업이익·순이익 순서이며 단위는 십억 USD입니다. 목표가 상승여력은 해당 후보 종가 기준입니다. 데이터가 없으면 공백으로 표시합니다.
 
 ## 실패/누락
-- HONA: daily bars insufficient: 120 (need 127 for 126-day scan)
-- VYLR: daily bars insufficient: 45 (need 127 for 126-day scan)
+- HONA: daily bars insufficient: 120 (need 126 for 126-day scan)
+- VYLR: daily bars insufficient: 45 (need 126 for 126-day scan)
 
 ## 실행 결과 요약
-- 실행 시작(KST): 2026-12-04T23:05:23+09:00
-- 실행 종료(KST): 2026-12-04T23:05:26+09:00
-- 모드: after_close_daily
+- 실행 시작(KST): 2026-12-05T00:05:24+09:00
+- 실행 종료(KST): 2026-12-05T00:05:36+09:00
+- 모드: intraday_delayed_sip
 - 전체 대상: 503
 - 고유 요청: 503
 - 상단돌파 계산 완료(21 / 42 / 63 / 126): 503 / 503 / 502 / 501
 - 하단후보 계산 완료(21 / 42 / 63 / 126): 503 / 503 / 502 / 501
-- 후보 5분봉 검증: 0
+- 후보 5분봉 검증: 25
 - 자료부족: 2
 - 미요청: 0
 

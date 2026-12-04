@@ -1044,7 +1044,7 @@
       "data": {
         "sector": "Communication Services",
         "industry": "Entertainment",
-        "pe": 12.795745,
+        "pe": 13.193533,
         "revenue_usd": 17126000000.0,
         "operating_income_usd": 3496000000.0,
         "net_income_usd": 1685000000.0,
@@ -1057,7 +1057,7 @@
         "source": "SEC EDGAR / Yahoo Finance"
       },
       "sec_at": 0,
-      "yahoo_at": 1796393126.376818
+      "yahoo_at": 1796396736.0424511
     },
     "FOXA": {
       "data": {
@@ -2667,6 +2667,33 @@
       },
       "sec_at": 0,
       "yahoo_at": 1796331922.7957735
+    },
+    "ULTA": {
+      "data": {
+        "sector": "Consumer Cyclical",
+        "industry": "Specialty Retail",
+        "analyst_buy_count": 19,
+        "analyst_buy_pct": 67.9,
+        "analyst_total": 28,
+        "pe": 24.680027,
+        "price_target_usd": 681.32,
+        "revenue_usd": 12392820000.0,
+        "operating_income_usd": 1548813000.0,
+        "net_income_usd": 1153479000.0,
+        "statement_period": "2026-01-31",
+        "financial_source": "Yahoo Finance annual income statement (unofficial)",
+        "estimated_revenue_usd": 13971775120.0,
+        "estimate_period": "+1y",
+        "estimate_source": "Yahoo Finance analyst revenue estimates (unofficial)",
+        "estimated_net_income_usd": 1379592035.6999202,
+        "estimated_net_income_method": "EPS consensus x current shares (approximation)",
+        "analyst_count_source": "Yahoo Finance recommendation trend (unofficial)",
+        "analyst_consensus": "Buy",
+        "market_source": "Yahoo Finance (unofficial)",
+        "source": "SEC EDGAR / Yahoo Finance"
+      },
+      "sec_at": 0,
+      "yahoo_at": 1796396736.0424511
     }
   }
 }
