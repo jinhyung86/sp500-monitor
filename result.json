@@ -1,13 +1,13 @@
 {
   "run": {
-    "started_utc": "2026-12-05T08:05:24+00:00",
-    "finished_utc": "2026-12-05T08:05:26+00:00",
-    "started_kst": "2026-12-05T17:05:24+09:00",
-    "finished_kst": "2026-12-05T17:05:26+09:00",
-    "started_et": "2026-12-05T03:05:24-05:00",
+    "started_utc": "2026-12-05T09:05:20+00:00",
+    "finished_utc": "2026-12-05T09:05:22+00:00",
+    "started_kst": "2026-12-05T18:05:20+09:00",
+    "finished_kst": "2026-12-05T18:05:22+09:00",
+    "started_et": "2026-12-05T04:05:20-05:00",
     "mode": "after_close_daily",
     "market_open_estimate": false,
-    "historical_data_end_utc": "2026-12-05T07:49:24+00:00"
+    "historical_data_end_utc": "2026-12-05T08:49:20+00:00"
   },
   "sources": {
     "constituents": "wikipedia",
@@ -465,7 +465,7 @@
       "recent_5_return_pct": 3.462,
       "ma5_above_ma20": true,
       "ma5_rising": true,
-      "volume_growth_ratio": 1.286,
+      "volume_growth_ratio": 1.272,
       "watch_score": 94.9,
       "symbol": "NDSN",
       "name": "Nordson Corporation",
@@ -867,7 +867,7 @@
         "ma20": 315.9932,
         "ma_aligned": true,
         "volume_growth_ratio": 1.2506,
-        "up_down_volume_ratio": 1.5442,
+        "up_down_volume_ratio": 1.5441,
         "drawdown_from_20d_close_high_pct": 0.0,
         "max_single_day_gain_pct": 3.316,
         "quality_filters_pass": true,
@@ -3551,7 +3551,7 @@
     "FOX": {
       "sector": "Communication Services",
       "industry": "Entertainment",
-      "pe": 13.213363,
+      "pe": 13.044682,
       "revenue_usd": 17126000000.0,
       "operating_income_usd": 3496000000.0,
       "net_income_usd": 1685000000.0,
