@@ -18,7 +18,7 @@
 <table><thead><tr><th>종목</th><th>회사명<br>테마</th><th>점수<br>투자의견</th><th>가격(USD)<br>목표가(USD)</th><th>기술지표</th><th>거래량<br>실적(십억 USD)</th><th>추세<br>예상(십억 USD)</th><th>기간<br>실적기준일</th></tr></thead><tbody>
 <tr><td rowspan="2">UDR</td><td>UDR</td><td>94.0점 · B등급</td><td>37.14</td><td rowspan="2">위치 85.1% · 상단 37.85</td><td>거래량 1.14x</td><td>5일 2.48%</td><td>63일</td></tr>
 <tr><td>주거용 리츠</td><td>Buy · 매수 10/22 · 매수비율 45.5%</td><td>39.93 · 여력 7.5%</td><td>1.71B / 0.32B (+18.8%) / 0.38B (+22.1%)</td><td>1.73B (+0.8%) /  / 0.18B (+10.3%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
-<tr><td rowspan="2">DG</td><td>Dollar General</td><td>93.9점 · C등급</td><td>139.56</td><td rowspan="2">위치 84.7% · 상단 141.89</td><td>거래량 1.79x</td><td>5일 3.82%</td><td>21일</td></tr>
+<tr><td rowspan="2">DG</td><td>Dollar General</td><td>93.9점 · C등급</td><td>139.56</td><td rowspan="2">위치 84.7% · 상단 141.89</td><td>거래량 1.81x</td><td>5일 3.82%</td><td>21일</td></tr>
 <tr><td>할인 유통</td><td>Buy · 매수 14/32 · 매수비율 43.8%</td><td>144.87 · 여력 3.8%</td><td>42.72B / 2.20B (+5.2%) / 1.51B (+3.5%)</td><td>46.38B (+8.6%) /  / 1.83B (+3.9%) · 순이익 근사치(EPS×주식수)</td><td>2026-01-31 </td></tr>
 <tr><td rowspan="2">DGX</td><td>Quest Diagnostics</td><td>93.2점 · C등급</td><td>270.64</td><td rowspan="2">위치 83.0% · 상단 274.88</td><td>거래량 1.22x</td><td>5일 2.57%</td><td>21일</td></tr>
 <tr><td>진단·연구</td><td>Buy · 매수 9/17 · 매수비율 52.9%</td><td>257.53 · 여력 -4.8%</td><td>11.04B / 1.56B (+14.1%) / 0.99B (+9.0%)</td><td>12.62B (+14.4%) /  / 1.32B (+10.4%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
@@ -54,8 +54,8 @@
 - VYLR: daily bars insufficient: 47 (need 127 for 126-day scan)
 
 ## 실행 결과 요약
-- 실행 시작(KST): 2026-12-08T07:05:45+09:00
-- 실행 종료(KST): 2026-12-08T07:05:48+09:00
+- 실행 시작(KST): 2026-12-08T08:05:31+09:00
+- 실행 종료(KST): 2026-12-08T08:05:33+09:00
 - 모드: after_close_daily
 - 전체 대상: 503
 - 고유 요청: 503
