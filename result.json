@@ -1,13 +1,13 @@
 {
   "run": {
-    "started_utc": "2026-12-07T16:05:28+00:00",
-    "finished_utc": "2026-12-07T16:05:30+00:00",
-    "started_kst": "2026-12-08T01:05:28+09:00",
-    "finished_kst": "2026-12-08T01:05:30+09:00",
-    "started_et": "2026-12-07T11:05:28-05:00",
+    "started_utc": "2026-12-07T17:05:21+00:00",
+    "finished_utc": "2026-12-07T17:05:25+00:00",
+    "started_kst": "2026-12-08T02:05:21+09:00",
+    "finished_kst": "2026-12-08T02:05:25+09:00",
+    "started_et": "2026-12-07T12:05:21-05:00",
     "mode": "intraday_delayed_sip",
     "market_open_estimate": true,
-    "historical_data_end_utc": "2026-12-07T15:49:28+00:00"
+    "historical_data_end_utc": "2026-12-07T16:49:21+00:00"
   },
   "sources": {
     "constituents": "wikipedia",
@@ -109,8 +109,8 @@
       "10d": 3,
       "20d": 0
     },
-    "candidate_price_breakouts": 5,
-    "candidate_volume_validations": 5,
+    "candidate_price_breakouts": 4,
+    "candidate_volume_validations": 4,
     "data_shortage_count": 2,
     "data_shortage_symbols": [
       "HONA",
@@ -121,65 +121,11 @@
     "http_requests": {
       "daily": 14,
       "snapshots": 7,
-      "intraday_5m": 10
+      "intraday_5m": 8
     }
   },
-  "confirmed_signals": [
-    {
-      "period": 21,
-      "box_high": 42.25,
-      "box_low": 38.965,
-      "box_width": 0.0843064288464006,
-      "first_close": 39.97,
-      "last_close": 41.88,
-      "first_last_move": 0.047785839379534734,
-      "valid_box": true,
-      "price": 42.325,
-      "prev_close": 41.88,
-      "symbol": "CNP",
-      "name": "CenterPoint Energy",
-      "mode": "intraday",
-      "last_5m_time_et": "2026-12-07T10:45-05:00",
-      "current_cum_volume": 1754209.0,
-      "prior_session_count": 20,
-      "same_time_avg_volume": 1051148.15,
-      "volume_ratio": 1.6688503899283846,
-      "confirmed": true,
-      "strong": false,
-      "signal_key": "CNP:21:42.2500:2026-12-07T10:45-05:00",
-      "quality_score": 32.8,
-      "sector": "Utilities",
-      "industry": "Multi-Utilities"
-    }
-  ],
-  "new_breakout_signals": [
-    {
-      "period": 21,
-      "box_high": 42.25,
-      "box_low": 38.965,
-      "box_width": 0.0843064288464006,
-      "first_close": 39.97,
-      "last_close": 41.88,
-      "first_last_move": 0.047785839379534734,
-      "valid_box": true,
-      "price": 42.325,
-      "prev_close": 41.88,
-      "symbol": "CNP",
-      "name": "CenterPoint Energy",
-      "mode": "intraday",
-      "last_5m_time_et": "2026-12-07T10:45-05:00",
-      "current_cum_volume": 1754209.0,
-      "prior_session_count": 20,
-      "same_time_avg_volume": 1051148.15,
-      "volume_ratio": 1.6688503899283846,
-      "confirmed": true,
-      "strong": false,
-      "signal_key": "CNP:21:42.2500:2026-12-07T10:45-05:00",
-      "quality_score": 32.8,
-      "sector": "Utilities",
-      "industry": "Multi-Utilities"
-    }
-  ],
+  "confirmed_signals": [],
+  "new_breakout_signals": [],
   "upper_box_watch_candidates": [
     {
       "period": 21,
@@ -3520,29 +3466,6 @@
       "market_source": "Yahoo Finance (unofficial)",
       "source": "SEC EDGAR / Yahoo Finance"
     },
-    "CNP": {
-      "sector": "Utilities",
-      "industry": "Utilities - Regulated Electric",
-      "analyst_buy_count": 10,
-      "analyst_buy_pct": 47.6,
-      "analyst_total": 21,
-      "pe": 24.284483,
-      "price_target_usd": 44.13158,
-      "revenue_usd": 9357000000.0,
-      "operating_income_usd": 2110000000.0,
-      "net_income_usd": 1052000000.0,
-      "statement_period": "2025-12-31",
-      "financial_source": "Yahoo Finance annual income statement (unofficial)",
-      "estimated_revenue_usd": 10472053840.0,
-      "estimate_period": "+1y",
-      "estimate_source": "Yahoo Finance analyst revenue estimates (unofficial)",
-      "estimated_net_income_usd": 1385451520.5203001,
-      "estimated_net_income_method": "EPS consensus x current shares (approximation)",
-      "analyst_count_source": "Yahoo Finance recommendation trend (unofficial)",
-      "analyst_consensus": "Buy",
-      "market_source": "Yahoo Finance (unofficial)",
-      "source": "SEC EDGAR / Yahoo Finance"
-    },
     "DGX": {
       "sector": "Healthcare",
       "industry": "Diagnostics & Research",
@@ -3592,7 +3515,7 @@
     "FOX": {
       "sector": "Communication Services",
       "industry": "Entertainment",
-      "pe": 13.462285,
+      "pe": 13.291491,
       "revenue_usd": 17126000000.0,
       "operating_income_usd": 3496000000.0,
       "net_income_usd": 1685000000.0,
@@ -4095,7 +4018,7 @@
     "missing_actuals": 0,
     "missing_forecasts": 1,
     "sec_companyfacts_requests_this_run": 0,
-    "yahoo_symbol_requests_this_run": 2,
+    "yahoo_symbol_requests_this_run": 1,
     "fmp_requests_this_run": 0,
     "cache_stocks": 116,
     "errors": [
