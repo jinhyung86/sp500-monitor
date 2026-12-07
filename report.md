@@ -16,10 +16,6 @@
 ## 박스권 상단 감시 후보 (85점 이상)
 
 <table><thead><tr><th>종목</th><th>회사명<br>테마</th><th>점수<br>투자의견</th><th>가격(USD)<br>목표가(USD)</th><th>기술지표</th><th>거래량<br>실적(십억 USD)</th><th>추세<br>예상(십억 USD)</th><th>기간<br>실적기준일</th></tr></thead><tbody>
-<tr><td rowspan="2">TECH</td><td>바이오테크네</td><td>99.6점 · A등급</td><td>72.99</td><td rowspan="2">위치 98.9% · 상단 73.00</td><td>거래량 1.20x</td><td>5일 0.47%</td><td>63일</td></tr>
-<tr><td>바이오</td><td>Hold · 매수 0/5 · 매수비율 0.0%</td><td>72.33 · 여력 -0.9%</td><td>1.22B / 0.27B (+22.4%) / 0.18B (+15.0%)</td><td>1.41B (+16.1%) /  / 0.36B (+25.4%) · 순이익 근사치(EPS×주식수)</td><td>2026-06-30 </td></tr>
-<tr><td rowspan="2">AES</td><td>AES Corporation</td><td>99.2점 · A등급</td><td>15.04</td><td rowspan="2">위치 98.1% · 상단 15.05</td><td>거래량 1.36x</td><td>5일 0.13%</td><td>126일</td></tr>
-<tr><td>유틸리티</td><td>Hold · 매수 0/9 · 매수비율 0.0%</td><td>15.00 · 여력 -0.3%</td><td>12.23B / 1.97B (+16.1%) / 0.91B (+7.4%)</td><td>13.44B (+9.9%) /  / 1.70B (+12.7%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
 <tr><td rowspan="2">DGX</td><td>Quest Diagnostics</td><td>98.1점 · A등급</td><td>270.37</td><td rowspan="2">위치 95.3% · 상단 271.38</td><td>거래량 1.27x</td><td>5일 2.81%</td><td>21일</td></tr>
 <tr><td>진단·연구</td><td>Buy · 매수 9/17 · 매수비율 52.9%</td><td>257.53 · 여력 -4.7%</td><td>11.04B / 1.56B (+14.1%) / 0.99B (+9.0%)</td><td>12.62B (+14.4%) /  / 1.32B (+10.4%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
 <tr><td rowspan="2">GEN</td><td>Gen Digital</td><td>97.9점 · B등급</td><td>32.27</td><td rowspan="2">위치 94.7% · 상단 32.46</td><td>거래량 2.47x</td><td>5일 7.57%</td><td>21일</td></tr>
@@ -86,9 +82,11 @@
 | 없음 | - | - | - | - | - | - | - |
 </tbody></table>
 
-### 최근 10거래일: 2종목
+### 최근 10거래일: 3종목
 
 <table><thead><tr><th>종목</th><th>회사명<br>테마</th><th>점수<br>투자의견</th><th>가격(USD)<br>목표가(USD)</th><th>기술지표</th><th>거래량<br>실적(십억 USD)</th><th>추세<br>예상(십억 USD)</th><th>기간<br>실적기준일</th></tr></thead><tbody>
+<tr><td rowspan="2">SN</td><td>SharkNinja</td><td>95.6점</td><td>수익률 23.55%</td><td rowspan="2">위치 97.5% · 상단 264.04</td><td>거래량 3.40x</td><td>일평균 +2.123%</td><td>10일</td></tr>
+<tr><td>경기소비재</td><td>Strong_buy · 매수 15/15 · 매수비율 100.0%</td><td>249.58 · 여력 -5.0%</td><td>6.40B / 0.92B (+14.4%) / 0.70B (+11.0%)</td><td>8.74B (+36.5%) /  / 1.11B (+12.7%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
 <tr><td rowspan="2">TRGP</td><td>Targa Resources</td><td>90.3점</td><td>수익률 12.14%</td><td rowspan="2">위치 99.7% · 상단 312.24</td><td>거래량 1.47x</td><td>일평균 +1.372%</td><td>10일</td></tr>
 <tr><td>에너지</td><td>Strong_buy · 매수 22/22 · 매수비율 100.0%</td><td>335.47 · 여력 7.5%</td><td>17.03B / 3.33B (+19.6%) / 1.92B (+11.3%)</td><td>23.53B (+38.2%) /  / 2.63B (+11.2%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
 <tr><td rowspan="2">VRSN</td><td>베리사인</td><td>85.1점</td><td>수익률 9.96%</td><td rowspan="2">위치 85.6% · 상단 343.88</td><td>거래량 1.25x</td><td>일평균 +0.894%</td><td>10일</td></tr>
@@ -108,8 +106,8 @@
 - VYLR: daily bars insufficient: 46 (need 127 for 126-day scan)
 
 ## 실행 결과 요약
-- 실행 시작(KST): 2026-12-07T13:05:22+09:00
-- 실행 종료(KST): 2026-12-07T13:05:24+09:00
+- 실행 시작(KST): 2026-12-07T14:05:21+09:00
+- 실행 종료(KST): 2026-12-07T14:05:23+09:00
 - 모드: after_close_daily
 - 전체 대상: 503
 - 고유 요청: 503
