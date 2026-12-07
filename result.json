@@ -1,13 +1,13 @@
 {
   "run": {
-    "started_utc": "2026-12-07T21:05:19+00:00",
-    "finished_utc": "2026-12-07T21:05:22+00:00",
-    "started_kst": "2026-12-08T06:05:19+09:00",
-    "finished_kst": "2026-12-08T06:05:22+09:00",
-    "started_et": "2026-12-07T16:05:19-05:00",
+    "started_utc": "2026-12-07T22:05:45+00:00",
+    "finished_utc": "2026-12-07T22:05:48+00:00",
+    "started_kst": "2026-12-08T07:05:45+09:00",
+    "finished_kst": "2026-12-08T07:05:48+09:00",
+    "started_et": "2026-12-07T17:05:45-05:00",
     "mode": "after_close_daily",
     "market_open_estimate": false,
-    "historical_data_end_utc": "2026-12-07T20:49:19+00:00"
+    "historical_data_end_utc": "2026-12-07T21:49:45+00:00"
   },
   "sources": {
     "constituents": "wikipedia",
@@ -212,7 +212,7 @@
       "recent_5_return_pct": 0.548,
       "ma5_above_ma20": true,
       "ma5_rising": true,
-      "volume_growth_ratio": 1.287,
+      "volume_growth_ratio": 1.288,
       "watch_score": 89.7,
       "symbol": "GPC",
       "name": "Genuine Parts Company",
@@ -239,8 +239,8 @@
         "ma10": 244.088,
         "ma20": 233.6645,
         "ma_aligned": true,
-        "volume_growth_ratio": 3.3157,
-        "up_down_volume_ratio": 2.1433,
+        "volume_growth_ratio": 3.316,
+        "up_down_volume_ratio": 2.1435,
         "drawdown_from_20d_close_high_pct": 0.0,
         "max_single_day_gain_pct": 6.501,
         "quality_filters_pass": true,
@@ -2816,7 +2816,7 @@
     "missing_actuals": 0,
     "missing_forecasts": 0,
     "sec_companyfacts_requests_this_run": 0,
-    "yahoo_symbol_requests_this_run": 2,
+    "yahoo_symbol_requests_this_run": 0,
     "fmp_requests_this_run": 0,
     "cache_stocks": 118,
     "errors": [
