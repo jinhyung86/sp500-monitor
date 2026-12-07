@@ -3205,6 +3205,60 @@
       },
       "sec_at": 0,
       "yahoo_at": 1796659530.6432202
+    },
+    "DG": {
+      "data": {
+        "sector": "Consumer Defensive",
+        "industry": "Discount Stores",
+        "analyst_buy_count": 14,
+        "analyst_buy_pct": 43.8,
+        "analyst_total": 32,
+        "pe": 18.119482,
+        "price_target_usd": 144.86667,
+        "revenue_usd": 42724369000.0,
+        "operating_income_usd": 2203668000.0,
+        "net_income_usd": 1512311000.0,
+        "statement_period": "2026-01-31",
+        "financial_source": "Yahoo Finance annual income statement (unofficial)",
+        "estimated_revenue_usd": 46379712540.0,
+        "estimate_period": "+1y",
+        "estimate_source": "Yahoo Finance analyst revenue estimates (unofficial)",
+        "estimated_net_income_usd": 1830862496.4164999,
+        "estimated_net_income_method": "EPS consensus x current shares (approximation)",
+        "analyst_count_source": "Yahoo Finance recommendation trend (unofficial)",
+        "analyst_consensus": "Buy",
+        "market_source": "Yahoo Finance (unofficial)",
+        "source": "SEC EDGAR / Yahoo Finance"
+      },
+      "sec_at": 0,
+      "yahoo_at": 1796677522.6231344
+    },
+    "GPC": {
+      "data": {
+        "sector": "Consumer Cyclical",
+        "industry": "Auto Parts",
+        "analyst_buy_count": 5,
+        "analyst_buy_pct": 41.7,
+        "analyst_total": 12,
+        "pe": 479.65387,
+        "price_target_usd": 137.7,
+        "revenue_usd": 24300141000.0,
+        "operating_income_usd": 1214612000.0,
+        "net_income_usd": 65945000.0,
+        "statement_period": "2025-12-31",
+        "financial_source": "Yahoo Finance annual income statement (unofficial)",
+        "estimated_revenue_usd": 26464339550.0,
+        "estimate_period": "+1y",
+        "estimate_source": "Yahoo Finance analyst revenue estimates (unofficial)",
+        "estimated_net_income_usd": 1122131656.73034,
+        "estimated_net_income_method": "EPS consensus x current shares (approximation)",
+        "analyst_count_source": "Yahoo Finance recommendation trend (unofficial)",
+        "analyst_consensus": "Buy",
+        "market_source": "Yahoo Finance (unofficial)",
+        "source": "SEC EDGAR / Yahoo Finance"
+      },
+      "sec_at": 0,
+      "yahoo_at": 1796677522.6231344
     }
   }
 }
