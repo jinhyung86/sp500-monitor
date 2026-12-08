@@ -3313,6 +3313,33 @@
       },
       "sec_at": 0,
       "yahoo_at": 1796742325.2808492
+    },
+    "NDAQ": {
+      "data": {
+        "sector": "Financial Services",
+        "industry": "Financial Data & Stock Exchanges",
+        "analyst_buy_count": 14,
+        "analyst_buy_pct": 77.8,
+        "analyst_total": 18,
+        "pe": 31.237839,
+        "price_target_usd": 115.375,
+        "revenue_usd": 8201000000.0,
+        "operating_income_usd": 2433000000.0,
+        "net_income_usd": 1788000000.0,
+        "statement_period": "2025-12-31",
+        "financial_source": "Yahoo Finance annual income statement (unofficial)",
+        "estimated_revenue_usd": 6460234020.0,
+        "estimate_period": "+1y",
+        "estimate_source": "Yahoo Finance analyst revenue estimates (unofficial)",
+        "estimated_net_income_usd": 2635434860.08635,
+        "estimated_net_income_method": "EPS consensus x current shares (approximation)",
+        "analyst_count_source": "Yahoo Finance recommendation trend (unofficial)",
+        "analyst_consensus": "Buy",
+        "market_source": "Yahoo Finance (unofficial)",
+        "source": "SEC EDGAR / Yahoo Finance"
+      },
+      "sec_at": 0,
+      "yahoo_at": 1796753136.3636374
     }
   }
 }
