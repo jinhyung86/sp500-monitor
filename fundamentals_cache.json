@@ -1044,8 +1044,8 @@
       "data": {
         "sector": "Communication Services",
         "industry": "Entertainment",
-        "pe": 13.517242,
-        "revenue_usd": 17126000000.0,
+        "pe": 13.752156,
+        "revenue_usd": 15397000000.0,
         "operating_income_usd": 3496000000.0,
         "net_income_usd": 1685000000.0,
         "statement_period": "2026-06-30",
@@ -1057,7 +1057,7 @@
         "source": "SEC EDGAR / Yahoo Finance"
       },
       "sec_at": 0,
-      "yahoo_at": 1796673921.806917
+      "yahoo_at": 1796760325.025559
     },
     "FOXA": {
       "data": {
