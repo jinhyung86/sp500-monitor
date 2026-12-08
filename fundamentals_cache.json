@@ -3259,6 +3259,60 @@
       },
       "sec_at": 0,
       "yahoo_at": 1796677522.6231344
+    },
+    "CMCSA": {
+      "data": {
+        "sector": "Communication Services",
+        "industry": "Telecom Services",
+        "analyst_buy_count": 9,
+        "analyst_buy_pct": 33.3,
+        "analyst_total": 27,
+        "pe": 8.537974,
+        "price_target_usd": 28.06818,
+        "revenue_usd": 123707000000.0,
+        "operating_income_usd": 20670000000.0,
+        "net_income_usd": 19998000000.0,
+        "statement_period": "2025-12-31",
+        "financial_source": "Yahoo Finance annual income statement (unofficial)",
+        "estimated_revenue_usd": 116430472120.0,
+        "estimate_period": "+1y",
+        "estimate_source": "Yahoo Finance analyst revenue estimates (unofficial)",
+        "estimated_net_income_usd": 12466191852.3412,
+        "estimated_net_income_method": "EPS consensus x current shares (approximation)",
+        "analyst_count_source": "Yahoo Finance recommendation trend (unofficial)",
+        "analyst_consensus": "Hold",
+        "market_source": "Yahoo Finance (unofficial)",
+        "source": "SEC EDGAR / Yahoo Finance"
+      },
+      "sec_at": 0,
+      "yahoo_at": 1796742325.2808492
+    },
+    "META": {
+      "data": {
+        "sector": "Communication Services",
+        "industry": "Internet Content & Information",
+        "analyst_buy_count": 56,
+        "analyst_buy_pct": 90.3,
+        "analyst_total": 62,
+        "pe": 22.529171,
+        "price_target_usd": 844.2607,
+        "revenue_usd": 198382000000.0,
+        "operating_income_usd": 83276000000.0,
+        "net_income_usd": 60458000000.0,
+        "statement_period": "2025-12-31",
+        "financial_source": "Yahoo Finance annual income statement (unofficial)",
+        "estimated_revenue_usd": 313291307170.0,
+        "estimate_period": "+1y",
+        "estimate_source": "Yahoo Finance analyst revenue estimates (unofficial)",
+        "estimated_net_income_usd": 74841681087.99953,
+        "estimated_net_income_method": "EPS consensus x current shares (approximation)",
+        "analyst_count_source": "Yahoo Finance recommendation trend (unofficial)",
+        "analyst_consensus": "Strong_buy",
+        "market_source": "Yahoo Finance (unofficial)",
+        "source": "SEC EDGAR / Yahoo Finance"
+      },
+      "sec_at": 0,
+      "yahoo_at": 1796742325.2808492
     }
   }
 }
