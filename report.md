@@ -4,8 +4,7 @@
 ## 신규 상단 돌파 신호
 
 <table><thead><tr><th>종목</th><th>회사명<br>테마</th><th>점수<br>투자의견</th><th>가격(USD)<br>목표가(USD)</th><th>기술지표</th><th>거래량<br>실적(십억 USD)</th><th>추세<br>예상(십억 USD)</th><th>기간<br>실적기준일</th></tr></thead><tbody>
-<tr><td rowspan="2">BR</td><td>Broadridge Financial Solutions</td><td>28.9점 · 상단돌파</td><td>196.54</td><td rowspan="2">상단 196.03</td><td>거래량 1.54x</td><td>-</td><td>21일</td></tr>
-<tr><td>IT 서비스</td><td>Buy · 매수 6/11 · 매수비율 54.5%</td><td>213.20 · 여력 8.5%</td><td>7.48B / 1.30B (+17.4%) / 1.12B (+15.0%)</td><td>8.26B (+10.4%) /  / 1.32B (+16.0%) · 순이익 근사치(EPS×주식수)</td><td>2026-06-30 </td></tr>
+<tr><td colspan="8">없음</td></tr>
 </tbody></table>
 
 ## 박스권 하단 후보
@@ -17,8 +16,10 @@
 ## 박스권 상단 감시 후보 (85점 이상)
 
 <table><thead><tr><th>종목</th><th>회사명<br>테마</th><th>점수<br>투자의견</th><th>가격(USD)<br>목표가(USD)</th><th>기술지표</th><th>거래량<br>실적(십억 USD)</th><th>추세<br>예상(십억 USD)</th><th>기간<br>실적기준일</th></tr></thead><tbody>
-<tr><td rowspan="2">NDAQ</td><td>나스닥</td><td>97.0점 · B등급</td><td>116.02</td><td rowspan="2">위치 92.4% · 상단 117.12</td><td>거래량 1.15x</td><td>5일 2.81%</td><td>21일</td></tr>
+<tr><td rowspan="2">NDAQ</td><td>나스닥</td><td>97.0점 · B등급</td><td>116.02</td><td rowspan="2">위치 92.4% · 상단 117.12</td><td>거래량 1.16x</td><td>5일 2.81%</td><td>21일</td></tr>
 <tr><td>금융</td><td>Buy · 매수 14/18 · 매수비율 77.8%</td><td>115.38 · 여력 -0.6%</td><td>8.20B / 2.43B (+29.7%) / 1.79B (+21.8%)</td><td>6.46B (-21.2%) /  / 2.64B (+40.8%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
+<tr><td rowspan="2">LDOS</td><td>Leidos</td><td>95.2점 · B등급</td><td>142.33</td><td rowspan="2">위치 88.0% · 상단 145.12</td><td>거래량 1.17x</td><td>5일 7.84%</td><td>21일</td></tr>
+<tr><td>IT 서비스</td><td>Buy · 매수 6/17 · 매수비율 35.3%</td><td>153.73 · 여력 8.0%</td><td>17.17B / 2.10B (+12.2%) / 1.45B (+8.4%)</td><td>18.53B (+7.9%) /  / 1.44B (+7.8%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
 <tr><td rowspan="2">DGX</td><td>Quest Diagnostics</td><td>94.0점 · C등급</td><td>271.62</td><td rowspan="2">위치 85.0% · 상단 274.88</td><td>거래량 1.21x</td><td>5일 0.81%</td><td>21일</td></tr>
 <tr><td>진단·연구</td><td>Buy · 매수 9/17 · 매수비율 52.9%</td><td>257.53 · 여력 -5.2%</td><td>11.04B / 1.56B (+14.1%) / 0.99B (+9.0%)</td><td>12.62B (+14.4%) /  / 1.32B (+10.4%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
 <tr><td rowspan="2">CB</td><td>처브</td><td>91.9점 · C등급</td><td>378.93</td><td rowspan="2">위치 79.8% · 상단 383.61</td><td>거래량 1.16x</td><td>5일 0.56%</td><td>21일</td></tr>
@@ -54,8 +55,8 @@
 - VYLR: daily bars insufficient: 48 (need 127 for 126-day scan)
 
 ## 실행 결과 요약
-- 실행 시작(KST): 2026-12-09T07:05:21+09:00
-- 실행 종료(KST): 2026-12-09T07:05:24+09:00
+- 실행 시작(KST): 2026-12-09T08:05:19+09:00
+- 실행 종료(KST): 2026-12-09T08:05:22+09:00
 - 모드: after_close_daily
 - 전체 대상: 503
 - 고유 요청: 503
