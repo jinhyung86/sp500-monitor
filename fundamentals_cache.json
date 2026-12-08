@@ -1870,7 +1870,7 @@
         "analyst_buy_count": 9,
         "analyst_buy_pct": 36.0,
         "analyst_total": 25,
-        "pe": 13.278653,
+        "pe": 13.281808,
         "price_target_usd": 375.6087,
         "revenue_usd": 60071000000.0,
         "net_income_usd": 10310000000.0,
@@ -1887,7 +1887,7 @@
         "source": "SEC EDGAR / Yahoo Finance"
       },
       "sec_at": 0,
-      "yahoo_at": 1796763923.3859699
+      "yahoo_at": 1796767524.0532737
     },
     "CTAS": {
       "data": {
@@ -3340,6 +3340,33 @@
       },
       "sec_at": 0,
       "yahoo_at": 1796753136.3636374
+    },
+    "BR": {
+      "data": {
+        "sector": "Technology",
+        "industry": "Information Technology Services",
+        "analyst_buy_count": 6,
+        "analyst_buy_pct": 54.5,
+        "analyst_total": 11,
+        "pe": 21.765226,
+        "price_target_usd": 213.2,
+        "revenue_usd": 7476800000.0,
+        "operating_income_usd": 1300600000.0,
+        "net_income_usd": 1124300000.0,
+        "statement_period": "2026-06-30",
+        "financial_source": "Yahoo Finance annual income statement (unofficial)",
+        "estimated_revenue_usd": 8256338820.0,
+        "estimate_period": "+1y",
+        "estimate_source": "Yahoo Finance analyst revenue estimates (unofficial)",
+        "estimated_net_income_usd": 1318194365.33728,
+        "estimated_net_income_method": "EPS consensus x current shares (approximation)",
+        "analyst_count_source": "Yahoo Finance recommendation trend (unofficial)",
+        "analyst_consensus": "Buy",
+        "market_source": "Yahoo Finance (unofficial)",
+        "source": "SEC EDGAR / Yahoo Finance"
+      },
+      "sec_at": 0,
+      "yahoo_at": 1796767524.0532737
     }
   }
 }
