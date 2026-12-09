@@ -566,17 +566,17 @@
         "analyst_buy_count": 12,
         "analyst_total": 23,
         "analyst_buy_pct": 52.2,
-        "price_target_usd": 1414.3,
-        "pe": 34.512535,
+        "price_target_usd": 1453.8,
+        "pe": 35.263012,
         "pb": null,
         "ps": null,
-        "revenue_usd": 8831000000.0,
-        "operating_income_usd": 4189000000.0,
-        "net_income_usd": 2074000000.0,
-        "statement_period": "2025-09-30",
-        "estimated_revenue_usd": 12694339540.0,
+        "revenue_usd": 10557000000.0,
+        "operating_income_usd": 4867000000.0,
+        "net_income_usd": 2107000000.0,
+        "statement_period": "2026-09-30",
+        "estimated_revenue_usd": 13034538080.0,
         "estimated_operating_income_usd": null,
-        "estimated_net_income_usd": 3092337954.6665,
+        "estimated_net_income_usd": 3057641130.3664804,
         "estimate_period": "+1y",
         "source": "Financial Modeling Prep",
         "fetched_utc": "2026-11-11T07:34:59+00:00",
@@ -587,7 +587,7 @@
         "analyst_count_source": "Yahoo Finance recommendation trend (unofficial)"
       },
       "sec_at": 1794383404.9407027,
-      "yahoo_at": 1794385564.450494
+      "yahoo_at": 1796835925.3554523
     },
     "TECH": {
       "data": {
@@ -1870,7 +1870,7 @@
         "analyst_buy_count": 9,
         "analyst_buy_pct": 36.0,
         "analyst_total": 25,
-        "pe": 13.10778,
+        "pe": 13.120925,
         "price_target_usd": 376.86957,
         "revenue_usd": 60071000000.0,
         "net_income_usd": 10310000000.0,
@@ -1887,7 +1887,7 @@
         "source": "SEC EDGAR / Yahoo Finance"
       },
       "sec_at": 0,
-      "yahoo_at": 1796832325.8936992
+      "yahoo_at": 1796835925.3554523
     },
     "CTAS": {
       "data": {
