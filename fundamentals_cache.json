@@ -1870,7 +1870,7 @@
         "analyst_buy_count": 9,
         "analyst_buy_pct": 36.0,
         "analyst_total": 25,
-        "pe": 13.240042,
+        "pe": 13.281808,
         "price_target_usd": 375.6087,
         "revenue_usd": 60071000000.0,
         "net_income_usd": 10310000000.0,
@@ -1887,7 +1887,7 @@
         "source": "SEC EDGAR / Yahoo Finance"
       },
       "sec_at": 0,
-      "yahoo_at": 1796803523.8294837
+      "yahoo_at": 1796807121.3117568
     },
     "CTAS": {
       "data": {
