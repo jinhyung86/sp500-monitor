@@ -1,13 +1,13 @@
 {
   "run": {
-    "started_utc": "2026-12-09T01:05:24+00:00",
-    "finished_utc": "2026-12-09T01:05:25+00:00",
-    "started_kst": "2026-12-09T10:05:24+09:00",
-    "finished_kst": "2026-12-09T10:05:25+09:00",
-    "started_et": "2026-12-08T20:05:24-05:00",
+    "started_utc": "2026-12-09T02:05:25+00:00",
+    "finished_utc": "2026-12-09T02:05:26+00:00",
+    "started_kst": "2026-12-09T11:05:25+09:00",
+    "finished_kst": "2026-12-09T11:05:26+09:00",
+    "started_et": "2026-12-08T21:05:25-05:00",
     "mode": "after_close_daily",
     "market_open_estimate": false,
-    "historical_data_end_utc": "2026-12-09T00:49:24+00:00"
+    "historical_data_end_utc": "2026-12-09T01:49:25+00:00"
   },
   "sources": {
     "constituents": "wikipedia",
@@ -159,9 +159,9 @@
       "breakout_date": "2026-12-08",
       "close": 27.31,
       "prev_close": 25.16,
-      "volume": 54097463.0,
+      "volume": 54098182.0,
       "avg20_volume": 26997475.45,
-      "volume_ratio": 2.0037970994802774,
+      "volume_ratio": 2.0038237316000598,
       "confirmed": true,
       "strong": true,
       "symbol": "CMCSA",
@@ -181,9 +181,9 @@
       "breakout_date": "2026-12-08",
       "close": 116.02,
       "prev_close": 112.36,
-      "volume": 7014886.0,
+      "volume": 7015101.0,
       "avg20_volume": 3143138.4,
-      "volume_ratio": 2.231809455161122,
+      "volume_ratio": 2.231877858130587,
       "confirmed": true,
       "strong": true,
       "symbol": "NDAQ",
