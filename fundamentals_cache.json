@@ -1870,8 +1870,8 @@
         "analyst_buy_count": 9,
         "analyst_buy_pct": 36.0,
         "analyst_total": 25,
-        "pe": 13.240042,
-        "price_target_usd": 375.6087,
+        "pe": 13.166666,
+        "price_target_usd": 376.86957,
         "revenue_usd": 60071000000.0,
         "net_income_usd": 10310000000.0,
         "statement_period": "2025-12-31",
@@ -1879,7 +1879,7 @@
         "estimated_revenue_usd": 51208506400.0,
         "estimate_period": "+1y",
         "estimate_source": "Yahoo Finance analyst revenue estimates (unofficial)",
-        "estimated_net_income_usd": 11260405762.45858,
+        "estimated_net_income_usd": 11257960455.43778,
         "estimated_net_income_method": "EPS consensus x current shares (approximation)",
         "analyst_count_source": "Yahoo Finance recommendation trend (unofficial)",
         "analyst_consensus": "Buy",
@@ -1887,7 +1887,7 @@
         "source": "SEC EDGAR / Yahoo Finance"
       },
       "sec_at": 0,
-      "yahoo_at": 1796825121.5900795
+      "yahoo_at": 1796828727.5326807
     },
     "CTAS": {
       "data": {
@@ -3367,6 +3367,33 @@
       },
       "sec_at": 0,
       "yahoo_at": 1796767524.0532737
+    },
+    "CMG": {
+      "data": {
+        "sector": "Consumer Cyclical",
+        "industry": "Restaurants",
+        "analyst_buy_count": 22,
+        "analyst_buy_pct": 62.9,
+        "analyst_total": 35,
+        "pe": 37.556606,
+        "price_target_usd": 41.09677,
+        "revenue_usd": 11925601000.0,
+        "operating_income_usd": 2012808000.0,
+        "net_income_usd": 1535761000.0,
+        "statement_period": "2025-12-31",
+        "financial_source": "Yahoo Finance annual income statement (unofficial)",
+        "estimated_revenue_usd": 14381785160.0,
+        "estimate_period": "+1y",
+        "estimate_source": "Yahoo Finance analyst revenue estimates (unofficial)",
+        "estimated_net_income_usd": 1677230352.5,
+        "estimated_net_income_method": "EPS consensus x current shares (approximation)",
+        "analyst_count_source": "Yahoo Finance recommendation trend (unofficial)",
+        "analyst_consensus": "Buy",
+        "market_source": "Yahoo Finance (unofficial)",
+        "source": "SEC EDGAR / Yahoo Finance"
+      },
+      "sec_at": 0,
+      "yahoo_at": 1796828727.5326807
     }
   }
 }
