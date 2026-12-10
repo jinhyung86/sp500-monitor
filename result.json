@@ -1,13 +1,13 @@
 {
   "run": {
-    "started_utc": "2026-12-10T19:05:17+00:00",
-    "finished_utc": "2026-12-10T19:05:19+00:00",
-    "started_kst": "2026-12-11T04:05:17+09:00",
-    "finished_kst": "2026-12-11T04:05:19+09:00",
-    "started_et": "2026-12-10T14:05:17-05:00",
+    "started_utc": "2026-12-10T20:05:20+00:00",
+    "finished_utc": "2026-12-10T20:05:22+00:00",
+    "started_kst": "2026-12-11T05:05:20+09:00",
+    "finished_kst": "2026-12-11T05:05:22+09:00",
+    "started_et": "2026-12-10T15:05:20-05:00",
     "mode": "intraday_delayed_sip",
     "market_open_estimate": true,
-    "historical_data_end_utc": "2026-12-10T18:49:17+00:00"
+    "historical_data_end_utc": "2026-12-10T19:49:20+00:00"
   },
   "sources": {
     "constituents": "wikipedia",
@@ -2996,7 +2996,7 @@
     "FOX": {
       "sector": "Communication Services",
       "industry": "Entertainment",
-      "pe": 13.172916,
+      "pe": 13.21875,
       "revenue_usd": 15397000000.0,
       "operating_income_usd": 3496000000.0,
       "net_income_usd": 1685000000.0,
