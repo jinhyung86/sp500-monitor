@@ -4,8 +4,7 @@
 ## 신규 상단 돌파 신호
 
 <table><thead><tr><th>종목</th><th>회사명<br>테마</th><th>점수<br>투자의견</th><th>가격(USD)<br>목표가(USD)</th><th>기술지표</th><th>거래량<br>실적(십억 USD)</th><th>추세<br>예상(십억 USD)</th><th>기간<br>실적기준일</th></tr></thead><tbody>
-<tr><td rowspan="2">ICE</td><td>인터컨티넨털 익스체인지</td><td>42.7점 · 상단돌파</td><td>184.09</td><td rowspan="2">상단 181.76</td><td>거래량 1.50x</td><td>-</td><td>21일</td></tr>
-<tr><td>금융</td><td>Buy · 매수 12/16 · 매수비율 75.0%</td><td>199.13 · 여력 8.2%</td><td>12.64B / 5.00B (+39.5%) / 3.31B (+26.2%)</td><td>11.72B (-7.3%) /  / 4.99B (+42.6%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
+<tr><td colspan="8">없음</td></tr>
 </tbody></table>
 
 ## 박스권 하단 후보
@@ -67,8 +66,8 @@
 - VYLR: daily bars insufficient: 49 (need 127 for 126-day scan)
 
 ## 실행 결과 요약
-- 실행 시작(KST): 2026-12-10T08:05:21+09:00
-- 실행 종료(KST): 2026-12-10T08:05:22+09:00
+- 실행 시작(KST): 2026-12-10T09:05:20+09:00
+- 실행 종료(KST): 2026-12-10T09:05:23+09:00
 - 모드: after_close_daily
 - 전체 대상: 503
 - 고유 요청: 503
