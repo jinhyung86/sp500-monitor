@@ -2755,19 +2755,19 @@
         "sector": "Consumer Cyclical",
         "industry": "Specialty Retail",
         "analyst_buy_count": 17,
-        "analyst_buy_pct": 77.3,
-        "analyst_total": 22,
-        "pe": 34.80347,
-        "price_target_usd": 788.1905,
-        "revenue_usd": 17561101000.0,
+        "analyst_buy_pct": 73.9,
+        "analyst_total": 23,
+        "pe": 34.114338,
+        "price_target_usd": 785.86365,
+        "revenue_usd": 16955849000.0,
         "operating_income_usd": 1033657000.0,
         "net_income_usd": 714448000.0,
         "statement_period": "2026-04-30",
         "financial_source": "Yahoo Finance annual income statement (unofficial)",
-        "estimated_revenue_usd": 21250449060.0,
+        "estimated_revenue_usd": 21327101230.0,
         "estimate_period": "+1y",
         "estimate_source": "Yahoo Finance analyst revenue estimates (unofficial)",
-        "estimated_net_income_usd": 869676055.92503,
+        "estimated_net_income_usd": 884613436.839,
         "estimated_net_income_method": "EPS consensus x current shares (approximation)",
         "analyst_count_source": "Yahoo Finance recommendation trend (unofficial)",
         "analyst_consensus": "Buy",
@@ -2775,7 +2775,7 @@
         "source": "SEC EDGAR / Yahoo Finance"
       },
       "sec_at": 0,
-      "yahoo_at": 1796418321.700259
+      "yahoo_at": 1797023127.283824
     },
     "CHD": {
       "data": {
@@ -3503,6 +3503,60 @@
       },
       "sec_at": 0,
       "yahoo_at": 1796936729.8459427
+    },
+    "CCL": {
+      "data": {
+        "sector": "Consumer Cyclical",
+        "industry": "Travel Services",
+        "analyst_buy_count": 24,
+        "analyst_buy_pct": 80.0,
+        "analyst_total": 30,
+        "pe": 12.929825,
+        "price_target_usd": 34.04444,
+        "revenue_usd": 26621000000.0,
+        "operating_income_usd": 4482000000.0,
+        "net_income_usd": 2760000000.0,
+        "statement_period": "2025-11-30",
+        "financial_source": "Yahoo Finance annual income statement (unofficial)",
+        "estimated_revenue_usd": 28536523250.0,
+        "estimate_period": "+1y",
+        "estimate_source": "Yahoo Finance analyst revenue estimates (unofficial)",
+        "estimated_net_income_usd": 3457611162.3183403,
+        "estimated_net_income_method": "EPS consensus x current shares (approximation)",
+        "analyst_count_source": "Yahoo Finance recommendation trend (unofficial)",
+        "analyst_consensus": "Buy",
+        "market_source": "Yahoo Finance (unofficial)",
+        "source": "SEC EDGAR / Yahoo Finance"
+      },
+      "sec_at": 0,
+      "yahoo_at": 1797023127.283824
+    },
+    "RCL": {
+      "data": {
+        "sector": "Consumer Cyclical",
+        "industry": "Travel Services",
+        "analyst_buy_count": 24,
+        "analyst_buy_pct": 82.8,
+        "analyst_total": 29,
+        "pe": 19.27548,
+        "price_target_usd": 358.37036,
+        "revenue_usd": 17934000000.0,
+        "operating_income_usd": 4910000000.0,
+        "net_income_usd": 4268000000.0,
+        "statement_period": "2025-12-31",
+        "financial_source": "Yahoo Finance annual income statement (unofficial)",
+        "estimated_revenue_usd": 20986102000.0,
+        "estimate_period": "+1y",
+        "estimate_source": "Yahoo Finance analyst revenue estimates (unofficial)",
+        "estimated_net_income_usd": 5499453640.669499,
+        "estimated_net_income_method": "EPS consensus x current shares (approximation)",
+        "analyst_count_source": "Yahoo Finance recommendation trend (unofficial)",
+        "analyst_consensus": "Buy",
+        "market_source": "Yahoo Finance (unofficial)",
+        "source": "SEC EDGAR / Yahoo Finance"
+      },
+      "sec_at": 0,
+      "yahoo_at": 1797023127.283824
     }
   }
 }
