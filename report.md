@@ -16,7 +16,7 @@
 ## 박스권 상단 감시 후보 (85점 이상)
 
 <table><thead><tr><th>종목</th><th>회사명<br>테마</th><th>점수<br>투자의견</th><th>가격(USD)<br>목표가(USD)</th><th>기술지표</th><th>거래량<br>실적(십억 USD)</th><th>추세<br>예상(십억 USD)</th><th>기간<br>실적기준일</th></tr></thead><tbody>
-<tr><td rowspan="2">BR</td><td>Broadridge Financial Solutions</td><td>95.5점 · B등급</td><td>196.97</td><td rowspan="2">위치 88.7% · 상단 199.90</td><td>거래량 1.51x</td><td>5일 5.47%</td><td>21일</td></tr>
+<tr><td rowspan="2">BR</td><td>Broadridge Financial Solutions</td><td>95.5점 · B등급</td><td>196.97</td><td rowspan="2">위치 88.7% · 상단 199.90</td><td>거래량 1.52x</td><td>5일 5.47%</td><td>21일</td></tr>
 <tr><td>IT 서비스</td><td>Buy · 매수 6/11 · 매수비율 54.5%</td><td>213.20 · 여력 8.2%</td><td>7.48B / 1.30B (+17.4%) / 1.12B (+15.0%)</td><td>8.26B (+10.4%) /  / 1.32B (+16.0%) · 순이익 근사치(EPS×주식수)</td><td>2026-06-30 </td></tr>
 <tr><td rowspan="2">CASY</td><td>Casey&#x27;s</td><td>91.9점 · C등급</td><td>739.94</td><td rowspan="2">위치 79.7% · 상단 756.99</td><td>거래량 1.47x</td><td>5일 2.98%</td><td>21일</td></tr>
 <tr><td>경기소비재</td><td>Buy · 매수 17/23 · 매수비율 73.9%</td><td>785.86 · 여력 6.2%</td><td>16.96B / 1.03B (+6.1%) / 0.71B (+4.2%)</td><td>21.33B (+25.8%) /  / 0.88B (+4.1%) · 순이익 근사치(EPS×주식수)</td><td>2026-04-30 </td></tr>
@@ -58,8 +58,8 @@
 - VYLR: daily bars insufficient: 51 (need 127 for 126-day scan)
 
 ## 실행 결과 요약
-- 실행 시작(KST): 2026-12-12T07:05:21+09:00
-- 실행 종료(KST): 2026-12-12T07:05:23+09:00
+- 실행 시작(KST): 2026-12-12T08:05:28+09:00
+- 실행 종료(KST): 2026-12-12T08:05:31+09:00
 - 모드: after_close_daily
 - 전체 대상: 503
 - 고유 요청: 503
