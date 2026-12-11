@@ -1,20 +1,20 @@
 {
   "run": {
-    "started_utc": "2026-12-11T14:05:19+00:00",
-    "finished_utc": "2026-12-11T14:05:21+00:00",
-    "started_kst": "2026-12-11T23:05:19+09:00",
-    "finished_kst": "2026-12-11T23:05:21+09:00",
-    "started_et": "2026-12-11T09:05:19-05:00",
-    "mode": "after_close_daily",
-    "market_open_estimate": false,
-    "historical_data_end_utc": "2026-12-11T13:49:19+00:00"
+    "started_utc": "2026-12-11T15:05:21+00:00",
+    "finished_utc": "2026-12-11T15:05:24+00:00",
+    "started_kst": "2026-12-12T00:05:21+09:00",
+    "finished_kst": "2026-12-12T00:05:24+09:00",
+    "started_et": "2026-12-11T10:05:21-05:00",
+    "mode": "intraday_delayed_sip",
+    "market_open_estimate": true,
+    "historical_data_end_utc": "2026-12-11T14:49:21+00:00"
   },
   "sources": {
     "constituents": "wikipedia",
     "constituent_warning": null,
     "market_data": "Alpaca Market Data",
     "historical_feed": "sip",
-    "snapshot_feed": null,
+    "snapshot_feed": "delayed_sip",
     "adjustment": "split"
   },
   "criteria": {
@@ -109,8 +109,8 @@
       "10d": 0,
       "20d": 0
     },
-    "candidate_price_breakouts": 0,
-    "candidate_volume_validations": 0,
+    "candidate_price_breakouts": 1,
+    "candidate_volume_validations": 1,
     "data_shortage_count": 2,
     "data_shortage_symbols": [
       "HONA",
@@ -120,12 +120,66 @@
     "unrequested_symbols": [],
     "http_requests": {
       "daily": 14,
-      "snapshots": 0,
-      "intraday_5m": 0
+      "snapshots": 7,
+      "intraday_5m": 2
     }
   },
-  "confirmed_signals": [],
-  "new_breakout_signals": [],
+  "confirmed_signals": [
+    {
+      "period": 21,
+      "box_high": 1286.55,
+      "box_low": 1106.5,
+      "box_width": 0.16272028920018067,
+      "first_close": 1245.0,
+      "last_close": 1261.72,
+      "first_last_move": 0.013429718875501928,
+      "valid_box": true,
+      "price": 1290.97,
+      "prev_close": 1261.72,
+      "symbol": "TDG",
+      "name": "트랜스다임 그룹",
+      "mode": "intraday",
+      "last_5m_time_et": "2026-12-11T09:45-05:00",
+      "current_cum_volume": 27641.0,
+      "prior_session_count": 20,
+      "same_time_avg_volume": 14072.25,
+      "volume_ratio": 1.9642203627707011,
+      "confirmed": true,
+      "strong": false,
+      "signal_key": "TDG:21:1286.5500:2026-12-11T09:45-05:00",
+      "quality_score": 47.1,
+      "sector": "Industrials",
+      "industry": "Aerospace & Defense"
+    }
+  ],
+  "new_breakout_signals": [
+    {
+      "period": 21,
+      "box_high": 1286.55,
+      "box_low": 1106.5,
+      "box_width": 0.16272028920018067,
+      "first_close": 1245.0,
+      "last_close": 1261.72,
+      "first_last_move": 0.013429718875501928,
+      "valid_box": true,
+      "price": 1290.97,
+      "prev_close": 1261.72,
+      "symbol": "TDG",
+      "name": "트랜스다임 그룹",
+      "mode": "intraday",
+      "last_5m_time_et": "2026-12-11T09:45-05:00",
+      "current_cum_volume": 27641.0,
+      "prior_session_count": 20,
+      "same_time_avg_volume": 14072.25,
+      "volume_ratio": 1.9642203627707011,
+      "confirmed": true,
+      "strong": false,
+      "signal_key": "TDG:21:1286.5500:2026-12-11T09:45-05:00",
+      "quality_score": 47.1,
+      "sector": "Industrials",
+      "industry": "Aerospace & Defense"
+    }
+  ],
   "upper_box_watch_candidates": [
     {
       "period": 21,
@@ -229,11 +283,11 @@
   "failures": [
     {
       "symbol": "HONA",
-      "reason": "daily bars insufficient: 125 (need 127 for 126-day scan)"
+      "reason": "daily bars insufficient: 125 (need 126 for 126-day scan)"
     },
     {
       "symbol": "VYLR",
-      "reason": "daily bars insufficient: 50 (need 127 for 126-day scan)"
+      "reason": "daily bars insufficient: 50 (need 126 for 126-day scan)"
     }
   ],
   "seen_signal_keys": [
@@ -2297,6 +2351,7 @@
     "TDG:21:1263.4023:2026-12-09T13:45-05:00",
     "TDG:21:1263.4023:2026-12-09T14:45-05:00",
     "TDG:21:1279.9390:2026-12-10T10:45-05:00",
+    "TDG:21:1286.5500:2026-12-11T09:45-05:00",
     "TDG:42:1185.6000:2026-11-02T12:45-05:00",
     "TDG:42:1185.6000:2026-11-02T13:45-05:00",
     "TDG:42:1236.3200:2026-11-09T12:45-05:00",
@@ -2767,6 +2822,33 @@
       "analyst_consensus": "Buy",
       "market_source": "Yahoo Finance (unofficial)",
       "source": "SEC EDGAR / Yahoo Finance"
+    },
+    "TDG": {
+      "sector": "Industrials",
+      "industry": "Aerospace & Defense",
+      "analyst_consensus": "Buy",
+      "analyst_buy_count": 12,
+      "analyst_total": 23,
+      "analyst_buy_pct": 52.2,
+      "price_target_usd": 1453.8,
+      "pe": 35.263012,
+      "pb": null,
+      "ps": null,
+      "revenue_usd": 10557000000.0,
+      "operating_income_usd": 4867000000.0,
+      "net_income_usd": 2107000000.0,
+      "statement_period": "2026-09-30",
+      "estimated_revenue_usd": 13034538080.0,
+      "estimated_operating_income_usd": null,
+      "estimated_net_income_usd": 3057641130.3664804,
+      "estimate_period": "+1y",
+      "source": "Financial Modeling Prep",
+      "fetched_utc": "2026-11-11T07:34:59+00:00",
+      "financial_source": "Yahoo Finance annual income statement (unofficial)",
+      "market_source": "Yahoo Finance (unofficial)",
+      "estimate_source": "Yahoo Finance analyst revenue estimates (unofficial)",
+      "estimated_net_income_method": "EPS consensus x current shares (approximation)",
+      "analyst_count_source": "Yahoo Finance recommendation trend (unofficial)"
     },
     "VRSK": {
       "sector": "Industrials",

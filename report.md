@@ -4,7 +4,8 @@
 ## 신규 상단 돌파 신호
 
 <table><thead><tr><th>종목</th><th>회사명<br>테마</th><th>점수<br>투자의견</th><th>가격(USD)<br>목표가(USD)</th><th>기술지표</th><th>거래량<br>실적(십억 USD)</th><th>추세<br>예상(십억 USD)</th><th>기간<br>실적기준일</th></tr></thead><tbody>
-<tr><td colspan="8">없음</td></tr>
+<tr><td rowspan="2">TDG</td><td>트랜스다임 그룹</td><td>47.1점 · 상단돌파</td><td>1,290.97</td><td rowspan="2">상단 1,286.55</td><td>거래량 1.96x</td><td>-</td><td>21일</td></tr>
+<tr><td>항공우주·방산</td><td>Buy · 매수 12/23 · 매수비율 52.2%</td><td>1,453.80 · 여력 12.6%</td><td>10.56B / 4.87B (+46.1%) / 2.11B (+20.0%)</td><td>13.03B (+23.5%) /  / 3.06B (+23.5%) · 순이익 근사치(EPS×주식수)</td><td>2026-09-30 </td></tr>
 </tbody></table>
 
 ## 박스권 하단 후보
@@ -49,18 +50,18 @@
 ※ 각 종목 첫 줄은 기술적 지표, 둘째 줄은 테마·애널리스트·재무정보입니다. 실적/예상 값은 매출·영업이익·순이익 순서이며 단위는 십억 USD입니다. 목표가 상승여력은 해당 후보 종가 기준입니다. 데이터가 없으면 공백으로 표시합니다.
 
 ## 실패/누락
-- HONA: daily bars insufficient: 125 (need 127 for 126-day scan)
-- VYLR: daily bars insufficient: 50 (need 127 for 126-day scan)
+- HONA: daily bars insufficient: 125 (need 126 for 126-day scan)
+- VYLR: daily bars insufficient: 50 (need 126 for 126-day scan)
 
 ## 실행 결과 요약
-- 실행 시작(KST): 2026-12-11T23:05:19+09:00
-- 실행 종료(KST): 2026-12-11T23:05:21+09:00
-- 모드: after_close_daily
+- 실행 시작(KST): 2026-12-12T00:05:21+09:00
+- 실행 종료(KST): 2026-12-12T00:05:24+09:00
+- 모드: intraday_delayed_sip
 - 전체 대상: 503
 - 고유 요청: 503
 - 상단돌파 계산 완료(21 / 42 / 63 / 126): 503 / 503 / 502 / 501
 - 하단후보 계산 완료(21 / 42 / 63 / 126): 503 / 503 / 502 / 501
-- 후보 5분봉 검증: 0
+- 후보 5분봉 검증: 1
 - 자료부족: 2
 - 미요청: 0
 
