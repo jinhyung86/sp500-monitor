@@ -1,13 +1,13 @@
 {
   "run": {
-    "started_utc": "2026-12-14T16:05:23+00:00",
-    "finished_utc": "2026-12-14T16:05:26+00:00",
-    "started_kst": "2026-12-15T01:05:23+09:00",
-    "finished_kst": "2026-12-15T01:05:26+09:00",
-    "started_et": "2026-12-14T11:05:23-05:00",
+    "started_utc": "2026-12-14T17:05:23+00:00",
+    "finished_utc": "2026-12-14T17:05:27+00:00",
+    "started_kst": "2026-12-15T02:05:23+09:00",
+    "finished_kst": "2026-12-15T02:05:27+09:00",
+    "started_et": "2026-12-14T12:05:23-05:00",
     "mode": "intraday_delayed_sip",
     "market_open_estimate": true,
-    "historical_data_end_utc": "2026-12-14T15:49:23+00:00"
+    "historical_data_end_utc": "2026-12-14T16:49:23+00:00"
   },
   "sources": {
     "constituents": "wikipedia",
@@ -109,8 +109,8 @@
       "10d": 2,
       "20d": 0
     },
-    "candidate_price_breakouts": 2,
-    "candidate_volume_validations": 2,
+    "candidate_price_breakouts": 3,
+    "candidate_volume_validations": 3,
     "data_shortage_count": 1,
     "data_shortage_symbols": [
       "VYLR"
@@ -120,65 +120,11 @@
     "http_requests": {
       "daily": 14,
       "snapshots": 7,
-      "intraday_5m": 4
+      "intraday_5m": 6
     }
   },
-  "confirmed_signals": [
-    {
-      "period": 21,
-      "box_high": 45.7,
-      "box_low": 41.7,
-      "box_width": 0.09592326139088736,
-      "first_close": 44.2,
-      "last_close": 43.96,
-      "first_last_move": -0.005429864253393757,
-      "valid_box": true,
-      "price": 45.72,
-      "prev_close": 43.96,
-      "symbol": "BSX",
-      "name": "Boston Scientific",
-      "mode": "intraday",
-      "last_5m_time_et": "2026-12-14T10:45-05:00",
-      "current_cum_volume": 3671667.0,
-      "prior_session_count": 20,
-      "same_time_avg_volume": 2281109.6,
-      "volume_ratio": 1.6095969259872476,
-      "confirmed": true,
-      "strong": false,
-      "signal_key": "BSX:21:45.7000:2026-12-14T10:45-05:00",
-      "quality_score": 28.4,
-      "sector": "Health Care",
-      "industry": "Health Care Equipment"
-    }
-  ],
-  "new_breakout_signals": [
-    {
-      "period": 21,
-      "box_high": 45.7,
-      "box_low": 41.7,
-      "box_width": 0.09592326139088736,
-      "first_close": 44.2,
-      "last_close": 43.96,
-      "first_last_move": -0.005429864253393757,
-      "valid_box": true,
-      "price": 45.72,
-      "prev_close": 43.96,
-      "symbol": "BSX",
-      "name": "Boston Scientific",
-      "mode": "intraday",
-      "last_5m_time_et": "2026-12-14T10:45-05:00",
-      "current_cum_volume": 3671667.0,
-      "prior_session_count": 20,
-      "same_time_avg_volume": 2281109.6,
-      "volume_ratio": 1.6095969259872476,
-      "confirmed": true,
-      "strong": false,
-      "signal_key": "BSX:21:45.7000:2026-12-14T10:45-05:00",
-      "quality_score": 28.4,
-      "sector": "Health Care",
-      "industry": "Health Care Equipment"
-    }
-  ],
+  "confirmed_signals": [],
+  "new_breakout_signals": [],
   "upper_box_watch_candidates": [
     {
       "period": 21,
@@ -2862,29 +2808,6 @@
       "market_source": "Yahoo Finance (unofficial)",
       "source": "SEC EDGAR / Yahoo Finance"
     },
-    "BSX": {
-      "sector": "Healthcare",
-      "industry": "Medical Devices",
-      "analyst_buy_count": 20,
-      "analyst_buy_pct": 64.5,
-      "analyst_total": 31,
-      "pe": 19.320677,
-      "price_target_usd": 49.88429,
-      "revenue_usd": 20074000000.0,
-      "operating_income_usd": 3971000000.0,
-      "net_income_usd": 2898000000.0,
-      "statement_period": "2025-12-31",
-      "financial_source": "Yahoo Finance annual income statement (unofficial)",
-      "estimated_revenue_usd": 20860579980.0,
-      "estimate_period": "+1y",
-      "estimate_source": "Yahoo Finance analyst revenue estimates (unofficial)",
-      "estimated_net_income_usd": 4536140942.981219,
-      "estimated_net_income_method": "EPS consensus x current shares (approximation)",
-      "analyst_count_source": "Yahoo Finance recommendation trend (unofficial)",
-      "analyst_consensus": "Buy",
-      "market_source": "Yahoo Finance (unofficial)",
-      "source": "SEC EDGAR / Yahoo Finance"
-    },
     "CASY": {
       "sector": "Consumer Cyclical",
       "industry": "Specialty Retail",
@@ -3006,7 +2929,7 @@
     "missing_actuals": 0,
     "missing_forecasts": 0,
     "sec_companyfacts_requests_this_run": 0,
-    "yahoo_symbol_requests_this_run": 1,
+    "yahoo_symbol_requests_this_run": 0,
     "fmp_requests_this_run": 0,
     "cache_stocks": 131,
     "errors": [
