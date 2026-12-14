@@ -3584,6 +3584,33 @@
       },
       "sec_at": 0,
       "yahoo_at": 1797260724.6046014
+    },
+    "BSX": {
+      "data": {
+        "sector": "Healthcare",
+        "industry": "Medical Devices",
+        "analyst_buy_count": 20,
+        "analyst_buy_pct": 64.5,
+        "analyst_total": 31,
+        "pe": 19.320677,
+        "price_target_usd": 49.88429,
+        "revenue_usd": 20074000000.0,
+        "operating_income_usd": 3971000000.0,
+        "net_income_usd": 2898000000.0,
+        "statement_period": "2025-12-31",
+        "financial_source": "Yahoo Finance annual income statement (unofficial)",
+        "estimated_revenue_usd": 20860579980.0,
+        "estimate_period": "+1y",
+        "estimate_source": "Yahoo Finance analyst revenue estimates (unofficial)",
+        "estimated_net_income_usd": 4536140942.981219,
+        "estimated_net_income_method": "EPS consensus x current shares (approximation)",
+        "analyst_count_source": "Yahoo Finance recommendation trend (unofficial)",
+        "analyst_consensus": "Buy",
+        "market_source": "Yahoo Finance (unofficial)",
+        "source": "SEC EDGAR / Yahoo Finance"
+      },
+      "sec_at": 0,
+      "yahoo_at": 1797264326.2765243
     }
   }
 }
