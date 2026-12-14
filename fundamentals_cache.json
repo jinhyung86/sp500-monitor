@@ -3611,6 +3611,86 @@
       },
       "sec_at": 0,
       "yahoo_at": 1797264326.2765243
+    },
+    "BF.B": {
+      "data": {
+        "sector": "Consumer Defensive",
+        "industry": "Beverages - Wineries & Distilleries",
+        "analyst_buy_count": 2,
+        "analyst_buy_pct": 11.1,
+        "analyst_total": 18,
+        "pe": 18.676472,
+        "price_target_usd": 29.08235,
+        "revenue_usd": 5082000000.0,
+        "operating_income_usd": 1152000000.0,
+        "net_income_usd": 715000000.0,
+        "statement_period": "2026-04-30",
+        "financial_source": "Yahoo Finance annual income statement (unofficial)",
+        "estimated_revenue_usd": 3935752690.0,
+        "estimate_period": "+1y",
+        "estimate_source": "Yahoo Finance analyst revenue estimates (unofficial)",
+        "estimated_net_income_usd": 488317463.84808,
+        "estimated_net_income_method": "EPS consensus x current shares (approximation)",
+        "analyst_count_source": "Yahoo Finance recommendation trend (unofficial)",
+        "analyst_consensus": "Hold",
+        "market_source": "Yahoo Finance (unofficial)",
+        "source": "SEC EDGAR / Yahoo Finance"
+      },
+      "sec_at": 0,
+      "yahoo_at": 1797282324.0165658
+    },
+    "GE": {
+      "data": {
+        "sector": "Industrials",
+        "industry": "Aerospace & Defense",
+        "analyst_buy_count": 20,
+        "analyst_buy_pct": 83.3,
+        "analyst_total": 24,
+        "pe": 38.68686,
+        "price_target_usd": 377.36365,
+        "revenue_usd": 45855000000.0,
+        "operating_income_usd": 8680000000.0,
+        "net_income_usd": 8704000000.0,
+        "statement_period": "2025-12-31",
+        "financial_source": "Yahoo Finance annual income statement (unofficial)",
+        "estimated_revenue_usd": 56813419920.0,
+        "estimate_period": "+1y",
+        "estimate_source": "Yahoo Finance analyst revenue estimates (unofficial)",
+        "estimated_net_income_usd": 10308770431.49205,
+        "estimated_net_income_method": "EPS consensus x current shares (approximation)",
+        "analyst_count_source": "Yahoo Finance recommendation trend (unofficial)",
+        "analyst_consensus": "Strong_buy",
+        "market_source": "Yahoo Finance (unofficial)",
+        "source": "SEC EDGAR / Yahoo Finance"
+      },
+      "sec_at": 0,
+      "yahoo_at": 1797282324.0165658
+    },
+    "SKYD": {
+      "data": {
+        "sector": "Communication Services",
+        "industry": "Entertainment",
+        "analyst_buy_count": 6,
+        "analyst_buy_pct": 25.0,
+        "analyst_total": 24,
+        "price_target_usd": 8.86389,
+        "revenue_usd": 29213000000.0,
+        "operating_income_usd": 1608000000.0,
+        "net_income_usd": -6190000000.0,
+        "statement_period": "2024-12-31",
+        "financial_source": "Yahoo Finance annual income statement (unofficial)",
+        "estimated_revenue_usd": 68475838059.0,
+        "estimate_period": "+1y",
+        "estimate_source": "Yahoo Finance analyst revenue estimates (unofficial)",
+        "estimated_net_income_usd": 264621609.21398997,
+        "estimated_net_income_method": "EPS consensus x current shares (approximation)",
+        "analyst_count_source": "Yahoo Finance recommendation trend (unofficial)",
+        "analyst_consensus": "Hold",
+        "market_source": "Yahoo Finance (unofficial)",
+        "source": "SEC EDGAR / Yahoo Finance"
+      },
+      "sec_at": 0,
+      "yahoo_at": 1797282324.0165658
     }
   }
 }
