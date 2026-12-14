@@ -3557,6 +3557,33 @@
       },
       "sec_at": 0,
       "yahoo_at": 1797023127.283824
+    },
+    "INCY": {
+      "data": {
+        "sector": "Healthcare",
+        "industry": "Biotechnology",
+        "analyst_buy_count": 13,
+        "analyst_buy_pct": 44.8,
+        "analyst_total": 29,
+        "pe": 62.711056,
+        "price_target_usd": 134.04,
+        "revenue_usd": 5141242000.0,
+        "operating_income_usd": 1342790000.0,
+        "net_income_usd": 1286650000.0,
+        "statement_period": "2025-12-31",
+        "financial_source": "Yahoo Finance annual income statement (unofficial)",
+        "estimated_revenue_usd": 6313595550.0,
+        "estimate_period": "+1y",
+        "estimate_source": "Yahoo Finance analyst revenue estimates (unofficial)",
+        "estimated_net_income_usd": 1761361406.52024,
+        "estimated_net_income_method": "EPS consensus x current shares (approximation)",
+        "analyst_count_source": "Yahoo Finance recommendation trend (unofficial)",
+        "analyst_consensus": "Buy",
+        "market_source": "Yahoo Finance (unofficial)",
+        "source": "SEC EDGAR / Yahoo Finance"
+      },
+      "sec_at": 0,
+      "yahoo_at": 1797260724.6046014
     }
   }
 }
