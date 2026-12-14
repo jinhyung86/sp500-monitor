@@ -19,11 +19,11 @@
 <table><thead><tr><th>종목</th><th>회사명<br>테마</th><th>점수<br>투자의견</th><th>가격(USD)<br>목표가(USD)</th><th>기술지표</th><th>거래량<br>실적(십억 USD)</th><th>추세<br>예상(십억 USD)</th><th>기간<br>실적기준일</th></tr></thead><tbody>
 <tr><td rowspan="2">CASY</td><td>Casey&#x27;s</td><td>98.6점 · A등급</td><td>757.40</td><td rowspan="2">위치 96.6% · 상단 760.39</td><td>거래량 1.53x</td><td>5일 5.12%</td><td>21일</td></tr>
 <tr><td>경기소비재</td><td>Buy · 매수 17/23 · 매수비율 73.9%</td><td>785.86 · 여력 3.8%</td><td>16.96B / 1.03B (+6.1%) / 0.71B (+4.2%)</td><td>21.33B (+25.8%) /  / 0.88B (+4.1%) · 순이익 근사치(EPS×주식수)</td><td>2026-04-30 </td></tr>
-<tr><td rowspan="2">VRSK</td><td>Verisk Analytics</td><td>92.8점 · C등급</td><td>211.84</td><td rowspan="2">위치 81.9% · 상단 215.86</td><td>거래량 2.46x</td><td>5일 0.45%</td><td>21일</td></tr>
+<tr><td rowspan="2">VRSK</td><td>Verisk Analytics</td><td>92.8점 · C등급</td><td>211.84</td><td rowspan="2">위치 81.9% · 상단 215.86</td><td>거래량 2.52x</td><td>5일 0.45%</td><td>21일</td></tr>
 <tr><td>산업재</td><td>Buy · 매수 11/20 · 매수비율 55.0%</td><td>234.69 · 여력 10.8%</td><td>3.07B / 1.34B (+43.7%) / 0.91B (+29.6%)</td><td>3.44B (+11.8%) /  / 1.12B (+32.5%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
 <tr><td rowspan="2">TDG</td><td>트랜스다임 그룹</td><td>90.5점 · C등급</td><td>1,257.28</td><td rowspan="2">위치 76.3% · 상단 1,304.02</td><td>거래량 1.18x</td><td>5일 4.09%</td><td>21일</td></tr>
 <tr><td>항공우주·방산</td><td>Buy · 매수 12/23 · 매수비율 52.2%</td><td>1,453.80 · 여력 15.6%</td><td>10.56B / 4.87B (+46.1%) / 2.11B (+20.0%)</td><td>13.03B (+23.5%) /  / 3.06B (+23.5%) · 순이익 근사치(EPS×주식수)</td><td>2026-09-30 </td></tr>
-<tr><td rowspan="2">GE</td><td>GE 에어로스페이스</td><td>90.0점 · C등급</td><td>338.40</td><td rowspan="2">위치 75.1% · 상단 349.15</td><td>거래량 1.15x</td><td>5일 1.10%</td><td>21일</td></tr>
+<tr><td rowspan="2">GE</td><td>GE 에어로스페이스</td><td>90.0점 · C등급</td><td>338.40</td><td rowspan="2">위치 75.1% · 상단 349.15</td><td>거래량 1.16x</td><td>5일 1.10%</td><td>21일</td></tr>
 <tr><td>항공우주·방산</td><td>Strong_buy · 매수 20/24 · 매수비율 83.3%</td><td>377.36 · 여력 11.5%</td><td>45.85B / 8.68B (+18.9%) / 8.70B (+19.0%)</td><td>56.81B (+23.9%) /  / 10.31B (+18.1%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
 </tbody></table>
 
@@ -32,7 +32,7 @@
 ### 최근 5거래일: 1종목
 
 <table><thead><tr><th>종목</th><th>회사명<br>테마</th><th>점수<br>투자의견</th><th>가격(USD)<br>목표가(USD)</th><th>기술지표</th><th>거래량<br>실적(십억 USD)</th><th>추세<br>예상(십억 USD)</th><th>기간<br>실적기준일</th></tr></thead><tbody>
-<tr><td rowspan="2">SKYD</td><td>Skydance</td><td>90.1점</td><td>수익률 18.71%</td><td rowspan="2">위치 89.2% · 상단 7.93</td><td>거래량 1.62x</td><td>일평균 +4.395%</td><td>5일</td></tr>
+<tr><td rowspan="2">SKYD</td><td>Skydance</td><td>90.1점</td><td>수익률 18.71%</td><td rowspan="2">위치 89.2% · 상단 7.93</td><td>거래량 1.63x</td><td>일평균 +4.395%</td><td>5일</td></tr>
 <tr><td>엔터테인먼트</td><td>Hold · 매수 6/24 · 매수비율 25.0%</td><td>8.86 · 여력 14.5%</td><td>29.21B / 1.61B (+5.5%) / -6.19B (-21.2%)</td><td>68.48B (+134.4%) /  / 0.26B (+0.4%) · 순이익 근사치(EPS×주식수)</td><td>2024-12-31 </td></tr>
 </tbody></table>
 
@@ -55,8 +55,8 @@
 - VYLR: daily bars insufficient: 52 (need 127 for 126-day scan)
 
 ## 실행 결과 요약
-- 실행 시작(KST): 2026-12-15T06:05:21+09:00
-- 실행 종료(KST): 2026-12-15T06:05:24+09:00
+- 실행 시작(KST): 2026-12-15T07:05:21+09:00
+- 실행 종료(KST): 2026-12-15T07:05:23+09:00
 - 모드: after_close_daily
 - 전체 대상: 503
 - 고유 요청: 503
