@@ -4,7 +4,10 @@
 ## 신규 상단 돌파 신호
 
 <table><thead><tr><th>종목</th><th>회사명<br>테마</th><th>점수<br>투자의견</th><th>가격(USD)<br>목표가(USD)</th><th>기술지표</th><th>거래량<br>실적(십억 USD)</th><th>추세<br>예상(십억 USD)</th><th>기간<br>실적기준일</th></tr></thead><tbody>
-<tr><td colspan="8">없음</td></tr>
+<tr><td rowspan="2">INCY</td><td>Incyte</td><td>58.2점 · 상단돌파 · 강함</td><td>124.26</td><td rowspan="2">상단 124.13</td><td>거래량 2.24x</td><td>-</td><td>42일</td></tr>
+<tr><td>바이오</td><td>Buy · 매수 13/29 · 매수비율 44.8%</td><td>134.04 · 여력 7.9%</td><td>5.14B / 1.34B (+26.1%) / 1.29B (+25.0%)</td><td>6.31B (+22.8%) /  / 1.76B (+27.9%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
+<tr><td rowspan="2">INCY</td><td>Incyte</td><td>54.9점 · 상단돌파 · 강함</td><td>124.26</td><td rowspan="2">상단 124.13</td><td>거래량 2.24x</td><td>-</td><td>21일</td></tr>
+<tr><td>바이오</td><td>Buy · 매수 13/29 · 매수비율 44.8%</td><td>134.04 · 여력 7.9%</td><td>5.14B / 1.34B (+26.1%) / 1.29B (+25.0%)</td><td>6.31B (+22.8%) /  / 1.76B (+27.9%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
 </tbody></table>
 
 ## 박스권 하단 후보
@@ -57,8 +60,8 @@
 - VYLR: daily bars insufficient: 51 (need 126 for 126-day scan)
 
 ## 실행 결과 요약
-- 실행 시작(KST): 2026-12-15T04:05:17+09:00
-- 실행 종료(KST): 2026-12-15T04:05:19+09:00
+- 실행 시작(KST): 2026-12-15T05:05:19+09:00
+- 실행 종료(KST): 2026-12-15T05:05:22+09:00
 - 모드: intraday_delayed_sip
 - 전체 대상: 503
 - 고유 요청: 503
