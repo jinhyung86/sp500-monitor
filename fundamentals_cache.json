@@ -3691,6 +3691,33 @@
       },
       "sec_at": 0,
       "yahoo_at": 1797282324.0165658
+    },
+    "AMT": {
+      "data": {
+        "sector": "Real Estate",
+        "industry": "REIT - Specialty",
+        "analyst_buy_count": 23,
+        "analyst_buy_pct": 88.5,
+        "analyst_total": 26,
+        "pe": 26.978874,
+        "price_target_usd": 217.625,
+        "revenue_usd": 10644600000.0,
+        "operating_income_usd": 4929200000.0,
+        "net_income_usd": 2529500000.0,
+        "statement_period": "2025-12-31",
+        "financial_source": "Yahoo Finance annual income statement (unofficial)",
+        "estimated_revenue_usd": 11415528470.0,
+        "estimate_period": "+1y",
+        "estimate_source": "Yahoo Finance analyst revenue estimates (unofficial)",
+        "estimated_net_income_usd": 3244782001.8196497,
+        "estimated_net_income_method": "EPS consensus x current shares (approximation)",
+        "analyst_count_source": "Yahoo Finance recommendation trend (unofficial)",
+        "analyst_consensus": "Strong_buy",
+        "market_source": "Yahoo Finance (unofficial)",
+        "source": "SEC EDGAR / Yahoo Finance"
+      },
+      "sec_at": 0,
+      "yahoo_at": 1797368725.0102959
     }
   }
 }
