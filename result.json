@@ -1,13 +1,13 @@
 {
   "run": {
-    "started_utc": "2026-12-15T19:05:24+00:00",
-    "finished_utc": "2026-12-15T19:05:28+00:00",
-    "started_kst": "2026-12-16T04:05:24+09:00",
-    "finished_kst": "2026-12-16T04:05:28+09:00",
-    "started_et": "2026-12-15T14:05:24-05:00",
+    "started_utc": "2026-12-15T20:05:20+00:00",
+    "finished_utc": "2026-12-15T20:05:22+00:00",
+    "started_kst": "2026-12-16T05:05:20+09:00",
+    "finished_kst": "2026-12-16T05:05:22+09:00",
+    "started_et": "2026-12-15T15:05:20-05:00",
     "mode": "intraday_delayed_sip",
     "market_open_estimate": true,
-    "historical_data_end_utc": "2026-12-15T18:49:24+00:00"
+    "historical_data_end_utc": "2026-12-15T19:49:20+00:00"
   },
   "sources": {
     "constituents": "wikipedia",
@@ -109,8 +109,8 @@
       "10d": 1,
       "20d": 0
     },
-    "candidate_price_breakouts": 0,
-    "candidate_volume_validations": 0,
+    "candidate_price_breakouts": 1,
+    "candidate_volume_validations": 1,
     "data_shortage_count": 1,
     "data_shortage_symbols": [
       "VYLR"
@@ -120,7 +120,7 @@
     "http_requests": {
       "daily": 14,
       "snapshots": 7,
-      "intraday_5m": 0
+      "intraday_5m": 1
     }
   },
   "confirmed_signals": [],
