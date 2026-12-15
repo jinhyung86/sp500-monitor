@@ -1,13 +1,13 @@
 {
   "run": {
-    "started_utc": "2026-12-15T22:05:21+00:00",
-    "finished_utc": "2026-12-15T22:05:23+00:00",
-    "started_kst": "2026-12-16T07:05:21+09:00",
-    "finished_kst": "2026-12-16T07:05:23+09:00",
-    "started_et": "2026-12-15T17:05:21-05:00",
+    "started_utc": "2026-12-15T23:05:23+00:00",
+    "finished_utc": "2026-12-15T23:05:26+00:00",
+    "started_kst": "2026-12-16T08:05:23+09:00",
+    "finished_kst": "2026-12-16T08:05:26+09:00",
+    "started_et": "2026-12-15T18:05:23-05:00",
     "mode": "after_close_daily",
     "market_open_estimate": false,
-    "historical_data_end_utc": "2026-12-15T21:49:21+00:00"
+    "historical_data_end_utc": "2026-12-15T22:49:23+00:00"
   },
   "sources": {
     "constituents": "wikipedia",
@@ -136,47 +136,18 @@
       "breakout_date": "2026-12-15",
       "close": 765.0,
       "prev_close": 757.4,
-      "volume": 678467.0,
+      "volume": 678479.0,
       "avg20_volume": 446730.05,
-      "volume_ratio": 1.518740456344945,
+      "volume_ratio": 1.5187673182048085,
       "confirmed": true,
       "strong": false,
       "symbol": "CASY",
       "name": "Casey's",
       "mode": "after_close",
-      "signal_key": "CASY:21:760.3900:2026-12-15",
-      "quality_score": 33.2,
-      "sector": "Consumer Staples",
-      "industry": "Food Retail"
+      "signal_key": "CASY:21:760.3900:2026-12-15"
     }
   ],
-  "new_breakout_signals": [
-    {
-      "period": 21,
-      "box_high": 760.39,
-      "box_low": 672.88,
-      "box_width": 0.13005290690762106,
-      "first_close": 712.08,
-      "last_close": 757.4,
-      "first_last_move": 0.06364453432198625,
-      "valid_box": true,
-      "breakout_date": "2026-12-15",
-      "close": 765.0,
-      "prev_close": 757.4,
-      "volume": 678467.0,
-      "avg20_volume": 446730.05,
-      "volume_ratio": 1.518740456344945,
-      "confirmed": true,
-      "strong": false,
-      "symbol": "CASY",
-      "name": "Casey's",
-      "mode": "after_close",
-      "signal_key": "CASY:21:760.3900:2026-12-15",
-      "quality_score": 33.2,
-      "sector": "Consumer Staples",
-      "industry": "Food Retail"
-    }
-  ],
+  "new_breakout_signals": [],
   "upper_box_watch_candidates": [
     {
       "period": 21,
@@ -194,7 +165,7 @@
       "recent_5_return_pct": 0.462,
       "ma5_above_ma20": true,
       "ma5_rising": true,
-      "volume_growth_ratio": 1.238,
+      "volume_growth_ratio": 1.291,
       "watch_score": 94.3,
       "symbol": "AMT",
       "name": "아메리칸 타워",
