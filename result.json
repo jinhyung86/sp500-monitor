@@ -1,13 +1,13 @@
 {
   "run": {
-    "started_utc": "2026-12-15T21:05:22+00:00",
-    "finished_utc": "2026-12-15T21:05:25+00:00",
-    "started_kst": "2026-12-16T06:05:22+09:00",
-    "finished_kst": "2026-12-16T06:05:25+09:00",
-    "started_et": "2026-12-15T16:05:22-05:00",
+    "started_utc": "2026-12-15T22:05:21+00:00",
+    "finished_utc": "2026-12-15T22:05:23+00:00",
+    "started_kst": "2026-12-16T07:05:21+09:00",
+    "finished_kst": "2026-12-16T07:05:23+09:00",
+    "started_et": "2026-12-15T17:05:21-05:00",
     "mode": "after_close_daily",
     "market_open_estimate": false,
-    "historical_data_end_utc": "2026-12-15T20:49:22+00:00"
+    "historical_data_end_utc": "2026-12-15T21:49:21+00:00"
   },
   "sources": {
     "constituents": "wikipedia",
@@ -123,8 +123,60 @@
       "intraday_5m": 0
     }
   },
-  "confirmed_signals": [],
-  "new_breakout_signals": [],
+  "confirmed_signals": [
+    {
+      "period": 21,
+      "box_high": 760.39,
+      "box_low": 672.88,
+      "box_width": 0.13005290690762106,
+      "first_close": 712.08,
+      "last_close": 757.4,
+      "first_last_move": 0.06364453432198625,
+      "valid_box": true,
+      "breakout_date": "2026-12-15",
+      "close": 765.0,
+      "prev_close": 757.4,
+      "volume": 678467.0,
+      "avg20_volume": 446730.05,
+      "volume_ratio": 1.518740456344945,
+      "confirmed": true,
+      "strong": false,
+      "symbol": "CASY",
+      "name": "Casey's",
+      "mode": "after_close",
+      "signal_key": "CASY:21:760.3900:2026-12-15",
+      "quality_score": 33.2,
+      "sector": "Consumer Staples",
+      "industry": "Food Retail"
+    }
+  ],
+  "new_breakout_signals": [
+    {
+      "period": 21,
+      "box_high": 760.39,
+      "box_low": 672.88,
+      "box_width": 0.13005290690762106,
+      "first_close": 712.08,
+      "last_close": 757.4,
+      "first_last_move": 0.06364453432198625,
+      "valid_box": true,
+      "breakout_date": "2026-12-15",
+      "close": 765.0,
+      "prev_close": 757.4,
+      "volume": 678467.0,
+      "avg20_volume": 446730.05,
+      "volume_ratio": 1.518740456344945,
+      "confirmed": true,
+      "strong": false,
+      "symbol": "CASY",
+      "name": "Casey's",
+      "mode": "after_close",
+      "signal_key": "CASY:21:760.3900:2026-12-15",
+      "quality_score": 33.2,
+      "sector": "Consumer Staples",
+      "industry": "Food Retail"
+    }
+  ],
   "upper_box_watch_candidates": [
     {
       "period": 21,
@@ -169,15 +221,15 @@
         "ma10": 731.559,
         "ma20": 713.4425,
         "ma_aligned": true,
-        "volume_growth_ratio": 1.5013,
-        "up_down_volume_ratio": 1.3811,
+        "volume_growth_ratio": 1.5085,
+        "up_down_volume_ratio": 1.3861,
         "drawdown_from_20d_close_high_pct": 0.0,
         "max_single_day_gain_pct": 2.416,
         "quality_filters_pass": true,
         "box_position": 0.9795310755489398,
         "box_high": 766.925,
         "box_period": 21,
-        "quality_score": 91.8,
+        "quality_score": 92.0,
         "symbol": "CASY",
         "name": "Casey's",
         "sector": "Consumer Staples",
@@ -554,6 +606,7 @@
     "CASY:21:732.1651:2026-12-09T14:45-05:00",
     "CASY:21:741.4800:2026-12-10T09:45-05:00",
     "CASY:21:741.4800:2026-12-10T10:45-05:00",
+    "CASY:21:760.3900:2026-12-15",
     "CB:21:359.8400:2026-10-20T09:45-04:00",
     "CB:42:359.8400:2026-10-20T09:45-04:00",
     "CB:42:364.8600:2026-10-30T09:45-04:00",
@@ -2718,7 +2771,7 @@
     "missing_actuals": 0,
     "missing_forecasts": 0,
     "sec_companyfacts_requests_this_run": 0,
-    "yahoo_symbol_requests_this_run": 1,
+    "yahoo_symbol_requests_this_run": 0,
     "fmp_requests_this_run": 0,
     "cache_stocks": 135,
     "errors": [
