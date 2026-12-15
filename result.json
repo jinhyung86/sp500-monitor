@@ -1,20 +1,20 @@
 {
   "run": {
-    "started_utc": "2026-12-15T14:05:24+00:00",
-    "finished_utc": "2026-12-15T14:05:27+00:00",
-    "started_kst": "2026-12-15T23:05:24+09:00",
-    "finished_kst": "2026-12-15T23:05:27+09:00",
-    "started_et": "2026-12-15T09:05:24-05:00",
-    "mode": "after_close_daily",
-    "market_open_estimate": false,
-    "historical_data_end_utc": "2026-12-15T13:49:24+00:00"
+    "started_utc": "2026-12-15T15:05:23+00:00",
+    "finished_utc": "2026-12-15T15:05:25+00:00",
+    "started_kst": "2026-12-16T00:05:23+09:00",
+    "finished_kst": "2026-12-16T00:05:25+09:00",
+    "started_et": "2026-12-15T10:05:23-05:00",
+    "mode": "intraday_delayed_sip",
+    "market_open_estimate": true,
+    "historical_data_end_utc": "2026-12-15T14:49:23+00:00"
   },
   "sources": {
     "constituents": "wikipedia",
     "constituent_warning": null,
     "market_data": "Alpaca Market Data",
     "historical_feed": "sip",
-    "snapshot_feed": null,
+    "snapshot_feed": "delayed_sip",
     "adjustment": "split"
   },
   "criteria": {
@@ -119,7 +119,7 @@
     "unrequested_symbols": [],
     "http_requests": {
       "daily": 14,
-      "snapshots": 0,
+      "snapshots": 7,
       "intraday_5m": 0
     }
   },
@@ -315,7 +315,7 @@
   "failures": [
     {
       "symbol": "VYLR",
-      "reason": "daily bars insufficient: 52 (need 127 for 126-day scan)"
+      "reason": "daily bars insufficient: 52 (need 126 for 126-day scan)"
     }
   ],
   "seen_signal_keys": [
