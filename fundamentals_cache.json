@@ -3718,6 +3718,32 @@
       },
       "sec_at": 0,
       "yahoo_at": 1797368725.0102959
+    },
+    "TRMB": {
+      "data": {
+        "sector": "Technology",
+        "industry": "Scientific & Technical Instruments",
+        "analyst_buy_count": 12,
+        "analyst_buy_pct": 92.3,
+        "analyst_total": 13,
+        "price_target_usd": 74.18182,
+        "revenue_usd": 3587300000.0,
+        "operating_income_usd": 611300000.0,
+        "net_income_usd": 424000000.0,
+        "statement_period": "2025-12-31",
+        "financial_source": "Yahoo Finance annual income statement (unofficial)",
+        "estimated_revenue_usd": 4177495480.0,
+        "estimate_period": "+1y",
+        "estimate_source": "Yahoo Finance analyst revenue estimates (unofficial)",
+        "estimated_net_income_usd": 924197743.3915201,
+        "estimated_net_income_method": "EPS consensus x current shares (approximation)",
+        "analyst_count_source": "Yahoo Finance recommendation trend (unofficial)",
+        "analyst_consensus": "Strong_buy",
+        "market_source": "Yahoo Finance (unofficial)",
+        "source": "SEC EDGAR / Yahoo Finance"
+      },
+      "sec_at": 0,
+      "yahoo_at": 1797440733.6086535
     }
   }
 }

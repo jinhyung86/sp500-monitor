@@ -1,13 +1,13 @@
 {
   "run": {
-    "started_utc": "2026-12-16T16:05:30+00:00",
-    "finished_utc": "2026-12-16T16:05:33+00:00",
-    "started_kst": "2026-12-17T01:05:30+09:00",
-    "finished_kst": "2026-12-17T01:05:33+09:00",
-    "started_et": "2026-12-16T11:05:30-05:00",
+    "started_utc": "2026-12-16T17:05:29+00:00",
+    "finished_utc": "2026-12-16T17:05:33+00:00",
+    "started_kst": "2026-12-17T02:05:29+09:00",
+    "finished_kst": "2026-12-17T02:05:33+09:00",
+    "started_et": "2026-12-16T12:05:29-05:00",
     "mode": "intraday_delayed_sip",
     "market_open_estimate": true,
-    "historical_data_end_utc": "2026-12-16T15:49:30+00:00"
+    "historical_data_end_utc": "2026-12-16T16:49:29+00:00"
   },
   "sources": {
     "constituents": "wikipedia",
@@ -109,8 +109,8 @@
       "10d": 1,
       "20d": 0
     },
-    "candidate_price_breakouts": 0,
-    "candidate_volume_validations": 0,
+    "candidate_price_breakouts": 2,
+    "candidate_volume_validations": 2,
     "data_shortage_count": 1,
     "data_shortage_symbols": [
       "VYLR"
@@ -120,11 +120,65 @@
     "http_requests": {
       "daily": 14,
       "snapshots": 7,
-      "intraday_5m": 0
+      "intraday_5m": 4
     }
   },
-  "confirmed_signals": [],
-  "new_breakout_signals": [],
+  "confirmed_signals": [
+    {
+      "period": 21,
+      "box_high": 56.11,
+      "box_low": 50.39,
+      "box_width": 0.11351458622742605,
+      "first_close": 54.73,
+      "last_close": 51.6,
+      "first_last_move": -0.05718984103782199,
+      "valid_box": true,
+      "price": 56.25,
+      "prev_close": 51.6,
+      "symbol": "TRMB",
+      "name": "Trimble Inc.",
+      "mode": "intraday",
+      "last_5m_time_et": "2026-12-16T11:45-05:00",
+      "current_cum_volume": 2320885.0,
+      "prior_session_count": 20,
+      "same_time_avg_volume": 601231.65,
+      "volume_ratio": 3.8602176049780477,
+      "confirmed": true,
+      "strong": true,
+      "signal_key": "TRMB:21:56.1100:2026-12-16T11:45-05:00",
+      "quality_score": 57.1,
+      "sector": "Information Technology",
+      "industry": "Application Software"
+    }
+  ],
+  "new_breakout_signals": [
+    {
+      "period": 21,
+      "box_high": 56.11,
+      "box_low": 50.39,
+      "box_width": 0.11351458622742605,
+      "first_close": 54.73,
+      "last_close": 51.6,
+      "first_last_move": -0.05718984103782199,
+      "valid_box": true,
+      "price": 56.25,
+      "prev_close": 51.6,
+      "symbol": "TRMB",
+      "name": "Trimble Inc.",
+      "mode": "intraday",
+      "last_5m_time_et": "2026-12-16T11:45-05:00",
+      "current_cum_volume": 2320885.0,
+      "prior_session_count": 20,
+      "same_time_avg_volume": 601231.65,
+      "volume_ratio": 3.8602176049780477,
+      "confirmed": true,
+      "strong": true,
+      "signal_key": "TRMB:21:56.1100:2026-12-16T11:45-05:00",
+      "quality_score": 57.1,
+      "sector": "Information Technology",
+      "industry": "Application Software"
+    }
+  ],
   "upper_box_watch_candidates": [
     {
       "period": 21,
@@ -2334,6 +2388,7 @@
     "TPR:42:125.6900:2026-11-05T12:45-05:00",
     "TPR:42:125.6900:2026-11-05T13:45-05:00",
     "TPR:42:125.6900:2026-11-05T14:45-05:00",
+    "TRMB:21:56.1100:2026-12-16T11:45-05:00",
     "TROW:21:107.4100:2026-11-04T14:45-05:00",
     "TROW:42:110.2600:2026-11-04T14:45-05:00",
     "TRV:21:382.9700:2026-10-15",
@@ -2712,6 +2767,28 @@
       "analyst_consensus": "Buy",
       "market_source": "Yahoo Finance (unofficial)",
       "source": "SEC EDGAR / Yahoo Finance"
+    },
+    "TRMB": {
+      "sector": "Technology",
+      "industry": "Scientific & Technical Instruments",
+      "analyst_buy_count": 12,
+      "analyst_buy_pct": 92.3,
+      "analyst_total": 13,
+      "price_target_usd": 74.18182,
+      "revenue_usd": 3587300000.0,
+      "operating_income_usd": 611300000.0,
+      "net_income_usd": 424000000.0,
+      "statement_period": "2025-12-31",
+      "financial_source": "Yahoo Finance annual income statement (unofficial)",
+      "estimated_revenue_usd": 4177495480.0,
+      "estimate_period": "+1y",
+      "estimate_source": "Yahoo Finance analyst revenue estimates (unofficial)",
+      "estimated_net_income_usd": 924197743.3915201,
+      "estimated_net_income_method": "EPS consensus x current shares (approximation)",
+      "analyst_count_source": "Yahoo Finance recommendation trend (unofficial)",
+      "analyst_consensus": "Strong_buy",
+      "market_source": "Yahoo Finance (unofficial)",
+      "source": "SEC EDGAR / Yahoo Finance"
     }
   },
   "fundamentals_source": "SEC EDGAR + Yahoo Finance (unofficial), cached",
@@ -2719,9 +2796,9 @@
     "missing_actuals": 0,
     "missing_forecasts": 0,
     "sec_companyfacts_requests_this_run": 0,
-    "yahoo_symbol_requests_this_run": 0,
+    "yahoo_symbol_requests_this_run": 1,
     "fmp_requests_this_run": 0,
-    "cache_stocks": 135,
+    "cache_stocks": 136,
     "errors": [
       "SEC ticker map: HTTPError"
     ]
