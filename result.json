@@ -1,13 +1,13 @@
 {
   "run": {
-    "started_utc": "2026-12-16T03:05:24+00:00",
-    "finished_utc": "2026-12-16T03:05:25+00:00",
-    "started_kst": "2026-12-16T12:05:24+09:00",
-    "finished_kst": "2026-12-16T12:05:25+09:00",
-    "started_et": "2026-12-15T22:05:24-05:00",
+    "started_utc": "2026-12-16T04:05:20+00:00",
+    "finished_utc": "2026-12-16T04:05:22+00:00",
+    "started_kst": "2026-12-16T13:05:20+09:00",
+    "finished_kst": "2026-12-16T13:05:22+09:00",
+    "started_et": "2026-12-15T23:05:20-05:00",
     "mode": "after_close_daily",
     "market_open_estimate": false,
-    "historical_data_end_utc": "2026-12-16T02:49:24+00:00"
+    "historical_data_end_utc": "2026-12-16T03:49:20+00:00"
   },
   "sources": {
     "constituents": "wikipedia",
@@ -136,9 +136,9 @@
       "breakout_date": "2026-12-15",
       "close": 765.0,
       "prev_close": 757.4,
-      "volume": 678489.0,
+      "volume": 678490.0,
       "avg20_volume": 446730.05,
-      "volume_ratio": 1.5187897030880282,
+      "volume_ratio": 1.5187919415763502,
       "confirmed": true,
       "strong": false,
       "symbol": "CASY",
