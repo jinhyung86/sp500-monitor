@@ -4,10 +4,12 @@
 ## 신규 상단 돌파 신호
 
 <table><thead><tr><th>종목</th><th>회사명<br>테마</th><th>점수<br>투자의견</th><th>가격(USD)<br>목표가(USD)</th><th>기술지표</th><th>거래량<br>실적(십억 USD)</th><th>추세<br>예상(십억 USD)</th><th>기간<br>실적기준일</th></tr></thead><tbody>
-<tr><td rowspan="2">TRMB</td><td>Trimble Inc.</td><td>64.4점 · 상단돌파 · 강함</td><td>56.52</td><td rowspan="2">상단 56.11</td><td>거래량 3.33x</td><td>-</td><td>21일</td></tr>
-<tr><td>기술</td><td>Strong_buy · 매수 12/13 · 매수비율 92.3%</td><td>74.18 · 여력 31.2%</td><td>3.59B / 0.61B (+17.0%) / 0.42B (+11.8%)</td><td>4.18B (+16.5%) /  / 0.92B (+22.1%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
-<tr><td rowspan="2">BSX</td><td>Boston Scientific</td><td>35.9점 · 상단돌파</td><td>46.17</td><td rowspan="2">상단 46.12</td><td>거래량 1.77x</td><td>-</td><td>21일</td></tr>
-<tr><td>의료기기</td><td>Buy · 매수 20/31 · 매수비율 64.5%</td><td>49.88 · 여력 8.0%</td><td>20.07B / 3.97B (+19.8%) / 2.90B (+14.4%)</td><td>20.86B (+3.9%) /  / 4.54B (+21.7%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
+<tr><td rowspan="2">TRMB</td><td>Trimble Inc.</td><td>69.5점 · 상단돌파 · 강함</td><td>56.72</td><td rowspan="2">상단 56.11</td><td>거래량 3.12x</td><td>-</td><td>21일</td></tr>
+<tr><td>기술</td><td>Strong_buy · 매수 12/13 · 매수비율 92.3%</td><td>74.18 · 여력 30.8%</td><td>3.59B / 0.61B (+17.0%) / 0.42B (+11.8%)</td><td>4.18B (+16.5%) /  / 0.92B (+22.1%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
+<tr><td rowspan="2">BSX</td><td>Boston Scientific</td><td>47.2점 · 상단돌파</td><td>46.30</td><td rowspan="2">상단 46.12</td><td>거래량 1.95x</td><td>-</td><td>21일</td></tr>
+<tr><td>의료기기</td><td>Buy · 매수 20/31 · 매수비율 64.5%</td><td>49.88 · 여력 7.7%</td><td>20.07B / 3.97B (+19.8%) / 2.90B (+14.4%)</td><td>20.86B (+3.9%) /  / 4.54B (+21.7%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
+<tr><td rowspan="2">AMT</td><td>아메리칸 타워</td><td>39.2점 · 상단돌파</td><td>195.76</td><td rowspan="2">상단 193.74</td><td>거래량 1.51x</td><td>-</td><td>21일</td></tr>
+<tr><td>특수목적 리츠</td><td>Strong_buy · 매수 23/26 · 매수비율 88.5%</td><td>217.62 · 여력 11.2%</td><td>10.64B / 4.93B (+46.3%) / 2.53B (+23.8%)</td><td>11.42B (+7.2%) /  / 3.24B (+28.4%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
 </tbody></table>
 
 ## 박스권 하단 후보
@@ -50,8 +52,8 @@
 - VYLR: daily bars insufficient: 53 (need 126 for 126-day scan)
 
 ## 실행 결과 요약
-- 실행 시작(KST): 2026-12-17T03:05:19+09:00
-- 실행 종료(KST): 2026-12-17T03:05:22+09:00
+- 실행 시작(KST): 2026-12-17T04:05:20+09:00
+- 실행 종료(KST): 2026-12-17T04:05:24+09:00
 - 모드: intraday_delayed_sip
 - 전체 대상: 503
 - 고유 요청: 503
