@@ -16,7 +16,7 @@
 ## 박스권 상단 감시 후보 (85점 이상)
 
 <table><thead><tr><th>종목</th><th>회사명<br>테마</th><th>점수<br>투자의견</th><th>가격(USD)<br>목표가(USD)</th><th>기술지표</th><th>거래량<br>실적(십억 USD)</th><th>추세<br>예상(십억 USD)</th><th>기간<br>실적기준일</th></tr></thead><tbody>
-<tr><td rowspan="2">AMT</td><td>아메리칸 타워</td><td>97.4점 · B등급</td><td>195.61</td><td rowspan="2">위치 93.4% · 상단 196.84</td><td>거래량 1.39x</td><td>5일 4.04%</td><td>21일</td></tr>
+<tr><td rowspan="2">AMT</td><td>아메리칸 타워</td><td>97.4점 · B등급</td><td>195.61</td><td rowspan="2">위치 93.4% · 상단 196.84</td><td>거래량 1.40x</td><td>5일 4.04%</td><td>21일</td></tr>
 <tr><td>특수목적 리츠</td><td>Strong_buy · 매수 23/26 · 매수비율 88.5%</td><td>217.62 · 여력 11.3%</td><td>10.64B / 4.93B (+46.3%) / 2.53B (+23.8%)</td><td>11.42B (+7.2%) /  / 3.24B (+28.4%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
 <tr><td rowspan="2">BSX</td><td>Boston Scientific</td><td>94.0점 · B등급</td><td>45.71</td><td rowspan="2">위치 85.0% · 상단 46.41</td><td>거래량 1.20x</td><td>5일 7.00%</td><td>21일</td></tr>
 <tr><td>의료기기</td><td>Buy · 매수 20/31 · 매수비율 64.5%</td><td>49.88 · 여력 9.1%</td><td>20.07B / 3.97B (+19.8%) / 2.90B (+14.4%)</td><td>20.86B (+3.9%) /  / 4.54B (+21.7%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
@@ -54,8 +54,8 @@
 - VYLR: daily bars insufficient: 54 (need 127 for 126-day scan)
 
 ## 실행 결과 요약
-- 실행 시작(KST): 2026-12-17T07:05:22+09:00
-- 실행 종료(KST): 2026-12-17T07:05:25+09:00
+- 실행 시작(KST): 2026-12-17T08:05:29+09:00
+- 실행 종료(KST): 2026-12-17T08:05:31+09:00
 - 모드: after_close_daily
 - 전체 대상: 503
 - 고유 요청: 503

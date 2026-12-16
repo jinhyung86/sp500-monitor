@@ -1,13 +1,13 @@
 {
   "run": {
-    "started_utc": "2026-12-16T22:05:22+00:00",
-    "finished_utc": "2026-12-16T22:05:25+00:00",
-    "started_kst": "2026-12-17T07:05:22+09:00",
-    "finished_kst": "2026-12-17T07:05:25+09:00",
-    "started_et": "2026-12-16T17:05:22-05:00",
+    "started_utc": "2026-12-16T23:05:29+00:00",
+    "finished_utc": "2026-12-16T23:05:31+00:00",
+    "started_kst": "2026-12-17T08:05:29+09:00",
+    "finished_kst": "2026-12-17T08:05:31+09:00",
+    "started_et": "2026-12-16T18:05:29-05:00",
     "mode": "after_close_daily",
     "market_open_estimate": false,
-    "historical_data_end_utc": "2026-12-16T21:49:22+00:00"
+    "historical_data_end_utc": "2026-12-16T22:49:29+00:00"
   },
   "sources": {
     "constituents": "wikipedia",
@@ -136,9 +136,9 @@
       "breakout_date": "2026-12-16",
       "close": 195.61,
       "prev_close": 191.53,
-      "volume": 4162338.0,
+      "volume": 4226393.0,
       "avg20_volume": 2596451.45,
-      "volume_ratio": 1.6030871672951943,
+      "volume_ratio": 1.6277573763222106,
       "confirmed": true,
       "strong": false,
       "symbol": "AMT",
@@ -165,7 +165,7 @@
       "recent_5_return_pct": 4.037,
       "ma5_above_ma20": true,
       "ma5_rising": true,
-      "volume_growth_ratio": 1.389,
+      "volume_growth_ratio": 1.395,
       "watch_score": 97.4,
       "symbol": "AMT",
       "name": "아메리칸 타워",
