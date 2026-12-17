@@ -4,8 +4,8 @@
 ## 신규 상단 돌파 신호
 
 <table><thead><tr><th>종목</th><th>회사명<br>테마</th><th>점수<br>투자의견</th><th>가격(USD)<br>목표가(USD)</th><th>기술지표</th><th>거래량<br>실적(십억 USD)</th><th>추세<br>예상(십억 USD)</th><th>기간<br>실적기준일</th></tr></thead><tbody>
-<tr><td rowspan="2">NTAP</td><td>NetApp</td><td>83.3점 · 상단돌파 · 강함</td><td>190.79</td><td rowspan="2">상단 183.46</td><td>거래량 2.22x</td><td>-</td><td>21일</td></tr>
-<tr><td>인프라 소프트웨어</td><td>Buy · 매수 6/19 · 매수비율 31.6%</td><td>205.80 · 여력 7.9%</td><td>6.92B / 1.70B (+24.5%) / 1.28B (+18.4%)</td><td>9.93B (+43.4%) /  / 2.47B (+24.8%) · 순이익 근사치(EPS×주식수)</td><td>2026-04-30 </td></tr>
+<tr><td rowspan="2">NTAP</td><td>NetApp</td><td>61.4점 · 상단돌파</td><td>191.37</td><td rowspan="2">상단 183.46</td><td>거래량 1.70x</td><td>-</td><td>21일</td></tr>
+<tr><td>인프라 소프트웨어</td><td>Buy · 매수 6/19 · 매수비율 31.6%</td><td>205.80 · 여력 7.5%</td><td>6.92B / 1.70B (+24.5%) / 1.28B (+18.4%)</td><td>9.93B (+43.4%) /  / 2.47B (+24.8%) · 순이익 근사치(EPS×주식수)</td><td>2026-04-30 </td></tr>
 </tbody></table>
 
 ## 박스권 하단 후보
@@ -55,8 +55,8 @@
 - VYLR: daily bars insufficient: 54 (need 126 for 126-day scan)
 
 ## 실행 결과 요약
-- 실행 시작(KST): 2026-12-18T01:05:22+09:00
-- 실행 종료(KST): 2026-12-18T01:05:25+09:00
+- 실행 시작(KST): 2026-12-18T02:05:17+09:00
+- 실행 종료(KST): 2026-12-18T02:05:21+09:00
 - 모드: intraday_delayed_sip
 - 전체 대상: 503
 - 고유 요청: 503
