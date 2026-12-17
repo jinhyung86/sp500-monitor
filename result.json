@@ -1,13 +1,13 @@
 {
   "run": {
-    "started_utc": "2026-12-17T15:05:23+00:00",
-    "finished_utc": "2026-12-17T15:05:26+00:00",
-    "started_kst": "2026-12-18T00:05:23+09:00",
-    "finished_kst": "2026-12-18T00:05:26+09:00",
-    "started_et": "2026-12-17T10:05:23-05:00",
+    "started_utc": "2026-12-17T16:05:22+00:00",
+    "finished_utc": "2026-12-17T16:05:25+00:00",
+    "started_kst": "2026-12-18T01:05:22+09:00",
+    "finished_kst": "2026-12-18T01:05:25+09:00",
+    "started_et": "2026-12-17T11:05:22-05:00",
     "mode": "intraday_delayed_sip",
     "market_open_estimate": true,
-    "historical_data_end_utc": "2026-12-17T14:49:23+00:00"
+    "historical_data_end_utc": "2026-12-17T15:49:22+00:00"
   },
   "sources": {
     "constituents": "wikipedia",
@@ -123,8 +123,62 @@
       "intraday_5m": 4
     }
   },
-  "confirmed_signals": [],
-  "new_breakout_signals": [],
+  "confirmed_signals": [
+    {
+      "period": 21,
+      "box_high": 183.46,
+      "box_low": 154.32,
+      "box_width": 0.1888284085018146,
+      "first_close": 173.04,
+      "last_close": 177.62,
+      "first_last_move": 0.026467868700878583,
+      "valid_box": true,
+      "price": 190.795,
+      "prev_close": 177.62,
+      "symbol": "NTAP",
+      "name": "NetApp",
+      "mode": "intraday",
+      "last_5m_time_et": "2026-12-17T10:45-05:00",
+      "current_cum_volume": 768304.0,
+      "prior_session_count": 20,
+      "same_time_avg_volume": 346675.05,
+      "volume_ratio": 2.2162079445867247,
+      "confirmed": true,
+      "strong": true,
+      "signal_key": "NTAP:21:183.4600:2026-12-17T10:45-05:00",
+      "quality_score": 83.3,
+      "sector": "Information Technology",
+      "industry": "Technology Hardware, Storage & Peripherals"
+    }
+  ],
+  "new_breakout_signals": [
+    {
+      "period": 21,
+      "box_high": 183.46,
+      "box_low": 154.32,
+      "box_width": 0.1888284085018146,
+      "first_close": 173.04,
+      "last_close": 177.62,
+      "first_last_move": 0.026467868700878583,
+      "valid_box": true,
+      "price": 190.795,
+      "prev_close": 177.62,
+      "symbol": "NTAP",
+      "name": "NetApp",
+      "mode": "intraday",
+      "last_5m_time_et": "2026-12-17T10:45-05:00",
+      "current_cum_volume": 768304.0,
+      "prior_session_count": 20,
+      "same_time_avg_volume": 346675.05,
+      "volume_ratio": 2.2162079445867247,
+      "confirmed": true,
+      "strong": true,
+      "signal_key": "NTAP:21:183.4600:2026-12-17T10:45-05:00",
+      "quality_score": 83.3,
+      "sector": "Information Technology",
+      "industry": "Technology Hardware, Storage & Peripherals"
+    }
+  ],
   "upper_box_watch_candidates": [
     {
       "period": 21,
@@ -1931,6 +1985,7 @@
     "NSC:21:329.2030:2026-10-22T12:45-04:00",
     "NSC:21:329.2030:2026-10-22T13:45-04:00",
     "NSC:21:329.2030:2026-10-22T14:45-04:00",
+    "NTAP:21:183.4600:2026-12-17T10:45-05:00",
     "NUE:21:266.0000:2026-10-27",
     "NUE:21:266.0000:2026-10-27T09:45-04:00",
     "NUE:21:266.0000:2026-10-27T11:45-04:00",
@@ -2815,7 +2870,7 @@
       "analyst_total": 26,
       "analyst_buy_pct": 80.8,
       "price_target_usd": 528.24,
-      "pe": 41.89268,
+      "pe": 42.02488,
       "pb": null,
       "ps": null,
       "revenue_usd": 129664000000.0,
@@ -2833,6 +2888,29 @@
       "analyst_count_source": "Yahoo Finance recommendation trend (unofficial)",
       "estimate_source": "Yahoo Finance analyst revenue estimates (unofficial)",
       "estimated_net_income_method": "EPS consensus x current shares (approximation)"
+    },
+    "NTAP": {
+      "sector": "Technology",
+      "industry": "Software - Infrastructure",
+      "analyst_buy_count": 6,
+      "analyst_buy_pct": 31.6,
+      "analyst_total": 19,
+      "pe": 24.269133,
+      "price_target_usd": 205.8,
+      "revenue_usd": 6925000000.0,
+      "operating_income_usd": 1695000000.0,
+      "net_income_usd": 1276000000.0,
+      "statement_period": "2026-04-30",
+      "financial_source": "Yahoo Finance annual income statement (unofficial)",
+      "estimated_revenue_usd": 9932804250.0,
+      "estimate_period": "+1y",
+      "estimate_source": "Yahoo Finance analyst revenue estimates (unofficial)",
+      "estimated_net_income_usd": 2467090905.59766,
+      "estimated_net_income_method": "EPS consensus x current shares (approximation)",
+      "analyst_count_source": "Yahoo Finance recommendation trend (unofficial)",
+      "analyst_consensus": "Buy",
+      "market_source": "Yahoo Finance (unofficial)",
+      "source": "SEC EDGAR / Yahoo Finance"
     },
     "VMRK": {
       "sector": "Real Estate",
@@ -2867,9 +2945,9 @@
     "missing_actuals": 1,
     "missing_forecasts": 0,
     "sec_companyfacts_requests_this_run": 0,
-    "yahoo_symbol_requests_this_run": 1,
+    "yahoo_symbol_requests_this_run": 2,
     "fmp_requests_this_run": 0,
-    "cache_stocks": 136,
+    "cache_stocks": 137,
     "errors": [
       "SEC ticker map: HTTPError"
     ]
