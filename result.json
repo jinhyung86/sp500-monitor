@@ -1,13 +1,13 @@
 {
   "run": {
-    "started_utc": "2026-12-17T08:05:19+00:00",
-    "finished_utc": "2026-12-17T08:05:21+00:00",
-    "started_kst": "2026-12-17T17:05:19+09:00",
-    "finished_kst": "2026-12-17T17:05:21+09:00",
-    "started_et": "2026-12-17T03:05:19-05:00",
+    "started_utc": "2026-12-17T09:05:27+00:00",
+    "finished_utc": "2026-12-17T09:05:30+00:00",
+    "started_kst": "2026-12-17T18:05:27+09:00",
+    "finished_kst": "2026-12-17T18:05:30+09:00",
+    "started_et": "2026-12-17T04:05:27-05:00",
     "mode": "after_close_daily",
     "market_open_estimate": false,
-    "historical_data_end_utc": "2026-12-17T07:49:19+00:00"
+    "historical_data_end_utc": "2026-12-17T08:49:27+00:00"
   },
   "sources": {
     "constituents": "wikipedia",
@@ -136,9 +136,9 @@
       "breakout_date": "2026-12-16",
       "close": 195.61,
       "prev_close": 191.53,
-      "volume": 4226926.0,
+      "volume": 4226924.0,
       "avg20_volume": 2596451.45,
-      "volume_ratio": 1.627962656494116,
+      "volume_ratio": 1.627961886212045,
       "confirmed": true,
       "strong": false,
       "symbol": "AMT",
