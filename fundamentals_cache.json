@@ -2701,19 +2701,19 @@
         "sector": "Communication Services",
         "industry": "Telecom Services",
         "analyst_buy_count": 10,
-        "analyst_buy_pct": 41.7,
-        "analyst_total": 24,
-        "pe": 12.429847,
-        "price_target_usd": 50.10455,
+        "analyst_buy_pct": 43.5,
+        "analyst_total": 23,
+        "pe": 12.364796,
+        "price_target_usd": 49.95455,
         "revenue_usd": 138191000000.0,
         "operating_income_usd": 29259000000.0,
         "net_income_usd": 17174000000.0,
         "statement_period": "2025-12-31",
         "financial_source": "Yahoo Finance annual income statement (unofficial)",
-        "estimated_revenue_usd": 142912888550.0,
+        "estimated_revenue_usd": 142864968590.0,
         "estimate_period": "+1y",
         "estimate_source": "Yahoo Finance analyst revenue estimates (unofficial)",
-        "estimated_net_income_usd": 21991943352.53312,
+        "estimated_net_income_usd": 22031980172.45888,
         "estimated_net_income_method": "EPS consensus x current shares (approximation)",
         "analyst_count_source": "Yahoo Finance recommendation trend (unofficial)",
         "analyst_consensus": "Buy",
@@ -2721,7 +2721,7 @@
         "source": "SEC EDGAR / Yahoo Finance"
       },
       "sec_at": 0,
-      "yahoo_at": 1796400326.9031029
+      "yahoo_at": 1797545135.3249571
     },
     "ADP": {
       "data": {

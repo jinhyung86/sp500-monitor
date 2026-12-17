@@ -24,7 +24,7 @@
 <tr><td>특수목적 리츠</td><td>Buy · 매수 11/22 · 매수비율 50.0%</td><td>222.00 · 여력 20.7%</td><td>2.82B / 1.55B (+55.2%) / 1.05B (+37.4%)</td><td>2.90B (+2.9%) /  / 0.83B (+28.5%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
 <tr><td rowspan="2">IBKR</td><td>Interactive Brokers</td><td>95.5점 · B등급</td><td>80.27</td><td rowspan="2">위치 88.7% · 상단 81.49</td><td>거래량 1.24x</td><td>5일 4.08%</td><td>21일</td></tr>
 <tr><td>자본시장</td><td>Buy · 매수 12/17 · 매수비율 70.6%</td><td>101.85 · 여력 26.9%</td><td>9.93B / 8.79B (+88.5%) / 0.98B (+9.9%)</td><td>8.88B (-10.6%) /  / 1.48B (+16.7%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
-<tr><td rowspan="2">IRM</td><td>Iron Mountain</td><td>93.7점 · C등급</td><td>111.31</td><td rowspan="2">위치 84.1% · 상단 113.16</td><td>거래량 1.17x</td><td>5일 8.64%</td><td>21일</td></tr>
+<tr><td rowspan="2">IRM</td><td>Iron Mountain</td><td>93.7점 · C등급</td><td>111.31</td><td rowspan="2">위치 84.1% · 상단 113.16</td><td>거래량 1.18x</td><td>5일 8.64%</td><td>21일</td></tr>
 <tr><td>특수목적 리츠</td><td>Buy · 매수 12/14 · 매수비율 85.7%</td><td>137.83 · 여력 23.8%</td><td>6.90B / 1.40B (+20.3%) / 0.14B (+2.1%)</td><td>8.75B (+26.7%) /  / 0.81B (+9.2%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
 <tr><td rowspan="2">PLD</td><td>Prologis</td><td>93.2점 · C등급</td><td>129.06</td><td rowspan="2">위치 82.9% · 상단 130.48</td><td>거래량 1.46x</td><td>5일 3.02%</td><td>21일</td></tr>
 <tr><td>물류·산업 리츠</td><td>Buy · 매수 14/17 · 매수비율 82.4%</td><td>151.36 · 여력 17.3%</td><td>8.79B / 3.41B (+38.8%) / 3.33B (+37.9%)</td><td>9.68B (+10.1%) /  / 3.42B (+35.4%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
@@ -34,6 +34,8 @@
 <tr><td>주거용 리츠</td><td>Buy · 매수 11/25 · 매수비율 44.0%</td><td>72.59 · 여력 9.6%</td><td>3.04B / 0.92B (+30.2%) / 1.05B (+34.6%)</td><td>6.57B (+116.0%) /  / -0.15B (-2.3%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
 <tr><td rowspan="2">BSX</td><td>Boston Scientific</td><td>91.2점 · C등급</td><td>45.34</td><td rowspan="2">위치 78.0% · 상단 46.97</td><td>거래량 1.30x</td><td>5일 3.14%</td><td>63일</td></tr>
 <tr><td>의료기기</td><td>Buy · 매수 20/31 · 매수비율 64.5%</td><td>49.88 · 여력 10.0%</td><td>20.07B / 3.97B (+19.8%) / 2.90B (+14.4%)</td><td>20.86B (+3.9%) /  / 4.54B (+21.7%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
+<tr><td rowspan="2">VZ</td><td>버라이즌</td><td>90.3점 · C등급</td><td>48.47</td><td rowspan="2">위치 75.7% · 상단 49.56</td><td>거래량 1.10x</td><td>5일 1.13%</td><td>21일</td></tr>
+<tr><td>통신·미디어</td><td>Buy · 매수 10/23 · 매수비율 43.5%</td><td>49.95 · 여력 3.1%</td><td>138.19B / 29.26B (+21.2%) / 17.17B (+12.4%)</td><td>142.86B (+3.4%) /  / 22.03B (+15.4%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
 </tbody></table>
 
 ## 우상향 종목 (완료된 일봉 기준)
@@ -41,16 +43,16 @@
 ### 최근 5거래일: 2종목
 
 <table><thead><tr><th>종목</th><th>회사명<br>테마</th><th>점수<br>투자의견</th><th>가격(USD)<br>목표가(USD)</th><th>기술지표</th><th>거래량<br>실적(십억 USD)</th><th>추세<br>예상(십억 USD)</th><th>기간<br>실적기준일</th></tr></thead><tbody>
-<tr><td rowspan="2">DDOG</td><td>Datadog</td><td>95.0점</td><td>수익률 21.70%</td><td rowspan="2">위치 97.6% · 상단 202.47</td><td>거래량 1.65x</td><td>일평균 +4.480%</td><td>5일</td></tr>
+<tr><td rowspan="2">DDOG</td><td>Datadog</td><td>95.2점</td><td>수익률 21.70%</td><td rowspan="2">위치 97.6% · 상단 202.47</td><td>거래량 1.65x</td><td>일평균 +4.480%</td><td>5일</td></tr>
 <tr><td>응용 소프트웨어</td><td>Strong_buy · 매수 45/49 · 매수비율 91.8%</td><td>267.51 · 여력 32.9%</td><td>3.43B / -0.04B (-1.3%) / 0.11B (+3.1%)</td><td>5.54B (+61.6%) /  / 1.08B (+19.5%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
-<tr><td rowspan="2">FFIV</td><td>F5, Inc.</td><td>81.5점</td><td>수익률 10.75%</td><td rowspan="2">위치 95.7% · 상단 448.18</td><td>거래량 1.38x</td><td>일평균 +3.086%</td><td>5일</td></tr>
+<tr><td rowspan="2">FFIV</td><td>F5, Inc.</td><td>81.7점</td><td>수익률 10.75%</td><td rowspan="2">위치 95.7% · 상단 448.18</td><td>거래량 1.38x</td><td>일평균 +3.086%</td><td>5일</td></tr>
 <tr><td>인프라 소프트웨어</td><td>Hold · 매수 3/13 · 매수비율 23.1%</td><td>439.67 · 여력 -0.5%</td><td>3.42B / 0.83B (+24.2%) / 0.72B (+21.1%)</td><td>4.02B (+17.8%) /  / 1.10B (+27.3%) · 순이익 근사치(EPS×주식수)</td><td>2026-09-30 </td></tr>
 </tbody></table>
 
 ### 최근 10거래일: 1종목
 
 <table><thead><tr><th>종목</th><th>회사명<br>테마</th><th>점수<br>투자의견</th><th>가격(USD)<br>목표가(USD)</th><th>기술지표</th><th>거래량<br>실적(십억 USD)</th><th>추세<br>예상(십억 USD)</th><th>기간<br>실적기준일</th></tr></thead><tbody>
-<tr><td rowspan="2">AVGO</td><td>브로드컴</td><td>80.7점</td><td>수익률 22.66%</td><td rowspan="2">위치 99.5% · 상단 389.64</td><td>거래량 1.31x</td><td>일평균 +2.356%</td><td>10일</td></tr>
+<tr><td rowspan="2">AVGO</td><td>브로드컴</td><td>80.9점</td><td>수익률 22.66%</td><td rowspan="2">위치 99.5% · 상단 389.64</td><td>거래량 1.32x</td><td>일평균 +2.356%</td><td>10일</td></tr>
 <tr><td>반도체</td><td>Strong_buy · 매수 47/50 · 매수비율 94.0%</td><td>502.07 · 여력 29.0%</td><td>63.89B / 26.07B (+40.8%) / 23.13B (+36.2%)</td><td>280.28B (+338.7%) /  / 146.49B (+52.3%) · 순이익 근사치(EPS×주식수)</td><td>2025-10-31 </td></tr>
 </tbody></table>
 
@@ -66,8 +68,8 @@
 - VYLR: daily bars insufficient: 55 (need 127 for 126-day scan)
 
 ## 실행 결과 요약
-- 실행 시작(KST): 2026-12-18T06:05:21+09:00
-- 실행 종료(KST): 2026-12-18T06:05:24+09:00
+- 실행 시작(KST): 2026-12-18T07:05:32+09:00
+- 실행 종료(KST): 2026-12-18T07:05:35+09:00
 - 모드: after_close_daily
 - 전체 대상: 503
 - 고유 요청: 503
