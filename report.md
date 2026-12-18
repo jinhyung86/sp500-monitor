@@ -10,7 +10,7 @@
 ## 박스권 하단 후보
 
 <table><thead><tr><th>종목</th><th>회사명<br>테마</th><th>점수<br>투자의견</th><th>가격(USD)<br>목표가(USD)</th><th>기술지표</th><th>거래량<br>실적(십억 USD)</th><th>추세<br>예상(십억 USD)</th><th>기간<br>실적기준일</th></tr></thead><tbody>
-<tr><td rowspan="2">VLTO</td><td>Veralto</td><td>18.0점 · 하단 감시</td><td>115.45</td><td rowspan="2">위치 28.9%</td><td>상승/하락 1.33x</td><td>최대일 제외 1.17x</td><td>21일</td></tr>
+<tr><td rowspan="2">VLTO</td><td>Veralto</td><td>18.2점 · 하단 감시</td><td>115.45</td><td rowspan="2">위치 28.9%</td><td>상승/하락 1.33x</td><td>최대일 제외 1.17x</td><td>21일</td></tr>
 <tr><td>산업재</td><td>Buy · 매수 10/17 · 매수비율 58.8%</td><td>126.53 · 여력 9.6%</td><td>5.50B / 1.28B (+23.2%) / 0.94B (+17.1%)</td><td>6.30B (+14.5%) /  / 1.18B (+18.7%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
 </tbody></table>
 
@@ -23,13 +23,13 @@
 <tr><td>특수목적 리츠</td><td>Buy · 매수 12/14 · 매수비율 85.7%</td><td>137.83 · 여력 23.0%</td><td>6.90B / 1.40B (+20.3%) / 0.14B (+2.1%)</td><td>8.75B (+26.7%) /  / 0.81B (+9.2%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
 <tr><td rowspan="2">RVTY</td><td>Revvity</td><td>94.9점 · B등급</td><td>158.05</td><td rowspan="2">위치 87.2% · 상단 160.16</td><td>거래량 1.32x</td><td>5일 7.81%</td><td>21일</td></tr>
 <tr><td>진단·연구</td><td>Buy · 매수 6/19 · 매수비율 31.6%</td><td>168.44 · 여력 6.6%</td><td>2.86B / 0.36B (+12.5%) / 0.24B (+8.4%)</td><td>3.04B (+6.4%) /  / 0.67B (+21.9%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
-<tr><td rowspan="2">TMO</td><td>써모 피셔 사이언티픽</td><td>94.5점 · B등급</td><td>712.39</td><td rowspan="2">위치 86.3% · 상단 721.96</td><td>거래량 1.21x</td><td>5일 5.95%</td><td>21일</td></tr>
+<tr><td rowspan="2">TMO</td><td>써모 피셔 사이언티픽</td><td>94.5점 · B등급</td><td>712.39</td><td rowspan="2">위치 86.3% · 상단 721.96</td><td>거래량 1.22x</td><td>5일 5.95%</td><td>21일</td></tr>
 <tr><td>진단·연구</td><td>Strong_buy · 매수 24/29 · 매수비율 82.8%</td><td>763.82 · 여력 7.2%</td><td>44.56B / 8.11B (+18.2%) / 6.70B (+15.0%)</td><td>50.52B (+13.4%) /  / 10.30B (+20.4%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
-<tr><td rowspan="2">SOLV</td><td>솔벤텀</td><td>93.1점 · C등급</td><td>88.56</td><td rowspan="2">위치 82.7% · 상단 89.63</td><td>거래량 1.41x</td><td>5일 3.86%</td><td>21일</td></tr>
+<tr><td rowspan="2">SOLV</td><td>솔벤텀</td><td>93.1점 · C등급</td><td>88.56</td><td rowspan="2">위치 82.7% · 상단 89.63</td><td>거래량 1.42x</td><td>5일 3.86%</td><td>21일</td></tr>
 <tr><td>의료장비·소모품</td><td>Buy · 매수 10/16 · 매수비율 62.5%</td><td>99.36 · 여력 12.2%</td><td>8.32B / 0.63B (+7.6%) / 1.56B (+18.7%)</td><td>8.56B (+2.8%) /  / 1.29B (+15.1%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
 <tr><td rowspan="2">PCG</td><td>PG&amp;E Corporation</td><td>92.6점 · C등급</td><td>14.72</td><td rowspan="2">위치 81.4% · 상단 14.98</td><td>거래량 1.60x</td><td>5일 2.01%</td><td>21일</td></tr>
 <tr><td>규제 전력</td><td>Buy · 매수 9/17 · 매수비율 52.9%</td><td>18.03 · 여력 22.5%</td><td>24.93B / 4.85B (+19.4%) / 2.70B (+10.8%)</td><td>26.95B (+8.1%) /  / 3.97B (+14.7%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
-<tr><td rowspan="2">DHR</td><td>다나허</td><td>92.2점 · C등급</td><td>233.17</td><td rowspan="2">위치 80.6% · 상단 238.46</td><td>거래량 1.43x</td><td>5일 4.29%</td><td>63일</td></tr>
+<tr><td rowspan="2">DHR</td><td>다나허</td><td>92.2점 · C등급</td><td>233.17</td><td rowspan="2">위치 80.6% · 상단 238.46</td><td>거래량 1.44x</td><td>5일 4.29%</td><td>63일</td></tr>
 <tr><td>진단·연구</td><td>Strong_buy · 매수 21/25 · 매수비율 84.0%</td><td>263.05 · 여력 12.8%</td><td>24.57B / 4.69B (+19.1%) / 3.61B (+14.7%)</td><td>28.25B (+15.0%) /  / 6.55B (+23.2%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
 <tr><td rowspan="2">TDY</td><td>Teledyne Technologies</td><td>91.3점 · C등급</td><td>665.99</td><td rowspan="2">위치 78.2% · 상단 687.45</td><td>거래량 1.24x</td><td>5일 2.91%</td><td>42일</td></tr>
 <tr><td>기술</td><td>Buy · 매수 10/13 · 매수비율 76.9%</td><td>770.62 · 여력 15.7%</td><td>6.12B / 1.15B (+18.8%) / 0.89B (+14.6%)</td><td>7.04B (+15.1%) /  / 1.28B (+18.1%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
@@ -52,14 +52,14 @@
 ### 최근 10거래일: 1종목
 
 <table><thead><tr><th>종목</th><th>회사명<br>테마</th><th>점수<br>투자의견</th><th>가격(USD)<br>목표가(USD)</th><th>기술지표</th><th>거래량<br>실적(십억 USD)</th><th>추세<br>예상(십억 USD)</th><th>기간<br>실적기준일</th></tr></thead><tbody>
-<tr><td rowspan="2">AVGO</td><td>브로드컴</td><td>90.2점</td><td>수익률 26.06%</td><td rowspan="2">위치 96.6% · 상단 395.00</td><td>거래량 1.54x</td><td>일평균 +2.752%</td><td>10일</td></tr>
+<tr><td rowspan="2">AVGO</td><td>브로드컴</td><td>90.3점</td><td>수익률 26.06%</td><td rowspan="2">위치 96.6% · 상단 395.00</td><td>거래량 1.55x</td><td>일평균 +2.752%</td><td>10일</td></tr>
 <tr><td>반도체</td><td>Strong_buy · 매수 47/50 · 매수비율 94.0%</td><td>502.07 · 여력 28.4%</td><td>63.89B / 26.07B (+40.8%) / 23.13B (+36.2%)</td><td>280.28B (+338.7%) /  / 146.49B (+52.3%) · 순이익 근사치(EPS×주식수)</td><td>2025-10-31 </td></tr>
 </tbody></table>
 
 ### 최근 20거래일: 1종목
 
 <table><thead><tr><th>종목</th><th>회사명<br>테마</th><th>점수<br>투자의견</th><th>가격(USD)<br>목표가(USD)</th><th>기술지표</th><th>거래량<br>실적(십억 USD)</th><th>추세<br>예상(십억 USD)</th><th>기간<br>실적기준일</th></tr></thead><tbody>
-<tr><td rowspan="2">CSCO</td><td>시스코 시스템즈</td><td>89.6점</td><td>수익률 44.49%</td><td rowspan="2">위치 96.8% · 상단 132.32</td><td>거래량 1.74x</td><td>일평균 +1.784%</td><td>20일</td></tr>
+<tr><td rowspan="2">CSCO</td><td>시스코 시스템즈</td><td>89.8점</td><td>수익률 44.49%</td><td rowspan="2">위치 96.8% · 상단 132.32</td><td>거래량 1.76x</td><td>일평균 +1.784%</td><td>20일</td></tr>
 <tr><td>통신장비</td><td>Buy · 매수 18/28 · 매수비율 64.3%</td><td>129.04 · 여력 -1.5%</td><td>63.33B / 16.06B (+25.4%) / 13.27B (+21.0%)</td><td>81.60B (+28.9%) /  / 23.85B (+29.2%) · 순이익 근사치(EPS×주식수)</td><td>2026-07-31 </td></tr>
 </tbody></table>
 
@@ -69,8 +69,8 @@
 - VYLR: daily bars insufficient: 56 (need 127 for 126-day scan)
 
 ## 실행 결과 요약
-- 실행 시작(KST): 2026-12-19T07:05:40+09:00
-- 실행 종료(KST): 2026-12-19T07:05:42+09:00
+- 실행 시작(KST): 2026-12-19T08:05:35+09:00
+- 실행 종료(KST): 2026-12-19T08:05:37+09:00
 - 모드: after_close_daily
 - 전체 대상: 503
 - 고유 요청: 503
