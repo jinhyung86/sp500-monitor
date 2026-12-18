@@ -1,13 +1,13 @@
 {
   "run": {
-    "started_utc": "2026-12-18T04:05:46+00:00",
-    "finished_utc": "2026-12-18T04:05:49+00:00",
-    "started_kst": "2026-12-18T13:05:46+09:00",
-    "finished_kst": "2026-12-18T13:05:49+09:00",
-    "started_et": "2026-12-17T23:05:46-05:00",
+    "started_utc": "2026-12-18T05:05:26+00:00",
+    "finished_utc": "2026-12-18T05:05:29+00:00",
+    "started_kst": "2026-12-18T14:05:26+09:00",
+    "finished_kst": "2026-12-18T14:05:29+09:00",
+    "started_et": "2026-12-18T00:05:26-05:00",
     "mode": "after_close_daily",
     "market_open_estimate": false,
-    "historical_data_end_utc": "2026-12-18T03:49:46+00:00"
+    "historical_data_end_utc": "2026-12-18T04:49:26+00:00"
   },
   "sources": {
     "constituents": "wikipedia",
@@ -375,8 +375,8 @@
         "ma10": 182.521,
         "ma20": 177.085,
         "ma_aligned": true,
-        "volume_growth_ratio": 1.6538,
-        "up_down_volume_ratio": 1.5027,
+        "volume_growth_ratio": 1.6539,
+        "up_down_volume_ratio": 1.5028,
         "drawdown_from_20d_close_high_pct": 0.0,
         "max_single_day_gain_pct": 8.014,
         "quality_filters_pass": true,
@@ -436,7 +436,7 @@
         "ma20": 330.328,
         "ma_aligned": true,
         "volume_growth_ratio": 1.3264,
-        "up_down_volume_ratio": 1.4168,
+        "up_down_volume_ratio": 1.4169,
         "drawdown_from_20d_close_high_pct": 0.0,
         "max_single_day_gain_pct": 8.721,
         "quality_filters_pass": true,
