@@ -501,20 +501,20 @@
         "sector": "Healthcare",
         "industry": "Medical Instruments & Supplies",
         "analyst_consensus": "Buy",
-        "analyst_buy_count": 8,
-        "analyst_total": 15,
-        "analyst_buy_pct": 53.3,
-        "price_target_usd": 97.69231,
-        "pe": 101.213486,
+        "analyst_buy_count": 10,
+        "analyst_total": 16,
+        "analyst_buy_pct": 62.5,
+        "price_target_usd": 99.35714,
+        "pe": 100.03371,
         "pb": null,
         "ps": null,
         "revenue_usd": 8325000000.0,
         "operating_income_usd": 632000000.0,
         "net_income_usd": 1556000000.0,
         "statement_period": "2025-12-31",
-        "estimated_revenue_usd": 8552452100.0,
+        "estimated_revenue_usd": 8560855180.0,
         "estimated_operating_income_usd": null,
-        "estimated_net_income_usd": 1269260201.19261,
+        "estimated_net_income_usd": 1288823939.60628,
         "estimate_period": "+1y",
         "source": "Financial Modeling Prep",
         "fetched_utc": "2026-11-11T07:34:56+00:00",
@@ -525,7 +525,7 @@
         "estimated_net_income_method": "EPS consensus x current shares (approximation)"
       },
       "sec_at": 1794383404.9407027,
-      "yahoo_at": 1794387928.399552
+      "yahoo_at": 1797613538.1427073
     },
     "SPG": {
       "data": {
@@ -4014,6 +4014,33 @@
       },
       "sec_at": 0,
       "yahoo_at": 1797609932.1309867
+    },
+    "DRI": {
+      "data": {
+        "sector": "Consumer Cyclical",
+        "industry": "Restaurants",
+        "analyst_buy_count": 19,
+        "analyst_buy_pct": 63.3,
+        "analyst_total": 30,
+        "pe": 24.055824,
+        "price_target_usd": 244.2963,
+        "revenue_usd": 13210900000.0,
+        "operating_income_usd": 1606600000.0,
+        "net_income_usd": 1206700000.0,
+        "statement_period": "2026-05-31",
+        "financial_source": "Yahoo Finance annual income statement (unofficial)",
+        "estimated_revenue_usd": 14544475800.0,
+        "estimate_period": "+1y",
+        "estimate_source": "Yahoo Finance analyst revenue estimates (unofficial)",
+        "estimated_net_income_usd": 1406267313.98616,
+        "estimated_net_income_method": "EPS consensus x current shares (approximation)",
+        "analyst_count_source": "Yahoo Finance recommendation trend (unofficial)",
+        "analyst_consensus": "Buy",
+        "market_source": "Yahoo Finance (unofficial)",
+        "source": "SEC EDGAR / Yahoo Finance"
+      },
+      "sec_at": 0,
+      "yahoo_at": 1797613538.1427073
     }
   }
 }
