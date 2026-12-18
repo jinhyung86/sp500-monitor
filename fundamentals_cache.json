@@ -4230,6 +4230,33 @@
       },
       "sec_at": 0,
       "yahoo_at": 1797627940.4145684
+    },
+    "VLTO": {
+      "data": {
+        "sector": "Industrials",
+        "industry": "Pollution & Treatment Controls",
+        "analyst_buy_count": 10,
+        "analyst_buy_pct": 58.8,
+        "analyst_total": 17,
+        "pe": 28.718904,
+        "price_target_usd": 126.53333,
+        "revenue_usd": 5503000000.0,
+        "operating_income_usd": 1277000000.0,
+        "net_income_usd": 940000000.0,
+        "statement_period": "2025-12-31",
+        "financial_source": "Yahoo Finance annual income statement (unofficial)",
+        "estimated_revenue_usd": 6303601880.0,
+        "estimate_period": "+1y",
+        "estimate_source": "Yahoo Finance analyst revenue estimates (unofficial)",
+        "estimated_net_income_usd": 1181615773.43872,
+        "estimated_net_income_method": "EPS consensus x current shares (approximation)",
+        "analyst_count_source": "Yahoo Finance recommendation trend (unofficial)",
+        "analyst_consensus": "Buy",
+        "market_source": "Yahoo Finance (unofficial)",
+        "source": "SEC EDGAR / Yahoo Finance"
+      },
+      "sec_at": 0,
+      "yahoo_at": 1797631542.0634296
     }
   }
 }
