@@ -4,17 +4,13 @@
 ## 신규 상단 돌파 신호
 
 <table><thead><tr><th>종목</th><th>회사명<br>테마</th><th>점수<br>투자의견</th><th>가격(USD)<br>목표가(USD)</th><th>기술지표</th><th>거래량<br>실적(십억 USD)</th><th>추세<br>예상(십억 USD)</th><th>기간<br>실적기준일</th></tr></thead><tbody>
-<tr><td rowspan="2">CCL</td><td>Carnival Corporation</td><td>83.3점 · 상단돌파 · 강함</td><td>31.41</td><td rowspan="2">상단 30.52</td><td>거래량 4.03x</td><td>-</td><td>21일</td></tr>
-<tr><td>경기소비재</td><td>Buy · 매수 24/30 · 매수비율 80.0%</td><td>34.04 · 여력 8.4%</td><td>26.62B / 4.48B (+16.8%) / 2.76B (+10.4%)</td><td>28.54B (+7.2%) /  / 3.46B (+12.1%) · 순이익 근사치(EPS×주식수)</td><td>2025-11-30 </td></tr>
-<tr><td rowspan="2">AMT</td><td>아메리칸 타워</td><td>65.0점 · 상단돌파 · 강함</td><td>198.37</td><td rowspan="2">상단 196.84</td><td>거래량 2.01x</td><td>-</td><td>21일</td></tr>
-<tr><td>특수목적 리츠</td><td>Strong_buy · 매수 23/26 · 매수비율 88.5%</td><td>217.62 · 여력 9.7%</td><td>10.64B / 4.93B (+46.3%) / 2.53B (+23.8%)</td><td>11.42B (+7.2%) /  / 3.24B (+28.4%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
-<tr><td rowspan="2">CCI</td><td>크라운 캐슬</td><td>59.4점 · 상단돌파</td><td>90.14</td><td rowspan="2">상단 88.63</td><td>거래량 1.76x</td><td>-</td><td>21일</td></tr>
-<tr><td>특수목적 리츠</td><td>Buy · 매수 12/23 · 매수비율 52.2%</td><td>94.61 · 여력 5.0%</td><td>4.26B / 2.09B (+48.9%) / 0.44B (+10.4%)</td><td>4.10B (-3.9%) /  / 1.25B (+30.6%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
-<tr><td rowspan="2">DRI</td><td>Darden Restaurants</td><td>56.9점 · 상단돌파 · 강함</td><td>246.87</td><td rowspan="2">상단 246.83</td><td>거래량 4.82x</td><td>-</td><td>42일</td></tr>
-<tr><td>경기소비재</td><td>Buy · 매수 19/30 · 매수비율 63.3%</td><td>244.30 · 여력 -1.0%</td><td>13.21B / 1.61B (+12.2%) / 1.21B (+9.1%)</td><td>14.54B (+10.1%) /  / 1.41B (+9.7%) · 순이익 근사치(EPS×주식수)</td><td>2026-05-31 </td></tr>
-<tr><td rowspan="2">DRI</td><td>Darden Restaurants</td><td>53.6점 · 상단돌파 · 강함</td><td>246.87</td><td rowspan="2">상단 246.83</td><td>거래량 4.82x</td><td>-</td><td>21일</td></tr>
-<tr><td>경기소비재</td><td>Buy · 매수 19/30 · 매수비율 63.3%</td><td>244.30 · 여력 -1.0%</td><td>13.21B / 1.61B (+12.2%) / 1.21B (+9.1%)</td><td>14.54B (+10.1%) /  / 1.41B (+9.7%) · 순이익 근사치(EPS×주식수)</td><td>2026-05-31 </td></tr>
-<tr><td rowspan="2">SBAC</td><td>SBA Communications</td><td>42.3점 · 상단돌파</td><td>187.64</td><td rowspan="2">상단 185.91</td><td>거래량 1.62x</td><td>-</td><td>21일</td></tr>
+<tr><td rowspan="2">CCL</td><td>Carnival Corporation</td><td>83.3점 · 상단돌파 · 강함</td><td>31.47</td><td rowspan="2">상단 30.52</td><td>거래량 3.82x</td><td>-</td><td>21일</td></tr>
+<tr><td>경기소비재</td><td>Buy · 매수 24/30 · 매수비율 80.0%</td><td>34.04 · 여력 8.2%</td><td>26.62B / 4.48B (+16.8%) / 2.76B (+10.4%)</td><td>28.54B (+7.2%) /  / 3.46B (+12.1%) · 순이익 근사치(EPS×주식수)</td><td>2025-11-30 </td></tr>
+<tr><td rowspan="2">CCI</td><td>크라운 캐슬</td><td>54.9점 · 상단돌파</td><td>90.02</td><td rowspan="2">상단 88.63</td><td>거래량 1.70x</td><td>-</td><td>21일</td></tr>
+<tr><td>특수목적 리츠</td><td>Buy · 매수 12/23 · 매수비율 52.2%</td><td>94.61 · 여력 5.1%</td><td>4.26B / 2.09B (+48.9%) / 0.44B (+10.4%)</td><td>4.10B (-3.9%) /  / 1.25B (+30.6%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
+<tr><td rowspan="2">AMT</td><td>아메리칸 타워</td><td>45.9점 · 상단돌파</td><td>197.90</td><td rowspan="2">상단 196.84</td><td>거래량 1.86x</td><td>-</td><td>21일</td></tr>
+<tr><td>특수목적 리츠</td><td>Strong_buy · 매수 23/26 · 매수비율 88.5%</td><td>217.62 · 여력 10.0%</td><td>10.64B / 4.93B (+46.3%) / 2.53B (+23.8%)</td><td>11.42B (+7.2%) /  / 3.24B (+28.4%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
+<tr><td rowspan="2">SBAC</td><td>SBA Communications</td><td>38.9점 · 상단돌파</td><td>187.59</td><td rowspan="2">상단 185.91</td><td>거래량 1.55x</td><td>-</td><td>21일</td></tr>
 <tr><td>특수목적 리츠</td><td>Buy · 매수 11/22 · 매수비율 50.0%</td><td>222.00 · 여력 18.3%</td><td>2.82B / 1.55B (+55.2%) / 1.05B (+37.4%)</td><td>2.90B (+2.9%) /  / 0.83B (+28.5%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
 </tbody></table>
 
@@ -79,8 +75,8 @@
 - VYLR: daily bars insufficient: 55 (need 126 for 126-day scan)
 
 ## 실행 결과 요약
-- 실행 시작(KST): 2026-12-19T03:05:28+09:00
-- 실행 종료(KST): 2026-12-19T03:05:34+09:00
+- 실행 시작(KST): 2026-12-19T04:05:27+09:00
+- 실행 종료(KST): 2026-12-19T04:05:32+09:00
 - 모드: intraday_delayed_sip
 - 전체 대상: 503
 - 고유 요청: 503
