@@ -801,20 +801,20 @@
       "data": {
         "sector": "Real Estate",
         "industry": "REIT - Specialty",
-        "analyst_buy_count": 30,
-        "analyst_buy_pct": 85.7,
-        "analyst_total": 35,
-        "pe": 64.14775,
-        "price_target_usd": 1234.875,
+        "analyst_buy_count": 29,
+        "analyst_buy_pct": 87.9,
+        "analyst_total": 33,
+        "pe": 63.861565,
+        "price_target_usd": 1230.4375,
         "revenue_usd": 9217000000.0,
         "operating_income_usd": 1966000000.0,
         "net_income_usd": 1350000000.0,
         "statement_period": "2025-12-31",
         "financial_source": "Yahoo Finance annual income statement (unofficial)",
-        "estimated_revenue_usd": 11520194910.0,
+        "estimated_revenue_usd": 11526167000.0,
         "estimate_period": "+1y",
         "estimate_source": "Yahoo Finance analyst revenue estimates (unofficial)",
-        "estimated_net_income_usd": 2048563241.01,
+        "estimated_net_income_usd": 2023981472.00106,
         "estimated_net_income_method": "EPS consensus x current shares (approximation)",
         "analyst_count_source": "Yahoo Finance recommendation trend (unofficial)",
         "analyst_consensus": "Strong_buy",
@@ -822,7 +822,7 @@
         "source": "SEC EDGAR / Yahoo Finance"
       },
       "sec_at": 0,
-      "yahoo_at": 1794431158.5241296
+      "yahoo_at": 1797606333.0827496
     },
     "ETR": {
       "data": {
@@ -3211,17 +3211,17 @@
       "data": {
         "sector": "Consumer Defensive",
         "industry": "Discount Stores",
-        "analyst_buy_count": 14,
-        "analyst_buy_pct": 43.8,
+        "analyst_buy_count": 15,
+        "analyst_buy_pct": 46.9,
         "analyst_total": 32,
-        "pe": 18.119482,
-        "price_target_usd": 144.86667,
+        "pe": 17.768845,
+        "price_target_usd": 146.9,
         "revenue_usd": 42724369000.0,
         "operating_income_usd": 2203668000.0,
         "net_income_usd": 1512311000.0,
         "statement_period": "2026-01-31",
         "financial_source": "Yahoo Finance annual income statement (unofficial)",
-        "estimated_revenue_usd": 46379712540.0,
+        "estimated_revenue_usd": 46378472120.0,
         "estimate_period": "+1y",
         "estimate_source": "Yahoo Finance analyst revenue estimates (unofficial)",
         "estimated_net_income_usd": 1830862496.4164999,
@@ -3232,7 +3232,7 @@
         "source": "SEC EDGAR / Yahoo Finance"
       },
       "sec_at": 0,
-      "yahoo_at": 1796677522.6231344
+      "yahoo_at": 1797606333.0827496
     },
     "GPC": {
       "data": {
@@ -3960,6 +3960,33 @@
       },
       "sec_at": 0,
       "yahoo_at": 1797541524.387646
+    },
+    "CCI": {
+      "data": {
+        "sector": "Real Estate",
+        "industry": "REIT - Specialty",
+        "analyst_buy_count": 12,
+        "analyst_buy_pct": 52.2,
+        "analyst_total": 23,
+        "pe": 36.04016,
+        "price_target_usd": 94.60909,
+        "revenue_usd": 4264000000.0,
+        "operating_income_usd": 2086000000.0,
+        "net_income_usd": 444000000.0,
+        "statement_period": "2025-12-31",
+        "financial_source": "Yahoo Finance annual income statement (unofficial)",
+        "estimated_revenue_usd": 4099686280.0,
+        "estimate_period": "+1y",
+        "estimate_source": "Yahoo Finance analyst revenue estimates (unofficial)",
+        "estimated_net_income_usd": 1253603736.77448,
+        "estimated_net_income_method": "EPS consensus x current shares (approximation)",
+        "analyst_count_source": "Yahoo Finance recommendation trend (unofficial)",
+        "analyst_consensus": "Buy",
+        "market_source": "Yahoo Finance (unofficial)",
+        "source": "SEC EDGAR / Yahoo Finance"
+      },
+      "sec_at": 0,
+      "yahoo_at": 1797606333.0827496
     }
   }
 }
