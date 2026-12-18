@@ -3987,6 +3987,33 @@
       },
       "sec_at": 0,
       "yahoo_at": 1797606333.0827496
+    },
+    "TMO": {
+      "data": {
+        "sector": "Healthcare",
+        "industry": "Diagnostics & Research",
+        "analyst_buy_count": 24,
+        "analyst_buy_pct": 82.8,
+        "analyst_total": 29,
+        "pe": 37.85918,
+        "price_target_usd": 763.8215,
+        "revenue_usd": 44556000000.0,
+        "operating_income_usd": 8110000000.0,
+        "net_income_usd": 6704000000.0,
+        "statement_period": "2025-12-31",
+        "financial_source": "Yahoo Finance annual income statement (unofficial)",
+        "estimated_revenue_usd": 50520179450.0,
+        "estimate_period": "+1y",
+        "estimate_source": "Yahoo Finance analyst revenue estimates (unofficial)",
+        "estimated_net_income_usd": 10297343657.02788,
+        "estimated_net_income_method": "EPS consensus x current shares (approximation)",
+        "analyst_count_source": "Yahoo Finance recommendation trend (unofficial)",
+        "analyst_consensus": "Strong_buy",
+        "market_source": "Yahoo Finance (unofficial)",
+        "source": "SEC EDGAR / Yahoo Finance"
+      },
+      "sec_at": 0,
+      "yahoo_at": 1797609932.1309867
     }
   }
 }
