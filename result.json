@@ -1,13 +1,13 @@
 {
   "run": {
-    "started_utc": "2026-12-21T19:05:27+00:00",
-    "finished_utc": "2026-12-21T19:05:33+00:00",
-    "started_kst": "2026-12-22T04:05:27+09:00",
-    "finished_kst": "2026-12-22T04:05:33+09:00",
-    "started_et": "2026-12-21T14:05:27-05:00",
+    "started_utc": "2026-12-21T20:05:41+00:00",
+    "finished_utc": "2026-12-21T20:05:43+00:00",
+    "started_kst": "2026-12-22T05:05:41+09:00",
+    "finished_kst": "2026-12-22T05:05:43+09:00",
+    "started_et": "2026-12-21T15:05:41-05:00",
     "mode": "intraday_delayed_sip",
     "market_open_estimate": true,
-    "historical_data_end_utc": "2026-12-21T18:49:27+00:00"
+    "historical_data_end_utc": "2026-12-21T19:49:41+00:00"
   },
   "sources": {
     "constituents": "wikipedia",
@@ -109,8 +109,8 @@
       "10d": 1,
       "20d": 1
     },
-    "candidate_price_breakouts": 4,
-    "candidate_volume_validations": 4,
+    "candidate_price_breakouts": 3,
+    "candidate_volume_validations": 3,
     "data_shortage_count": 1,
     "data_shortage_symbols": [
       "VYLR"
@@ -120,11 +120,65 @@
     "http_requests": {
       "daily": 14,
       "snapshots": 7,
-      "intraday_5m": 9
+      "intraday_5m": 7
     }
   },
-  "confirmed_signals": [],
-  "new_breakout_signals": [],
+  "confirmed_signals": [
+    {
+      "period": 21,
+      "box_high": 86.37,
+      "box_low": 78.31,
+      "box_width": 0.10292427531605153,
+      "first_close": 81.75,
+      "last_close": 85.1,
+      "first_last_move": 0.04097859327217113,
+      "valid_box": true,
+      "price": 90.425,
+      "prev_close": 85.1,
+      "symbol": "GM",
+      "name": "제너럴 모터스",
+      "mode": "intraday",
+      "last_5m_time_et": "2026-12-21T14:45-05:00",
+      "current_cum_volume": 5223445.0,
+      "prior_session_count": 20,
+      "same_time_avg_volume": 3400542.55,
+      "volume_ratio": 1.5360622380684519,
+      "confirmed": true,
+      "strong": false,
+      "signal_key": "GM:21:86.3700:2026-12-21T14:45-05:00",
+      "quality_score": 54.8,
+      "sector": "Consumer Discretionary",
+      "industry": "Automobile Manufacturers"
+    }
+  ],
+  "new_breakout_signals": [
+    {
+      "period": 21,
+      "box_high": 86.37,
+      "box_low": 78.31,
+      "box_width": 0.10292427531605153,
+      "first_close": 81.75,
+      "last_close": 85.1,
+      "first_last_move": 0.04097859327217113,
+      "valid_box": true,
+      "price": 90.425,
+      "prev_close": 85.1,
+      "symbol": "GM",
+      "name": "제너럴 모터스",
+      "mode": "intraday",
+      "last_5m_time_et": "2026-12-21T14:45-05:00",
+      "current_cum_volume": 5223445.0,
+      "prior_session_count": 20,
+      "same_time_avg_volume": 3400542.55,
+      "volume_ratio": 1.5360622380684519,
+      "confirmed": true,
+      "strong": false,
+      "signal_key": "GM:21:86.3700:2026-12-21T14:45-05:00",
+      "quality_score": 54.8,
+      "sector": "Consumer Discretionary",
+      "industry": "Automobile Manufacturers"
+    }
+  ],
   "upper_box_watch_candidates": [
     {
       "period": 21,
@@ -1493,6 +1547,7 @@
     "GIS:21:35.2500:2026-11-04T11:45-05:00",
     "GIS:21:35.2500:2026-11-04T12:45-05:00",
     "GM:21:86.3700:2026-12-21T10:45-05:00",
+    "GM:21:86.3700:2026-12-21T14:45-05:00",
     "GPC:21:127.5100:2026-12-09T09:45-05:00",
     "GPC:21:127.5100:2026-12-09T10:45-05:00",
     "GPN:21:86.7100:2026-10-30",
@@ -3123,6 +3178,29 @@
       "estimated_net_income_method": "EPS consensus x current shares (approximation)",
       "analyst_count_source": "Yahoo Finance recommendation trend (unofficial)",
       "analyst_consensus": "Strong_buy",
+      "market_source": "Yahoo Finance (unofficial)",
+      "source": "SEC EDGAR / Yahoo Finance"
+    },
+    "GM": {
+      "sector": "Consumer Cyclical",
+      "industry": "Auto Manufacturers",
+      "analyst_buy_count": 22,
+      "analyst_buy_pct": 88.0,
+      "analyst_total": 25,
+      "pe": 19.368708,
+      "price_target_usd": 103.33333,
+      "revenue_usd": 185019000000.0,
+      "operating_income_usd": 2909000000.0,
+      "net_income_usd": 2697000000.0,
+      "statement_period": "2025-12-31",
+      "financial_source": "Yahoo Finance annual income statement (unofficial)",
+      "estimated_revenue_usd": 189467623070.0,
+      "estimate_period": "+1y",
+      "estimate_source": "Yahoo Finance analyst revenue estimates (unofficial)",
+      "estimated_net_income_usd": 12557481614.501041,
+      "estimated_net_income_method": "EPS consensus x current shares (approximation)",
+      "analyst_count_source": "Yahoo Finance recommendation trend (unofficial)",
+      "analyst_consensus": "Buy",
       "market_source": "Yahoo Finance (unofficial)",
       "source": "SEC EDGAR / Yahoo Finance"
     },
