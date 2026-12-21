@@ -4257,6 +4257,33 @@
       },
       "sec_at": 0,
       "yahoo_at": 1797631542.0634296
+    },
+    "GM": {
+      "data": {
+        "sector": "Consumer Cyclical",
+        "industry": "Auto Manufacturers",
+        "analyst_buy_count": 22,
+        "analyst_buy_pct": 88.0,
+        "analyst_total": 25,
+        "pe": 19.368708,
+        "price_target_usd": 103.33333,
+        "revenue_usd": 185019000000.0,
+        "operating_income_usd": 2909000000.0,
+        "net_income_usd": 2697000000.0,
+        "statement_period": "2025-12-31",
+        "financial_source": "Yahoo Finance annual income statement (unofficial)",
+        "estimated_revenue_usd": 189467623070.0,
+        "estimate_period": "+1y",
+        "estimate_source": "Yahoo Finance analyst revenue estimates (unofficial)",
+        "estimated_net_income_usd": 12557481614.501041,
+        "estimated_net_income_method": "EPS consensus x current shares (approximation)",
+        "analyst_count_source": "Yahoo Finance recommendation trend (unofficial)",
+        "analyst_consensus": "Buy",
+        "market_source": "Yahoo Finance (unofficial)",
+        "source": "SEC EDGAR / Yahoo Finance"
+      },
+      "sec_at": 0,
+      "yahoo_at": 1797869127.5569327
     }
   }
 }
