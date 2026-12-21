@@ -10,7 +10,7 @@
 ## 박스권 하단 후보
 
 <table><thead><tr><th>종목</th><th>회사명<br>테마</th><th>점수<br>투자의견</th><th>가격(USD)<br>목표가(USD)</th><th>기술지표</th><th>거래량<br>실적(십억 USD)</th><th>추세<br>예상(십억 USD)</th><th>기간<br>실적기준일</th></tr></thead><tbody>
-<tr><td rowspan="2">UNP</td><td>Union Pacific Corporation</td><td>23.5점 · 하단 감시</td><td>282.65</td><td rowspan="2">위치 26.4%</td><td>상승/하락 1.34x</td><td>최대일 제외 1.26x</td><td>21일</td></tr>
+<tr><td rowspan="2">UNP</td><td>Union Pacific Corporation</td><td>23.6점 · 하단 감시</td><td>282.65</td><td rowspan="2">위치 26.4%</td><td>상승/하락 1.34x</td><td>최대일 제외 1.26x</td><td>21일</td></tr>
 <tr><td>산업재</td><td>Buy · 매수 17/25 · 매수비율 68.0%</td><td>332.21 · 여력 17.5%</td><td>24.51B / 9.85B (+40.2%) / 7.14B (+29.1%)</td><td>29.05B (+18.5%) /  / 8.59B (+29.6%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
 </tbody></table>
 
@@ -41,7 +41,7 @@
 <tr><td>헬스케어</td><td>Buy · 매수 14/26 · 매수비율 53.8%</td><td>489.14 · 여력 -0.7%</td><td>75.60B / 11.96B (+15.8%) / 6.78B (+9.0%)</td><td>81.66B (+8.0%) /  / 6.53B (+8.0%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
 <tr><td rowspan="2">TPL</td><td>Texas Pacific Land Corporation</td><td>89.9점 · C등급</td><td>276.13</td><td rowspan="2">위치 74.8% · 상단 286.53</td><td>거래량 1.52x</td><td>5일 7.61%</td><td>21일</td></tr>
 <tr><td>석유·가스 탐사·생산</td><td>매수 1/2 · 매수비율 50.0%</td><td>319.00 · 여력 15.5%</td><td>0.80B / 0.59B (+74.2%) / 0.48B (+60.3%)</td><td>1.32B (+65.1%) /  / 0.74B (+56.0%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
-<tr><td rowspan="2">VTR</td><td>Ventas</td><td>88.6점 · C등급</td><td>90.31</td><td rowspan="2">위치 71.6% · 상단 92.17</td><td>거래량 1.41x</td><td>5일 2.81%</td><td>21일</td></tr>
+<tr><td rowspan="2">VTR</td><td>Ventas</td><td>88.6점 · C등급</td><td>90.31</td><td rowspan="2">위치 71.6% · 상단 92.17</td><td>거래량 1.52x</td><td>5일 2.81%</td><td>21일</td></tr>
 <tr><td>헬스케어 리츠</td><td>Buy · 매수 19/23 · 매수비율 82.6%</td><td>100.45 · 여력 11.2%</td><td>5.83B / 0.86B (+14.7%) / 0.25B (+4.3%)</td><td>8.06B (+38.2%) /  / 0.33B (+4.1%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
 <tr><td rowspan="2">SOLV</td><td>솔벤텀</td><td>88.0점 · C등급</td><td>87.78</td><td rowspan="2">위치 70.1% · 상단 89.63</td><td>거래량 1.39x</td><td>5일 1.47%</td><td>21일</td></tr>
 <tr><td>의료장비·소모품</td><td>Buy · 매수 10/16 · 매수비율 62.5%</td><td>99.36 · 여력 13.2%</td><td>8.32B / 0.63B (+7.6%) / 1.56B (+18.7%)</td><td>8.56B (+2.8%) /  / 1.29B (+15.1%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
@@ -56,14 +56,14 @@
 <tr><td>특수목적 리츠</td><td>Buy · 매수 12/23 · 매수비율 52.2%</td><td>94.61 · 여력 5.2%</td><td>4.26B / 2.09B (+48.9%) / 0.44B (+10.4%)</td><td>4.10B (-3.9%) /  / 1.25B (+30.6%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
 <tr><td rowspan="2">CCL</td><td>Carnival Corporation</td><td>90.7점</td><td>수익률 9.82%</td><td rowspan="2">위치 87.1% · 상단 31.77</td><td>거래량 2.02x</td><td>일평균 +2.734%</td><td>5일</td></tr>
 <tr><td>경기소비재</td><td>Buy · 매수 24/30 · 매수비율 80.0%</td><td>34.30 · 여력 10.3%</td><td>26.62B / 4.48B (+16.8%) / 2.76B (+10.4%)</td><td>29.66B (+11.4%) /  / 4.09B (+13.8%) · 순이익 근사치(EPS×주식수)</td><td>2025-11-30 </td></tr>
-<tr><td rowspan="2">CDW</td><td>CDW Corporation</td><td>85.9점</td><td>수익률 7.99%</td><td rowspan="2">위치 77.6% · 상단 191.35</td><td>거래량 1.42x</td><td>일평균 +2.208%</td><td>5일</td></tr>
+<tr><td rowspan="2">CDW</td><td>CDW Corporation</td><td>86.0점</td><td>수익률 7.99%</td><td rowspan="2">위치 77.6% · 상단 191.35</td><td>거래량 1.43x</td><td>일평균 +2.208%</td><td>5일</td></tr>
 <tr><td>IT 서비스</td><td>Buy · 매수 7/10 · 매수비율 70.0%</td><td>187.22 · 여력 1.8%</td><td>22.42B / 1.66B (+7.4%) / 1.07B (+4.8%)</td><td>26.70B (+19.1%) /  / 1.55B (+5.8%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
 </tbody></table>
 
 ### 최근 10거래일: 2종목
 
 <table><thead><tr><th>종목</th><th>회사명<br>테마</th><th>점수<br>투자의견</th><th>가격(USD)<br>목표가(USD)</th><th>기술지표</th><th>거래량<br>실적(십억 USD)</th><th>추세<br>예상(십억 USD)</th><th>기간<br>실적기준일</th></tr></thead><tbody>
-<tr><td rowspan="2">AVGO</td><td>브로드컴</td><td>91.4점</td><td>수익률 28.12%</td><td rowspan="2">위치 97.4% · 상단 403.00</td><td>거래량 1.48x</td><td>일평균 +2.869%</td><td>10일</td></tr>
+<tr><td rowspan="2">AVGO</td><td>브로드컴</td><td>91.5점</td><td>수익률 28.12%</td><td rowspan="2">위치 97.4% · 상단 403.00</td><td>거래량 1.48x</td><td>일평균 +2.869%</td><td>10일</td></tr>
 <tr><td>반도체</td><td>Strong_buy · 매수 47/50 · 매수비율 94.0%</td><td>502.07 · 여력 25.6%</td><td>63.89B / 26.07B (+40.8%) / 23.13B (+36.2%)</td><td>280.28B (+338.7%) /  / 146.49B (+52.3%) · 순이익 근사치(EPS×주식수)</td><td>2025-10-31 </td></tr>
 <tr><td rowspan="2">ORCL</td><td>오라클</td><td>87.3점</td><td>수익률 24.49%</td><td rowspan="2">위치 85.1% · 상단 126.00</td><td>거래량 1.67x</td><td>일평균 +3.019%</td><td>10일</td></tr>
 <tr><td>인프라 소프트웨어</td><td>Strong_buy · 매수 37/43 · 매수비율 86.0%</td><td>204.36 · 여력 68.9%</td><td>67.36B / 22.44B (+33.3%) / 17.09B (+25.4%)</td><td>131.94B (+95.9%) /  / 34.07B (+25.8%) · 순이익 근사치(EPS×주식수)</td><td>2026-05-31 </td></tr>
@@ -82,8 +82,8 @@
 - VYLR: daily bars insufficient: 57 (need 127 for 126-day scan)
 
 ## 실행 결과 요약
-- 실행 시작(KST): 2026-12-22T06:05:28+09:00
-- 실행 종료(KST): 2026-12-22T06:05:30+09:00
+- 실행 시작(KST): 2026-12-22T07:05:29+09:00
+- 실행 종료(KST): 2026-12-22T07:05:32+09:00
 - 모드: after_close_daily
 - 전체 대상: 503
 - 고유 요청: 503
