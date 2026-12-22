@@ -1,20 +1,20 @@
 {
   "run": {
-    "started_utc": "2026-12-22T14:05:23+00:00",
-    "finished_utc": "2026-12-22T14:05:25+00:00",
-    "started_kst": "2026-12-22T23:05:23+09:00",
-    "finished_kst": "2026-12-22T23:05:25+09:00",
-    "started_et": "2026-12-22T09:05:23-05:00",
-    "mode": "after_close_daily",
-    "market_open_estimate": false,
-    "historical_data_end_utc": "2026-12-22T13:49:23+00:00"
+    "started_utc": "2026-12-22T15:05:44+00:00",
+    "finished_utc": "2026-12-22T15:05:46+00:00",
+    "started_kst": "2026-12-23T00:05:44+09:00",
+    "finished_kst": "2026-12-23T00:05:46+09:00",
+    "started_et": "2026-12-22T10:05:44-05:00",
+    "mode": "intraday_delayed_sip",
+    "market_open_estimate": true,
+    "historical_data_end_utc": "2026-12-22T14:49:44+00:00"
   },
   "sources": {
     "constituents": "wikipedia",
     "constituent_warning": null,
     "market_data": "Alpaca Market Data",
     "historical_feed": "sip",
-    "snapshot_feed": null,
+    "snapshot_feed": "delayed_sip",
     "adjustment": "split"
   },
   "criteria": {
@@ -109,8 +109,8 @@
       "10d": 2,
       "20d": 1
     },
-    "candidate_price_breakouts": 0,
-    "candidate_volume_validations": 0,
+    "candidate_price_breakouts": 4,
+    "candidate_volume_validations": 3,
     "data_shortage_count": 1,
     "data_shortage_symbols": [
       "VYLR"
@@ -119,8 +119,8 @@
     "unrequested_symbols": [],
     "http_requests": {
       "daily": 14,
-      "snapshots": 0,
-      "intraday_5m": 0
+      "snapshots": 7,
+      "intraday_5m": 6
     }
   },
   "confirmed_signals": [],
@@ -691,7 +691,7 @@
   "failures": [
     {
       "symbol": "VYLR",
-      "reason": "daily bars insufficient: 57 (need 127 for 126-day scan)"
+      "reason": "daily bars insufficient: 57 (need 126 for 126-day scan)"
     }
   ],
   "seen_signal_keys": [
@@ -3414,7 +3414,7 @@
     "FOX": {
       "sector": "Communication Services",
       "industry": "Entertainment",
-      "pe": 13.644681,
+      "pe": 13.868086,
       "revenue_usd": 17126000000.0,
       "operating_income_usd": 3496000000.0,
       "net_income_usd": 1685000000.0,
