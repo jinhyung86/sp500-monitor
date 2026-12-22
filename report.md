@@ -16,37 +16,37 @@
 ## 박스권 상단 감시 후보 (85점 이상)
 
 <table><thead><tr><th>종목</th><th>회사명<br>테마</th><th>점수<br>투자의견</th><th>가격(USD)<br>목표가(USD)</th><th>기술지표</th><th>거래량<br>실적(십억 USD)</th><th>추세<br>예상(십억 USD)</th><th>기간<br>실적기준일</th></tr></thead><tbody>
-<tr><td rowspan="2">AMZN</td><td>아마존</td><td>99.8점 · A등급</td><td>272.83</td><td rowspan="2">위치 99.5% · 상단 273.02</td><td>거래량 1.24x</td><td>5일 9.01%</td><td>21일</td></tr>
+<tr><td rowspan="2">AMZN</td><td>아마존</td><td>99.8점 · A등급</td><td>272.83</td><td rowspan="2">위치 99.5% · 상단 273.02</td><td>거래량 1.26x</td><td>5일 9.01%</td><td>21일</td></tr>
 <tr><td>온라인 유통</td><td>Strong_buy · 매수 60/63 · 매수비율 95.2%</td><td>327.20 · 여력 19.9%</td><td>716.92B / 79.97B (+11.2%) / 77.67B (+10.8%)</td><td>960.60B (+34.0%) /  / 115.60B (+12.0%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
 <tr><td rowspan="2">IRM</td><td>Iron Mountain</td><td>99.2점 · A등급</td><td>113.20</td><td rowspan="2">위치 97.9% · 상단 113.45</td><td>거래량 1.37x</td><td>5일 3.23%</td><td>21일</td></tr>
 <tr><td>특수목적 리츠</td><td>Buy · 매수 12/14 · 매수비율 85.7%</td><td>137.83 · 여력 21.8%</td><td>6.90B / 1.40B (+20.3%) / 0.14B (+2.1%)</td><td>8.75B (+26.7%) /  / 0.81B (+9.2%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
-<tr><td rowspan="2">HCA</td><td>HCA Healthcare</td><td>98.4점 · A등급</td><td>505.84</td><td rowspan="2">위치 95.9% · 상단 508.26</td><td>거래량 1.11x</td><td>5일 5.61%</td><td>21일</td></tr>
+<tr><td rowspan="2">HCA</td><td>HCA Healthcare</td><td>98.4점 · A등급</td><td>505.84</td><td rowspan="2">위치 95.9% · 상단 508.26</td><td>거래량 1.15x</td><td>5일 5.61%</td><td>21일</td></tr>
 <tr><td>헬스케어</td><td>Buy · 매수 14/26 · 매수비율 53.8%</td><td>489.14 · 여력 -3.3%</td><td>75.60B / 11.96B (+15.8%) / 6.78B (+9.0%)</td><td>81.66B (+8.0%) /  / 6.53B (+8.0%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
 <tr><td rowspan="2">UHS</td><td>Universal Health Services</td><td>98.2점 · A등급</td><td>192.80</td><td rowspan="2">위치 95.4% · 상단 193.91</td><td>거래량 1.49x</td><td>5일 5.50%</td><td>21일</td></tr>
 <tr><td>헬스케어</td><td>Buy · 매수 7/20 · 매수비율 35.0%</td><td>196.18 · 여력 1.8%</td><td>17.36B / 1.99B (+11.5%) / 1.49B (+8.6%)</td><td>19.45B (+12.0%) /  / 1.15B (+5.9%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
-<tr><td rowspan="2">AMT</td><td>아메리칸 타워</td><td>97.2점 · B등급</td><td>200.66</td><td rowspan="2">위치 93.1% · 상단 202.50</td><td>거래량 1.47x</td><td>5일 2.58%</td><td>42일</td></tr>
+<tr><td rowspan="2">AMT</td><td>아메리칸 타워</td><td>97.2점 · B등급</td><td>200.66</td><td rowspan="2">위치 93.1% · 상단 202.50</td><td>거래량 1.50x</td><td>5일 2.58%</td><td>42일</td></tr>
 <tr><td>특수목적 리츠</td><td>Strong_buy · 매수 23/26 · 매수비율 88.5%</td><td>217.83 · 여력 8.6%</td><td>10.64B / 4.93B (+46.3%) / 2.53B (+23.8%)</td><td>11.42B (+7.2%) /  / 3.24B (+28.4%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
 <tr><td rowspan="2">SCHW</td><td>찰스 슈왑</td><td>97.2점 · B등급</td><td>94.75</td><td rowspan="2">위치 93.0% · 상단 95.31</td><td>거래량 1.11x</td><td>5일 5.84%</td><td>42일</td></tr>
 <tr><td>자본시장</td><td>Buy · 매수 18/24 · 매수비율 75.0%</td><td>116.09 · 여력 22.5%</td><td>23.92B /  / 8.85B (+37.0%)</td><td>31.49B (+31.7%) /  / 13.34B (+42.4%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
 <tr><td rowspan="2">TRMB</td><td>Trimble Inc.</td><td>96.9점 · B등급</td><td>56.67</td><td rowspan="2">위치 92.2% · 상단 57.13</td><td>거래량 1.65x</td><td>5일 2.15%</td><td>21일</td></tr>
 <tr><td>기술</td><td>Strong_buy · 매수 12/13 · 매수비율 92.3%</td><td>74.18 · 여력 30.9%</td><td>3.59B / 0.61B (+17.0%) / 0.42B (+11.8%)</td><td>4.18B (+16.5%) /  / 0.92B (+22.1%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
-<tr><td rowspan="2">BRK.B</td><td>Berkshire Hathaway</td><td>96.1점 · B등급</td><td>584.17</td><td rowspan="2">위치 90.3% · 상단 587.87</td><td>거래량 1.90x</td><td>5일 4.66%</td><td>21일</td></tr>
+<tr><td rowspan="2">BRK.B</td><td>Berkshire Hathaway</td><td>96.1점 · B등급</td><td>584.17</td><td rowspan="2">위치 90.3% · 상단 587.87</td><td>거래량 1.91x</td><td>5일 4.66%</td><td>21일</td></tr>
 <tr><td>금융</td><td>매수 1/4 · 매수비율 25.0%</td><td>564.67 · 여력 -3.3%</td><td>371.44B /  / 66.97B (+18.0%)</td><td>423.00B (+13.9%) /  / 32.03B (+7.6%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
-<tr><td rowspan="2">DHR</td><td>다나허</td><td>95.9점 · B등급</td><td>237.43</td><td rowspan="2">위치 89.8% · 상단 240.42</td><td>거래량 1.18x</td><td>5일 2.68%</td><td>63일</td></tr>
+<tr><td rowspan="2">DHR</td><td>다나허</td><td>95.9점 · B등급</td><td>237.43</td><td rowspan="2">위치 89.8% · 상단 240.42</td><td>거래량 1.19x</td><td>5일 2.68%</td><td>63일</td></tr>
 <tr><td>진단·연구</td><td>Strong_buy · 매수 21/25 · 매수비율 84.0%</td><td>263.05 · 여력 10.8%</td><td>24.57B / 4.69B (+19.1%) / 3.61B (+14.7%)</td><td>28.25B (+15.0%) /  / 6.55B (+23.2%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
 <tr><td rowspan="2">TMO</td><td>써모 피셔 사이언티픽</td><td>95.9점 · B등급</td><td>718.05</td><td rowspan="2">위치 89.7% · 상단 727.56</td><td>거래량 1.13x</td><td>5일 2.81%</td><td>63일</td></tr>
 <tr><td>진단·연구</td><td>Strong_buy · 매수 24/29 · 매수비율 82.8%</td><td>763.82 · 여력 6.4%</td><td>44.56B / 8.11B (+18.2%) / 6.70B (+15.0%)</td><td>50.52B (+13.4%) /  / 10.30B (+20.4%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
-<tr><td rowspan="2">ISRG</td><td>인튜이티브 서지컬</td><td>95.8점 · B등급</td><td>431.72</td><td rowspan="2">위치 89.5% · 상단 436.08</td><td>거래량 1.36x</td><td>5일 6.03%</td><td>21일</td></tr>
+<tr><td rowspan="2">ISRG</td><td>인튜이티브 서지컬</td><td>95.8점 · B등급</td><td>431.72</td><td rowspan="2">위치 89.5% · 상단 436.08</td><td>거래량 1.39x</td><td>5일 6.03%</td><td>21일</td></tr>
 <tr><td>의료장비·소모품</td><td>Buy · 매수 28/36 · 매수비율 77.8%</td><td>487.85 · 여력 13.0%</td><td>10.06B / 2.95B (+29.3%) / 2.86B (+28.4%)</td><td>13.36B (+32.8%) /  / 4.32B (+32.4%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
-<tr><td rowspan="2">UDR</td><td>UDR</td><td>95.4점 · B등급</td><td>37.44</td><td rowspan="2">위치 88.5% · 상단 37.73</td><td>거래량 1.23x</td><td>5일 1.02%</td><td>21일</td></tr>
+<tr><td rowspan="2">UDR</td><td>UDR</td><td>95.4점 · B등급</td><td>37.44</td><td rowspan="2">위치 88.5% · 상단 37.73</td><td>거래량 1.24x</td><td>5일 1.02%</td><td>21일</td></tr>
 <tr><td>주거용 리츠</td><td>Buy · 매수 10/22 · 매수비율 45.5%</td><td>40.26 · 여력 7.5%</td><td>1.71B / 0.32B (+18.8%) / 0.38B (+22.1%)</td><td>1.72B (+0.5%) /  / 0.18B (+10.3%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
-<tr><td rowspan="2">PLD</td><td>Prologis</td><td>94.7점 · B등급</td><td>129.81</td><td rowspan="2">위치 86.8% · 상단 130.75</td><td>거래량 1.67x</td><td>5일 3.30%</td><td>21일</td></tr>
+<tr><td rowspan="2">PLD</td><td>Prologis</td><td>94.7점 · B등급</td><td>129.81</td><td rowspan="2">위치 86.8% · 상단 130.75</td><td>거래량 1.72x</td><td>5일 3.30%</td><td>21일</td></tr>
 <tr><td>물류·산업 리츠</td><td>Buy · 매수 14/17 · 매수비율 82.4%</td><td>151.36 · 여력 16.6%</td><td>8.79B / 3.41B (+38.8%) / 3.33B (+37.9%)</td><td>9.68B (+10.1%) /  / 3.42B (+35.4%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
-<tr><td rowspan="2">BSX</td><td>Boston Scientific</td><td>93.9점 · C등급</td><td>45.85</td><td rowspan="2">위치 84.9% · 상단 46.97</td><td>거래량 1.44x</td><td>5일 0.31%</td><td>63일</td></tr>
+<tr><td rowspan="2">BSX</td><td>Boston Scientific</td><td>93.9점 · C등급</td><td>45.85</td><td rowspan="2">위치 84.9% · 상단 46.97</td><td>거래량 1.48x</td><td>5일 0.31%</td><td>63일</td></tr>
 <tr><td>의료기기</td><td>Buy · 매수 19/32 · 매수비율 59.4%</td><td>49.89 · 여력 8.8%</td><td>20.07B / 3.97B (+19.8%) / 2.90B (+14.4%)</td><td>20.86B (+3.9%) /  / 4.54B (+21.8%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
 <tr><td rowspan="2">IDXX</td><td>Idexx Laboratories</td><td>93.1점 · C등급</td><td>724.95</td><td rowspan="2">위치 82.9% · 상단 734.13</td><td>거래량 1.37x</td><td>5일 3.70%</td><td>21일</td></tr>
 <tr><td>진단·연구</td><td>Buy · 매수 8/14 · 매수비율 57.1%</td><td>724.67 · 여력 -0.0%</td><td>4.30B / 1.36B (+31.6%) / 1.06B (+24.6%)</td><td>5.17B (+20.2%) /  / 1.33B (+25.7%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
-<tr><td rowspan="2">WMB</td><td>Williams Companies</td><td>92.1점 · C등급</td><td>73.57</td><td rowspan="2">위치 80.3% · 상단 76.00</td><td>거래량 1.33x</td><td>5일 6.93%</td><td>63일</td></tr>
+<tr><td rowspan="2">WMB</td><td>Williams Companies</td><td>92.1점 · C등급</td><td>73.57</td><td rowspan="2">위치 80.3% · 상단 76.00</td><td>거래량 1.36x</td><td>5일 6.93%</td><td>63일</td></tr>
 <tr><td>에너지</td><td>Strong_buy · 매수 23/25 · 매수비율 92.0%</td><td>87.33 · 여력 18.7%</td><td>11.95B / 4.41B (+36.9%) / 2.62B (+21.9%)</td><td>14.74B (+23.4%) /  / 3.18B (+21.6%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
 <tr><td rowspan="2">SOLV</td><td>솔벤텀</td><td>91.5점 · C등급</td><td>88.32</td><td rowspan="2">위치 78.8% · 상단 89.63</td><td>거래량 1.36x</td><td>5일 1.68%</td><td>21일</td></tr>
 <tr><td>의료장비·소모품</td><td>Buy · 매수 10/16 · 매수비율 62.5%</td><td>99.36 · 여력 12.5%</td><td>8.32B / 0.63B (+7.6%) / 1.56B (+18.7%)</td><td>8.56B (+2.8%) /  / 1.29B (+15.1%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
@@ -56,9 +56,11 @@
 <tr><td>전자부품</td><td>Buy · 매수 12/19 · 매수비율 63.2%</td><td>253.95 · 여력 17.3%</td><td>19.89B / 4.14B (+20.8%) / 3.25B (+16.4%)</td><td>24.18B (+21.6%) /  / 4.40B (+18.2%) · 순이익 근사치(EPS×주식수)</td><td>2026-09-30 </td></tr>
 <tr><td rowspan="2">VTR</td><td>Ventas</td><td>90.9점 · C등급</td><td>90.68</td><td rowspan="2">위치 77.2% · 상단 92.17</td><td>거래량 1.50x</td><td>5일 2.68%</td><td>21일</td></tr>
 <tr><td>헬스케어 리츠</td><td>Buy · 매수 19/23 · 매수비율 82.6%</td><td>100.45 · 여력 10.8%</td><td>5.83B / 0.86B (+14.7%) / 0.25B (+4.3%)</td><td>8.06B (+38.2%) /  / 0.33B (+4.1%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
-<tr><td rowspan="2">CCI</td><td>크라운 캐슬</td><td>90.5점 · C등급</td><td>90.37</td><td rowspan="2">위치 76.2% · 상단 93.50</td><td>거래량 1.37x</td><td>5일 2.95%</td><td>42일</td></tr>
+<tr><td rowspan="2">VRSK</td><td>Verisk Analytics</td><td>90.6점 · C등급</td><td>210.65</td><td rowspan="2">위치 76.5% · 상단 215.86</td><td>거래량 1.24x</td><td>5일 1.83%</td><td>21일</td></tr>
+<tr><td>산업재</td><td>Buy · 매수 12/20 · 매수비율 60.0%</td><td>235.64 · 여력 11.9%</td><td>3.07B / 1.34B (+43.7%) / 0.91B (+29.6%)</td><td>3.44B (+11.8%) /  / 1.12B (+32.5%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
+<tr><td rowspan="2">CCI</td><td>크라운 캐슬</td><td>90.5점 · C등급</td><td>90.37</td><td rowspan="2">위치 76.2% · 상단 93.50</td><td>거래량 1.38x</td><td>5일 2.95%</td><td>42일</td></tr>
 <tr><td>특수목적 리츠</td><td>Buy · 매수 12/23 · 매수비율 52.2%</td><td>94.61 · 여력 4.7%</td><td>4.26B / 2.09B (+48.9%) / 0.44B (+10.4%)</td><td>4.10B (-3.9%) /  / 1.25B (+30.6%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
-<tr><td rowspan="2">LDOS</td><td>Leidos</td><td>89.5점 · C등급</td><td>139.66</td><td rowspan="2">위치 73.8% · 상단 145.99</td><td>거래량 1.62x</td><td>5일 4.68%</td><td>42일</td></tr>
+<tr><td rowspan="2">LDOS</td><td>Leidos</td><td>89.5점 · C등급</td><td>139.66</td><td rowspan="2">위치 73.8% · 상단 145.99</td><td>거래량 1.64x</td><td>5일 4.68%</td><td>42일</td></tr>
 <tr><td>IT 서비스</td><td>Buy · 매수 6/18 · 매수비율 33.3%</td><td>154.75 · 여력 10.8%</td><td>17.17B / 2.10B (+12.2%) / 1.45B (+8.4%)</td><td>18.48B (+7.6%) /  / 1.43B (+7.8%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
 <tr><td rowspan="2">CPAY</td><td>코페이</td><td>89.4점 · C등급</td><td>464.10</td><td rowspan="2">위치 73.5% · 상단 477.07</td><td>거래량 1.93x</td><td>5일 3.13%</td><td>21일</td></tr>
 <tr><td>인프라 소프트웨어</td><td>Buy · 매수 16/19 · 매수비율 84.2%</td><td>515.94 · 여력 11.2%</td><td>4.53B / 1.95B (+43.1%) / 1.07B (+23.6%)</td><td>5.80B (+28.0%) /  / 2.04B (+35.2%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
@@ -66,7 +68,7 @@
 <tr><td>산업재</td><td>Buy · 매수 8/13 · 매수비율 61.5%</td><td>858.80 · 여력 26.8%</td><td>16.99B / 1.57B (+9.2%) / 1.27B (+7.5%)</td><td>23.84B (+40.3%) /  / 1.80B (+7.5%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
 <tr><td rowspan="2">DPZ</td><td>Domino&#x27;s</td><td>88.8점 · C등급</td><td>365.12</td><td rowspan="2">위치 72.1% · 상단 374.00</td><td>거래량 1.32x</td><td>5일 0.84%</td><td>21일</td></tr>
 <tr><td>경기소비재</td><td>Buy · 매수 14/31 · 매수비율 45.2%</td><td>361.36 · 여력 -1.0%</td><td>4.94B / 0.95B (+19.2%) / 0.60B (+12.2%)</td><td>5.27B (+6.7%) /  / 0.68B (+12.9%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
-<tr><td rowspan="2">DLR</td><td>Digital Realty</td><td>88.4점 · C등급</td><td>171.11</td><td rowspan="2">위치 71.0% · 상단 175.38</td><td>거래량 1.15x</td><td>5일 1.99%</td><td>21일</td></tr>
+<tr><td rowspan="2">DLR</td><td>Digital Realty</td><td>88.4점 · C등급</td><td>171.11</td><td rowspan="2">위치 71.0% · 상단 175.38</td><td>거래량 1.16x</td><td>5일 1.99%</td><td>21일</td></tr>
 <tr><td>특수목적 리츠</td><td>Strong_buy · 매수 31/34 · 매수비율 91.2%</td><td>222.45 · 여력 30.0%</td><td>6.11B / 0.92B (+15.1%) / 1.31B (+21.4%)</td><td>8.15B (+33.2%) /  / 1.13B (+13.9%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
 </tbody></table>
 
@@ -75,17 +77,17 @@
 ### 최근 5거래일: 6종목
 
 <table><thead><tr><th>종목</th><th>회사명<br>테마</th><th>점수<br>투자의견</th><th>가격(USD)<br>목표가(USD)</th><th>기술지표</th><th>거래량<br>실적(십억 USD)</th><th>추세<br>예상(십억 USD)</th><th>기간<br>실적기준일</th></tr></thead><tbody>
+<tr><td rowspan="2">WMB</td><td>Williams Companies</td><td>89.9점</td><td>수익률 6.93%</td><td rowspan="2">위치 88.1% · 상단 74.85</td><td>거래량 1.36x</td><td>일평균 +1.792%</td><td>5일</td></tr>
+<tr><td>에너지</td><td>Strong_buy · 매수 23/25 · 매수비율 92.0%</td><td>87.33 · 여력 18.7%</td><td>11.95B / 4.41B (+36.9%) / 2.62B (+21.9%)</td><td>14.74B (+23.4%) /  / 3.18B (+21.6%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
 <tr><td rowspan="2">HII</td><td>Huntington Ingalls Industries</td><td>89.1점</td><td>수익률 8.32%</td><td rowspan="2">위치 88.3% · 상단 322.09</td><td>거래량 1.33x</td><td>일평균 +2.267%</td><td>5일</td></tr>
 <tr><td>항공우주·방산</td><td>매수 6/12 · 매수비율 50.0%</td><td>357.67 · 여력 12.7%</td><td>12.48B / 0.61B (+4.9%) / 0.60B (+4.8%)</td><td>14.50B (+16.2%) /  / 0.81B (+5.6%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
 <tr><td rowspan="2">UHS</td><td>Universal Health Services</td><td>88.8점</td><td>수익률 5.50%</td><td rowspan="2">위치 95.4% · 상단 193.91</td><td>거래량 1.49x</td><td>일평균 +1.480%</td><td>5일</td></tr>
 <tr><td>헬스케어</td><td>Buy · 매수 7/20 · 매수비율 35.0%</td><td>196.18 · 여력 1.8%</td><td>17.36B / 1.99B (+11.5%) / 1.49B (+8.6%)</td><td>19.45B (+12.0%) /  / 1.15B (+5.9%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
-<tr><td rowspan="2">WMB</td><td>Williams Companies</td><td>88.8점</td><td>수익률 6.93%</td><td rowspan="2">위치 88.1% · 상단 74.85</td><td>거래량 1.33x</td><td>일평균 +1.792%</td><td>5일</td></tr>
-<tr><td>에너지</td><td>Strong_buy · 매수 23/25 · 매수비율 92.0%</td><td>87.33 · 여력 18.7%</td><td>11.95B / 4.41B (+36.9%) / 2.62B (+21.9%)</td><td>14.74B (+23.4%) /  / 3.18B (+21.6%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
-<tr><td rowspan="2">VST</td><td>비스트라</td><td>88.4점</td><td>수익률 13.78%</td><td rowspan="2">위치 94.8% · 상단 150.01</td><td>거래량 1.31x</td><td>일평균 +3.508%</td><td>5일</td></tr>
+<tr><td rowspan="2">VST</td><td>비스트라</td><td>88.7점</td><td>수익률 13.78%</td><td rowspan="2">위치 94.8% · 상단 150.01</td><td>거래량 1.32x</td><td>일평균 +3.508%</td><td>5일</td></tr>
 <tr><td>유틸리티</td><td>Strong_buy · 매수 23/25 · 매수비율 92.0%</td><td>198.92 · 여력 34.2%</td><td>17.74B / 2.13B (+12.0%) / 0.94B (+5.3%)</td><td>23.63B (+33.2%) /  / 3.45B (+14.6%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
-<tr><td rowspan="2">IBM</td><td>IBM</td><td>85.7점</td><td>수익률 4.85%</td><td rowspan="2">위치 84.5% · 상단 290.34</td><td>거래량 1.35x</td><td>일평균 +1.329%</td><td>5일</td></tr>
+<tr><td rowspan="2">IBM</td><td>IBM</td><td>86.3점</td><td>수익률 4.85%</td><td rowspan="2">위치 84.5% · 상단 290.34</td><td>거래량 1.37x</td><td>일평균 +1.329%</td><td>5일</td></tr>
 <tr><td>IT 서비스</td><td>Buy · 매수 13/26 · 매수비율 50.0%</td><td>276.35 · 여력 -1.6%</td><td>67.53B / 12.49B (+18.5%) / 10.59B (+15.7%)</td><td>73.26B (+8.5%) /  / 12.53B (+17.1%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
-<tr><td rowspan="2">CEG</td><td>Constellation Energy</td><td>82.3점</td><td>수익률 11.04%</td><td rowspan="2">위치 93.9% · 상단 283.33</td><td>거래량 1.31x</td><td>일평균 +2.522%</td><td>5일</td></tr>
+<tr><td rowspan="2">CEG</td><td>Constellation Energy</td><td>82.4점</td><td>수익률 11.04%</td><td rowspan="2">위치 93.9% · 상단 283.33</td><td>거래량 1.31x</td><td>일평균 +2.522%</td><td>5일</td></tr>
 <tr><td>유틸리티</td><td>Buy · 매수 19/26 · 매수비율 73.1%</td><td>334.45 · 여력 19.5%</td><td>25.53B / 4.20B (+16.4%) / 2.32B (+9.1%)</td><td>36.23B (+41.9%) /  / 4.71B (+13.0%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
 </tbody></table>
 
@@ -94,14 +96,14 @@
 <table><thead><tr><th>종목</th><th>회사명<br>테마</th><th>점수<br>투자의견</th><th>가격(USD)<br>목표가(USD)</th><th>기술지표</th><th>거래량<br>실적(십억 USD)</th><th>추세<br>예상(십억 USD)</th><th>기간<br>실적기준일</th></tr></thead><tbody>
 <tr><td rowspan="2">UHS</td><td>Universal Health Services</td><td>88.4점</td><td>수익률 9.75%</td><td rowspan="2">위치 95.4% · 상단 193.91</td><td>거래량 1.49x</td><td>일평균 +0.991%</td><td>10일</td></tr>
 <tr><td>헬스케어</td><td>Buy · 매수 7/20 · 매수비율 35.0%</td><td>196.18 · 여력 1.8%</td><td>17.36B / 1.99B (+11.5%) / 1.49B (+8.6%)</td><td>19.45B (+12.0%) /  / 1.15B (+5.9%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
-<tr><td rowspan="2">AVGO</td><td>브로드컴</td><td>84.6점</td><td>수익률 22.94%</td><td rowspan="2">위치 88.8% · 상단 403.00</td><td>거래량 1.41x</td><td>일평균 +2.560%</td><td>10일</td></tr>
+<tr><td rowspan="2">AVGO</td><td>브로드컴</td><td>85.1점</td><td>수익률 22.94%</td><td rowspan="2">위치 88.8% · 상단 403.00</td><td>거래량 1.42x</td><td>일평균 +2.560%</td><td>10일</td></tr>
 <tr><td>반도체</td><td>Strong_buy · 매수 47/50 · 매수비율 94.0%</td><td>502.07 · 여력 29.1%</td><td>63.89B / 26.07B (+40.8%) / 23.13B (+36.2%)</td><td>280.28B (+338.7%) /  / 146.49B (+52.3%) · 순이익 근사치(EPS×주식수)</td><td>2025-10-31 </td></tr>
 </tbody></table>
 
 ### 최근 20거래일: 1종목
 
 <table><thead><tr><th>종목</th><th>회사명<br>테마</th><th>점수<br>투자의견</th><th>가격(USD)<br>목표가(USD)</th><th>기술지표</th><th>거래량<br>실적(십억 USD)</th><th>추세<br>예상(십억 USD)</th><th>기간<br>실적기준일</th></tr></thead><tbody>
-<tr><td rowspan="2">CSCO</td><td>시스코 시스템즈</td><td>90.6점</td><td>수익률 38.97%</td><td rowspan="2">위치 95.8% · 상단 132.36</td><td>거래량 1.66x</td><td>일평균 +1.779%</td><td>20일</td></tr>
+<tr><td rowspan="2">CSCO</td><td>시스코 시스템즈</td><td>87.8점</td><td>수익률 38.97%</td><td rowspan="2">위치 95.8% · 상단 132.36</td><td>거래량 1.72x</td><td>일평균 +1.779%</td><td>20일</td></tr>
 <tr><td>통신장비</td><td>Buy · 매수 18/28 · 매수비율 64.3%</td><td>129.04 · 여력 -1.2%</td><td>63.33B / 16.06B (+25.4%) / 13.27B (+21.0%)</td><td>81.60B (+28.9%) /  / 23.85B (+29.2%) · 순이익 근사치(EPS×주식수)</td><td>2026-07-31 </td></tr>
 </tbody></table>
 
@@ -111,8 +113,8 @@
 - VYLR: daily bars insufficient: 58 (need 127 for 126-day scan)
 
 ## 실행 결과 요약
-- 실행 시작(KST): 2026-12-23T06:05:32+09:00
-- 실행 종료(KST): 2026-12-23T06:05:35+09:00
+- 실행 시작(KST): 2026-12-23T07:05:24+09:00
+- 실행 종료(KST): 2026-12-23T07:05:26+09:00
 - 모드: after_close_daily
 - 전체 대상: 503
 - 고유 요청: 503
