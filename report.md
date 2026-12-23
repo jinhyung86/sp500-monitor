@@ -96,7 +96,7 @@
 <table><thead><tr><th>종목</th><th>회사명<br>테마</th><th>점수<br>투자의견</th><th>가격(USD)<br>목표가(USD)</th><th>기술지표</th><th>거래량<br>실적(십억 USD)</th><th>추세<br>예상(십억 USD)</th><th>기간<br>실적기준일</th></tr></thead><tbody>
 <tr><td rowspan="2">UHS</td><td>Universal Health Services</td><td>88.4점</td><td>수익률 9.75%</td><td rowspan="2">위치 95.4% · 상단 193.91</td><td>거래량 1.49x</td><td>일평균 +0.991%</td><td>10일</td></tr>
 <tr><td>헬스케어</td><td>Buy · 매수 7/20 · 매수비율 35.0%</td><td>196.18 · 여력 1.8%</td><td>17.36B / 1.99B (+11.5%) / 1.49B (+8.6%)</td><td>19.45B (+12.0%) /  / 1.15B (+5.9%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
-<tr><td rowspan="2">AVGO</td><td>브로드컴</td><td>85.3점</td><td>수익률 22.94%</td><td rowspan="2">위치 88.8% · 상단 403.00</td><td>거래량 1.43x</td><td>일평균 +2.560%</td><td>10일</td></tr>
+<tr><td rowspan="2">AVGO</td><td>브로드컴</td><td>85.4점</td><td>수익률 22.94%</td><td rowspan="2">위치 88.8% · 상단 403.00</td><td>거래량 1.43x</td><td>일평균 +2.560%</td><td>10일</td></tr>
 <tr><td>반도체</td><td>Strong_buy · 매수 47/50 · 매수비율 94.0%</td><td>502.07 · 여력 29.1%</td><td>63.89B / 26.07B (+40.8%) / 23.13B (+36.2%)</td><td>280.28B (+338.7%) /  / 146.49B (+52.3%) · 순이익 근사치(EPS×주식수)</td><td>2025-10-31 </td></tr>
 </tbody></table>
 
@@ -113,8 +113,8 @@
 - VYLR: daily bars insufficient: 58 (need 127 for 126-day scan)
 
 ## 실행 결과 요약
-- 실행 시작(KST): 2026-12-23T11:05:26+09:00
-- 실행 종료(KST): 2026-12-23T11:05:27+09:00
+- 실행 시작(KST): 2026-12-23T12:05:21+09:00
+- 실행 종료(KST): 2026-12-23T12:05:23+09:00
 - 모드: after_close_daily
 - 전체 대상: 503
 - 고유 요청: 503
