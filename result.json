@@ -1,13 +1,13 @@
 {
   "run": {
-    "started_utc": "2026-12-23T16:05:29+00:00",
-    "finished_utc": "2026-12-23T16:05:32+00:00",
-    "started_kst": "2026-12-24T01:05:29+09:00",
-    "finished_kst": "2026-12-24T01:05:32+09:00",
-    "started_et": "2026-12-23T11:05:29-05:00",
+    "started_utc": "2026-12-23T17:05:25+00:00",
+    "finished_utc": "2026-12-23T17:05:28+00:00",
+    "started_kst": "2026-12-24T02:05:25+09:00",
+    "finished_kst": "2026-12-24T02:05:28+09:00",
+    "started_et": "2026-12-23T12:05:25-05:00",
     "mode": "intraday_delayed_sip",
     "market_open_estimate": true,
-    "historical_data_end_utc": "2026-12-23T15:49:29+00:00"
+    "historical_data_end_utc": "2026-12-23T16:49:25+00:00"
   },
   "sources": {
     "constituents": "wikipedia",
@@ -3632,7 +3632,7 @@
       "analyst_buy_count": 1,
       "analyst_buy_pct": 25.0,
       "analyst_total": 4,
-      "pe": 16.239136,
+      "pe": 16.282728,
       "price_target_usd": 564.6667,
       "revenue_usd": 371444000000.0,
       "net_income_usd": 66968000000.0,
@@ -4070,7 +4070,7 @@
       "analyst_buy_count": 18,
       "analyst_buy_pct": 75.0,
       "analyst_total": 24,
-      "pe": 16.141766,
+      "pe": 16.166384,
       "price_target_usd": 116.09091,
       "revenue_usd": 23921000000.0,
       "net_income_usd": 8852000000.0,
