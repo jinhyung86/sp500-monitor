@@ -1,13 +1,13 @@
 {
   "run": {
-    "started_utc": "2026-12-23T17:05:25+00:00",
-    "finished_utc": "2026-12-23T17:05:28+00:00",
-    "started_kst": "2026-12-24T02:05:25+09:00",
-    "finished_kst": "2026-12-24T02:05:28+09:00",
-    "started_et": "2026-12-23T12:05:25-05:00",
+    "started_utc": "2026-12-23T18:05:26+00:00",
+    "finished_utc": "2026-12-23T18:05:33+00:00",
+    "started_kst": "2026-12-24T03:05:26+09:00",
+    "finished_kst": "2026-12-24T03:05:33+09:00",
+    "started_et": "2026-12-23T13:05:26-05:00",
     "mode": "intraday_delayed_sip",
     "market_open_estimate": true,
-    "historical_data_end_utc": "2026-12-23T16:49:25+00:00"
+    "historical_data_end_utc": "2026-12-23T17:49:26+00:00"
   },
   "sources": {
     "constituents": "wikipedia",
@@ -109,8 +109,8 @@
       "10d": 2,
       "20d": 1
     },
-    "candidate_price_breakouts": 8,
-    "candidate_volume_validations": 7,
+    "candidate_price_breakouts": 11,
+    "candidate_volume_validations": 8,
     "data_shortage_count": 1,
     "data_shortage_symbols": [
       "VYLR"
@@ -120,7 +120,7 @@
     "http_requests": {
       "daily": 14,
       "snapshots": 7,
-      "intraday_5m": 13
+      "intraday_5m": 15
     }
   },
   "confirmed_signals": [],
@@ -3632,7 +3632,7 @@
       "analyst_buy_count": 1,
       "analyst_buy_pct": 25.0,
       "analyst_total": 4,
-      "pe": 16.282728,
+      "pe": 16.229311,
       "price_target_usd": 564.6667,
       "revenue_usd": 371444000000.0,
       "net_income_usd": 66968000000.0,
@@ -4070,7 +4070,7 @@
       "analyst_buy_count": 18,
       "analyst_buy_pct": 75.0,
       "analyst_total": 24,
-      "pe": 16.166384,
+      "pe": 16.160866,
       "price_target_usd": 116.09091,
       "revenue_usd": 23921000000.0,
       "net_income_usd": 8852000000.0,
@@ -4165,16 +4165,16 @@
       "analyst_buy_count": 12,
       "analyst_buy_pct": 92.3,
       "analyst_total": 13,
-      "price_target_usd": 74.18182,
+      "price_target_usd": 74.63636,
       "revenue_usd": 3587300000.0,
       "operating_income_usd": 611300000.0,
       "net_income_usd": 424000000.0,
       "statement_period": "2025-12-31",
       "financial_source": "Yahoo Finance annual income statement (unofficial)",
-      "estimated_revenue_usd": 4177495480.0,
+      "estimated_revenue_usd": 4171517110.0,
       "estimate_period": "+1y",
       "estimate_source": "Yahoo Finance analyst revenue estimates (unofficial)",
-      "estimated_net_income_usd": 924197743.3915201,
+      "estimated_net_income_usd": 931487670.82332,
       "estimated_net_income_method": "EPS consensus x current shares (approximation)",
       "analyst_count_source": "Yahoo Finance recommendation trend (unofficial)",
       "analyst_consensus": "Strong_buy",
@@ -4325,7 +4325,7 @@
     "missing_actuals": 2,
     "missing_forecasts": 0,
     "sec_companyfacts_requests_this_run": 0,
-    "yahoo_symbol_requests_this_run": 2,
+    "yahoo_symbol_requests_this_run": 3,
     "fmp_requests_this_run": 0,
     "cache_stocks": 171,
     "errors": [
