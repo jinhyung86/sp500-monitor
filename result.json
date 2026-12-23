@@ -1,13 +1,13 @@
 {
   "run": {
-    "started_utc": "2026-12-23T06:05:37+00:00",
-    "finished_utc": "2026-12-23T06:05:39+00:00",
-    "started_kst": "2026-12-23T15:05:37+09:00",
-    "finished_kst": "2026-12-23T15:05:39+09:00",
-    "started_et": "2026-12-23T01:05:37-05:00",
+    "started_utc": "2026-12-23T07:05:38+00:00",
+    "finished_utc": "2026-12-23T07:05:40+00:00",
+    "started_kst": "2026-12-23T16:05:38+09:00",
+    "finished_kst": "2026-12-23T16:05:40+09:00",
+    "started_et": "2026-12-23T02:05:38-05:00",
     "mode": "after_close_daily",
     "market_open_estimate": false,
-    "historical_data_end_utc": "2026-12-23T05:49:37+00:00"
+    "historical_data_end_utc": "2026-12-23T06:49:38+00:00"
   },
   "sources": {
     "constituents": "wikipedia",
