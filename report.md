@@ -106,7 +106,7 @@
 ### 최근 5거래일: 1종목
 
 <table><thead><tr><th>종목</th><th>회사명<br>테마</th><th>점수<br>투자의견</th><th>가격(USD)<br>목표가(USD)</th><th>기술지표</th><th>거래량<br>실적(십억 USD)</th><th>추세<br>예상(십억 USD)</th><th>기간<br>실적기준일</th></tr></thead><tbody>
-<tr><td rowspan="2">GE</td><td>GE 에어로스페이스</td><td>85.3점</td><td>수익률 7.30%</td><td rowspan="2">위치 99.2% · 상단 356.47</td><td>거래량 1.21x</td><td>일평균 +1.650%</td><td>5일</td></tr>
+<tr><td rowspan="2">GE</td><td>GE 에어로스페이스</td><td>85.2점</td><td>수익률 7.30%</td><td rowspan="2">위치 99.2% · 상단 356.47</td><td>거래량 1.21x</td><td>일평균 +1.650%</td><td>5일</td></tr>
 <tr><td>항공우주·방산</td><td>Strong_buy · 매수 20/24 · 매수비율 83.3%</td><td>377.68 · 여력 6.1%</td><td>45.85B / 8.68B (+18.9%) / 8.70B (+19.0%)</td><td>56.81B (+23.9%) /  / 10.31B (+18.1%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
 </tbody></table>
 
@@ -138,8 +138,8 @@
 - VYLR: daily bars insufficient: 59 (need 127 for 126-day scan)
 
 ## 실행 결과 요약
-- 실행 시작(KST): 2026-12-24T17:05:25+09:00
-- 실행 종료(KST): 2026-12-24T17:05:27+09:00
+- 실행 시작(KST): 2026-12-24T18:05:24+09:00
+- 실행 종료(KST): 2026-12-24T18:05:25+09:00
 - 모드: after_close_daily
 - 전체 대상: 503
 - 고유 요청: 503
