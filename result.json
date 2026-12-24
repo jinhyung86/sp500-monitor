@@ -1,13 +1,13 @@
 {
   "run": {
-    "started_utc": "2026-12-24T19:05:41+00:00",
-    "finished_utc": "2026-12-24T19:05:50+00:00",
-    "started_kst": "2026-12-25T04:05:41+09:00",
-    "finished_kst": "2026-12-25T04:05:50+09:00",
-    "started_et": "2026-12-24T14:05:41-05:00",
+    "started_utc": "2026-12-24T20:05:29+00:00",
+    "finished_utc": "2026-12-24T20:05:38+00:00",
+    "started_kst": "2026-12-25T05:05:29+09:00",
+    "finished_kst": "2026-12-25T05:05:38+09:00",
+    "started_et": "2026-12-24T15:05:29-05:00",
     "mode": "intraday_delayed_sip",
     "market_open_estimate": true,
-    "historical_data_end_utc": "2026-12-24T18:49:41+00:00"
+    "historical_data_end_utc": "2026-12-24T19:49:29+00:00"
   },
   "sources": {
     "constituents": "wikipedia",
@@ -109,8 +109,8 @@
       "10d": 5,
       "20d": 1
     },
-    "candidate_price_breakouts": 30,
-    "candidate_volume_validations": 22,
+    "candidate_price_breakouts": 33,
+    "candidate_volume_validations": 23,
     "data_shortage_count": 1,
     "data_shortage_symbols": [
       "VYLR"
@@ -120,7 +120,7 @@
     "http_requests": {
       "daily": 14,
       "snapshots": 7,
-      "intraday_5m": 41
+      "intraday_5m": 43
     }
   },
   "confirmed_signals": [
@@ -145,40 +145,10 @@
       "volume_ratio": 3.16843443047444,
       "confirmed": true,
       "strong": true,
-      "signal_key": "UHS:21:197.3500:2026-12-24T13:00-05:00",
-      "quality_score": 58.7,
-      "sector": "Health Care",
-      "industry": "Health Care Facilities"
+      "signal_key": "UHS:21:197.3500:2026-12-24T13:00-05:00"
     }
   ],
-  "new_breakout_signals": [
-    {
-      "period": 21,
-      "box_high": 197.35,
-      "box_low": 169.86,
-      "box_width": 0.16183916166254542,
-      "first_close": 183.2,
-      "last_close": 195.48,
-      "first_last_move": 0.06703056768558957,
-      "valid_box": true,
-      "price": 198.05,
-      "prev_close": 195.48,
-      "symbol": "UHS",
-      "name": "Universal Health Services",
-      "mode": "intraday",
-      "last_5m_time_et": "2026-12-24T13:00-05:00",
-      "current_cum_volume": 642091.0,
-      "prior_session_count": 20,
-      "same_time_avg_volume": 202652.45,
-      "volume_ratio": 3.16843443047444,
-      "confirmed": true,
-      "strong": true,
-      "signal_key": "UHS:21:197.3500:2026-12-24T13:00-05:00",
-      "quality_score": 58.7,
-      "sector": "Health Care",
-      "industry": "Health Care Facilities"
-    }
-  ],
+  "new_breakout_signals": [],
   "upper_box_watch_candidates": [
     {
       "period": 42,
