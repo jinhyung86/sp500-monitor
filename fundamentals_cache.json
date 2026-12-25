@@ -504,8 +504,8 @@
         "analyst_buy_count": 10,
         "analyst_total": 16,
         "analyst_buy_pct": 62.5,
-        "price_target_usd": 99.35714,
-        "pe": 100.03371,
+        "price_target_usd": 98.85714,
+        "pe": 101.38203,
         "pb": null,
         "ps": null,
         "revenue_usd": 8325000000.0,
@@ -525,7 +525,7 @@
         "estimated_net_income_method": "EPS consensus x current shares (approximation)"
       },
       "sec_at": 1794383404.9407027,
-      "yahoo_at": 1797613538.1427073
+      "yahoo_at": 1798221932.8634703
     },
     "SPG": {
       "data": {
@@ -4496,7 +4496,7 @@
         "source": "SEC EDGAR / Yahoo Finance"
       },
       "sec_at": 0,
-      "yahoo_at": 1798218335.382664
+      "yahoo_at": 1798221932.8634703
     },
     "CEG": {
       "data": {
