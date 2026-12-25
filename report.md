@@ -92,17 +92,25 @@
 ※ 각 종목 첫 줄은 기술적 지표, 둘째 줄은 테마·애널리스트·재무정보입니다. 실적/예상 값은 매출·영업이익·순이익 순서이며 단위는 십억 USD입니다. 목표가 상승여력은 해당 후보 종가 기준입니다. 데이터가 없으면 공백으로 표시합니다.
 
 ## 실패/누락
-- VYLR: daily bars insufficient: 60 (need 127 for 126-day scan)
+- INVH: 5m validation: no current-session 5m bars (latest=2026-12-24)
+- MA: 5m validation: no current-session 5m bars (latest=2026-12-24)
+- PLD: 5m validation: no current-session 5m bars (latest=2026-12-24)
+- ROL: 5m validation: no current-session 5m bars (latest=2026-12-24)
+- TMO: 5m validation: no current-session 5m bars (latest=2026-12-24)
+- V: 5m validation: no current-session 5m bars (latest=2026-12-24)
+- VMRK: 5m validation: no current-session 5m bars (latest=2026-12-24)
+- VTR: 5m validation: no current-session 5m bars (latest=2026-12-24)
+- VYLR: daily bars insufficient: 60 (need 126 for 126-day scan)
 
 ## 실행 결과 요약
-- 실행 시작(KST): 2026-12-25T23:05:25+09:00
-- 실행 종료(KST): 2026-12-25T23:05:27+09:00
-- 모드: after_close_daily
+- 실행 시작(KST): 2026-12-26T00:05:23+09:00
+- 실행 종료(KST): 2026-12-26T00:05:26+09:00
+- 모드: intraday_delayed_sip
 - 전체 대상: 503
 - 고유 요청: 503
 - 상단돌파 계산 완료(21 / 42 / 63 / 126): 503 / 503 / 502 / 502
 - 하단후보 계산 완료(21 / 42 / 63 / 126): 503 / 503 / 502 / 502
-- 후보 5분봉 검증: 0
+- 후보 5분봉 검증: 8
 - 자료부족: 1
 - 미요청: 0
 
