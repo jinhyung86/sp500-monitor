@@ -1,13 +1,13 @@
 {
   "run": {
-    "started_utc": "2026-12-25T18:05:27+00:00",
-    "finished_utc": "2026-12-25T18:05:32+00:00",
-    "started_kst": "2026-12-26T03:05:27+09:00",
-    "finished_kst": "2026-12-26T03:05:32+09:00",
-    "started_et": "2026-12-25T13:05:27-05:00",
+    "started_utc": "2026-12-25T19:05:41+00:00",
+    "finished_utc": "2026-12-25T19:05:44+00:00",
+    "started_kst": "2026-12-26T04:05:41+09:00",
+    "finished_kst": "2026-12-26T04:05:44+09:00",
+    "started_et": "2026-12-25T14:05:41-05:00",
     "mode": "intraday_delayed_sip",
     "market_open_estimate": true,
-    "historical_data_end_utc": "2026-12-25T17:49:27+00:00"
+    "historical_data_end_utc": "2026-12-25T18:49:41+00:00"
   },
   "sources": {
     "constituents": "wikipedia",
@@ -3963,7 +3963,7 @@
     "missing_actuals": 1,
     "missing_forecasts": 0,
     "sec_companyfacts_requests_this_run": 0,
-    "yahoo_symbol_requests_this_run": 2,
+    "yahoo_symbol_requests_this_run": 1,
     "fmp_requests_this_run": 0,
     "cache_stocks": 192,
     "errors": [
