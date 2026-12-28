@@ -1,13 +1,13 @@
 {
   "run": {
-    "started_utc": "2026-12-28T22:05:27+00:00",
-    "finished_utc": "2026-12-28T22:05:28+00:00",
-    "started_kst": "2026-12-29T07:05:27+09:00",
-    "finished_kst": "2026-12-29T07:05:28+09:00",
-    "started_et": "2026-12-28T17:05:27-05:00",
+    "started_utc": "2026-12-28T23:05:36+00:00",
+    "finished_utc": "2026-12-28T23:05:39+00:00",
+    "started_kst": "2026-12-29T08:05:36+09:00",
+    "finished_kst": "2026-12-29T08:05:39+09:00",
+    "started_et": "2026-12-28T18:05:36-05:00",
     "mode": "after_close_daily",
     "market_open_estimate": false,
-    "historical_data_end_utc": "2026-12-28T21:49:27+00:00"
+    "historical_data_end_utc": "2026-12-28T22:49:36+00:00"
   },
   "sources": {
     "constituents": "wikipedia",
@@ -142,7 +142,7 @@
       "recent_5_return_pct": 6.253,
       "ma5_above_ma20": true,
       "ma5_rising": true,
-      "volume_growth_ratio": 1.267,
+      "volume_growth_ratio": 1.272,
       "watch_score": 92.2,
       "symbol": "TPR",
       "name": "태피스트리",
@@ -187,16 +187,16 @@
       "close": 27.51,
       "box_position": 0.14058956916099796,
       "up_avg_volume": 3181778.0,
-      "down_avg_volume": 2271754.6666666665,
-      "up_down_volume_ratio": 1.4005816942674563,
-      "up_down_volume_ratio_ex_max_day": 1.2659442308995137,
+      "down_avg_volume": 2286731.1666666665,
+      "up_down_volume_ratio": 1.3914088574906818,
+      "up_down_volume_ratio_ex_max_day": 1.2576531759427985,
       "fresh_support_break": false,
       "persistent_downtrend": false,
       "trend_guard_pass": true,
       "qualifies": true,
       "symbol": "BF.B",
       "name": "Brown–Forman",
-      "quality_score": 42.6,
+      "quality_score": 42.1,
       "sector": "Consumer Staples",
       "industry": "Distillers & Vintners"
     }
@@ -2828,7 +2828,7 @@
     "missing_actuals": 0,
     "missing_forecasts": 0,
     "sec_companyfacts_requests_this_run": 0,
-    "yahoo_symbol_requests_this_run": 1,
+    "yahoo_symbol_requests_this_run": 0,
     "fmp_requests_this_run": 0,
     "cache_stocks": 192,
     "errors": [

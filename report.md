@@ -10,7 +10,7 @@
 ## 박스권 하단 후보
 
 <table><thead><tr><th>종목</th><th>회사명<br>테마</th><th>점수<br>투자의견</th><th>가격(USD)<br>목표가(USD)</th><th>기술지표</th><th>거래량<br>실적(십억 USD)</th><th>추세<br>예상(십억 USD)</th><th>기간<br>실적기준일</th></tr></thead><tbody>
-<tr><td rowspan="2">BF.B</td><td>Brown–Forman</td><td>42.6점 · 하단 감시</td><td>27.51</td><td rowspan="2">위치 14.1%</td><td>상승/하락 1.40x</td><td>최대일 제외 1.27x</td><td>21일</td></tr>
+<tr><td rowspan="2">BF.B</td><td>Brown–Forman</td><td>42.1점 · 하단 감시</td><td>27.51</td><td rowspan="2">위치 14.1%</td><td>상승/하락 1.39x</td><td>최대일 제외 1.26x</td><td>21일</td></tr>
 <tr><td>필수소비재</td><td>Hold · 매수 2/18 · 매수비율 11.1%</td><td>28.96 · 여력 5.3%</td><td>3.93B / 1.15B (+29.3%) / 0.71B (+18.2%)</td><td>3.94B (+0.2%) /  / 0.49B (+12.4%) · 순이익 근사치(EPS×주식수)</td><td>2026-04-30 </td></tr>
 </tbody></table>
 
@@ -49,8 +49,8 @@
 - VYLR: daily bars insufficient: 61 (need 127 for 126-day scan)
 
 ## 실행 결과 요약
-- 실행 시작(KST): 2026-12-29T07:05:27+09:00
-- 실행 종료(KST): 2026-12-29T07:05:28+09:00
+- 실행 시작(KST): 2026-12-29T08:05:36+09:00
+- 실행 종료(KST): 2026-12-29T08:05:39+09:00
 - 모드: after_close_daily
 - 전체 대상: 503
 - 고유 요청: 503
