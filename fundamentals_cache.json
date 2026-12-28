@@ -659,17 +659,17 @@
         "analyst_buy_count": 17,
         "analyst_total": 22,
         "analyst_buy_pct": 77.3,
-        "price_target_usd": 163.55,
-        "pe": 17.431875,
+        "price_target_usd": 164.0,
+        "pe": 16.821335,
         "pb": null,
         "ps": null,
         "revenue_usd": 8004200000.0,
         "operating_income_usd": 1914400000.0,
         "net_income_usd": 1527700000.0,
         "statement_period": "2026-06-30",
-        "estimated_revenue_usd": 9044768840.0,
+        "estimated_revenue_usd": 9055447250.0,
         "estimated_operating_income_usd": null,
-        "estimated_net_income_usd": 1802748006.38592,
+        "estimated_net_income_usd": 1818825020.92368,
         "estimate_period": "+1y",
         "source": "Financial Modeling Prep",
         "fetched_utc": "2026-11-11T07:35:05+00:00",
@@ -680,7 +680,7 @@
         "analyst_count_source": "Yahoo Finance recommendation trend (unofficial)"
       },
       "sec_at": 1794383404.9407027,
-      "yahoo_at": 1794385564.450494
+      "yahoo_at": 1798491930.1440625
     },
     "UBER": {
       "data": {
