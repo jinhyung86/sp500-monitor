@@ -4319,8 +4319,8 @@
         "analyst_buy_count": 31,
         "analyst_buy_pct": 91.2,
         "analyst_total": 34,
-        "pe": 70.93827,
-        "price_target_usd": 222.45454,
+        "pe": 74.12237,
+        "price_target_usd": 221.90909,
         "revenue_usd": 6112692000.0,
         "operating_income_usd": 922135000.0,
         "net_income_usd": 1308589000.0,
@@ -4337,7 +4337,7 @@
         "source": "SEC EDGAR / Yahoo Finance"
       },
       "sec_at": 0,
-      "yahoo_at": 1797887130.3869872
+      "yahoo_at": 1798495528.5976303
     },
     "ORCL": {
       "data": {
