@@ -5259,7 +5259,7 @@
         "analyst_buy_count": 5,
         "analyst_buy_pct": 29.4,
         "analyst_total": 17,
-        "pe": 18.810066,
+        "pe": 18.857143,
         "price_target_usd": 65.73333,
         "revenue_usd": 4246300000.0,
         "statement_period": "2026-10-31",
@@ -5275,7 +5275,7 @@
         "source": "SEC EDGAR / Yahoo Finance"
       },
       "sec_at": 0,
-      "yahoo_at": 1798650339.871406
+      "yahoo_at": 1798653928.1569812
     },
     "MCD": {
       "data": {
