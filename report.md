@@ -4,7 +4,7 @@
 ## 신규 상단 돌파 신호
 
 <table><thead><tr><th>종목</th><th>회사명<br>테마</th><th>점수<br>투자의견</th><th>가격(USD)<br>목표가(USD)</th><th>기술지표</th><th>거래량<br>실적(십억 USD)</th><th>추세<br>예상(십억 USD)</th><th>기간<br>실적기준일</th></tr></thead><tbody>
-<tr><td rowspan="2">ABT</td><td>애보트 래버러토리스</td><td>72.7점 · 상단돌파</td><td>111.30</td><td rowspan="2">상단 108.88</td><td>거래량 1.98x</td><td>-</td><td>21일</td></tr>
+<tr><td rowspan="2">ABT</td><td>애보트 래버러토리스</td><td>69.6점 · 상단돌파</td><td>111.37</td><td rowspan="2">상단 108.88</td><td>거래량 1.91x</td><td>-</td><td>21일</td></tr>
 <tr><td>의료기기</td><td>Buy · 매수 24/29 · 매수비율 82.8%</td><td>119.35 · 여력 7.2%</td><td>44.33B / 8.05B (+18.2%) / 6.52B (+14.7%)</td><td>53.46B (+20.6%) /  / 10.27B (+19.2%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
 </tbody></table>
 
@@ -56,8 +56,8 @@
 - VYLR: daily bars insufficient: 62 (need 126 for 126-day scan)
 
 ## 실행 결과 요약
-- 실행 시작(KST): 2026-12-31T04:05:26+09:00
-- 실행 종료(KST): 2026-12-31T04:05:28+09:00
+- 실행 시작(KST): 2026-12-31T05:05:30+09:00
+- 실행 종료(KST): 2026-12-31T05:05:32+09:00
 - 모드: intraday_delayed_sip
 - 전체 대상: 503
 - 고유 요청: 503
