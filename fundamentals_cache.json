@@ -2646,20 +2646,20 @@
       "data": {
         "sector": "Industrials",
         "industry": "Building Products & Equipment",
-        "analyst_buy_count": 2,
-        "analyst_buy_pct": 11.1,
+        "analyst_buy_count": 3,
+        "analyst_buy_pct": 16.7,
         "analyst_total": 18,
-        "pe": 16.189838,
-        "price_target_usd": 369.6154,
+        "pe": 15.550881,
+        "price_target_usd": 377.07693,
         "revenue_usd": 5195300000.0,
         "operating_income_usd": 1053200000.0,
         "net_income_usd": 805800000.0,
         "statement_period": "2025-12-31",
         "financial_source": "Yahoo Finance annual income statement (unofficial)",
-        "estimated_revenue_usd": 5792551420.0,
+        "estimated_revenue_usd": 5784640730.0,
         "estimate_period": "+1y",
         "estimate_source": "Yahoo Finance analyst revenue estimates (unofficial)",
-        "estimated_net_income_usd": 796260412.11063,
+        "estimated_net_income_usd": 788160881.90276,
         "estimated_net_income_method": "EPS consensus x current shares (approximation)",
         "analyst_count_source": "Yahoo Finance recommendation trend (unofficial)",
         "analyst_consensus": "Hold",
@@ -2667,7 +2667,7 @@
         "source": "SEC EDGAR / Yahoo Finance"
       },
       "sec_at": 0,
-      "yahoo_at": 1796331922.7957735
+      "yahoo_at": 1798664728.2713737
     },
     "ULTA": {
       "data": {
@@ -5259,7 +5259,7 @@
         "analyst_buy_count": 5,
         "analyst_buy_pct": 29.4,
         "analyst_total": 17,
-        "pe": 18.925325,
+        "pe": 18.935066,
         "price_target_usd": 65.73333,
         "revenue_usd": 4246300000.0,
         "statement_period": "2026-10-31",
@@ -5275,7 +5275,7 @@
         "source": "SEC EDGAR / Yahoo Finance"
       },
       "sec_at": 0,
-      "yahoo_at": 1798661132.4116495
+      "yahoo_at": 1798664728.2713737
     },
     "MCD": {
       "data": {
@@ -5303,6 +5303,87 @@
       },
       "sec_at": 0,
       "yahoo_at": 1798578329.8999093
+    },
+    "BKNG": {
+      "data": {
+        "sector": "Consumer Cyclical",
+        "industry": "Travel Services",
+        "analyst_buy_count": 30,
+        "analyst_buy_pct": 81.1,
+        "analyst_total": 37,
+        "pe": 15.919739,
+        "price_target_usd": 213.42857,
+        "revenue_usd": 26917000000.0,
+        "operating_income_usd": 9282000000.0,
+        "net_income_usd": 5404000000.0,
+        "statement_period": "2025-12-31",
+        "financial_source": "Yahoo Finance annual income statement (unofficial)",
+        "estimated_revenue_usd": 31472984190.0,
+        "estimate_period": "+1y",
+        "estimate_source": "Yahoo Finance analyst revenue estimates (unofficial)",
+        "estimated_net_income_usd": 9096730665.2469,
+        "estimated_net_income_method": "EPS consensus x current shares (approximation)",
+        "analyst_count_source": "Yahoo Finance recommendation trend (unofficial)",
+        "analyst_consensus": "Buy",
+        "market_source": "Yahoo Finance (unofficial)",
+        "source": "SEC EDGAR / Yahoo Finance"
+      },
+      "sec_at": 0,
+      "yahoo_at": 1798664728.2713737
+    },
+    "CSGP": {
+      "data": {
+        "sector": "Real Estate",
+        "industry": "Real Estate Services",
+        "analyst_buy_count": 12,
+        "analyst_buy_pct": 54.5,
+        "analyst_total": 22,
+        "pe": 72.0,
+        "price_target_usd": 35.66667,
+        "revenue_usd": 3247000000.0,
+        "operating_income_usd": -72000000.0,
+        "net_income_usd": 7000000.0,
+        "statement_period": "2025-12-31",
+        "financial_source": "Yahoo Finance annual income statement (unofficial)",
+        "estimated_revenue_usd": 4189710900.0,
+        "estimate_period": "+1y",
+        "estimate_source": "Yahoo Finance analyst revenue estimates (unofficial)",
+        "estimated_net_income_usd": 710435183.66256,
+        "estimated_net_income_method": "EPS consensus x current shares (approximation)",
+        "analyst_count_source": "Yahoo Finance recommendation trend (unofficial)",
+        "analyst_consensus": "Buy",
+        "market_source": "Yahoo Finance (unofficial)",
+        "source": "SEC EDGAR / Yahoo Finance"
+      },
+      "sec_at": 0,
+      "yahoo_at": 1798664728.2713737
+    },
+    "NEM": {
+      "data": {
+        "sector": "Basic Materials",
+        "industry": "Gold",
+        "analyst_buy_count": 13,
+        "analyst_buy_pct": 86.7,
+        "analyst_total": 15,
+        "pe": 12.150812,
+        "price_target_usd": 131.9857,
+        "revenue_usd": 22669000000.0,
+        "operating_income_usd": 11023000000.0,
+        "net_income_usd": 7085000000.0,
+        "statement_period": "2025-12-31",
+        "financial_source": "Yahoo Finance annual income statement (unofficial)",
+        "estimated_revenue_usd": 27310663870.0,
+        "estimate_period": "+1y",
+        "estimate_source": "Yahoo Finance analyst revenue estimates (unofficial)",
+        "estimated_net_income_usd": 10337893804.380001,
+        "estimated_net_income_method": "EPS consensus x current shares (approximation)",
+        "analyst_count_source": "Yahoo Finance recommendation trend (unofficial)",
+        "analyst_consensus": "Buy",
+        "market_source": "Yahoo Finance (unofficial)",
+        "source": "SEC EDGAR / Yahoo Finance"
+      },
+      "sec_at": 0,
+      "yahoo_at": 1798664728.2713737
     }
   }
 }
