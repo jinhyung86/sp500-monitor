@@ -1,13 +1,13 @@
 {
   "run": {
-    "started_utc": "2026-12-30T04:05:26+00:00",
-    "finished_utc": "2026-12-30T04:05:28+00:00",
-    "started_kst": "2026-12-30T13:05:26+09:00",
-    "finished_kst": "2026-12-30T13:05:28+09:00",
-    "started_et": "2026-12-29T23:05:26-05:00",
+    "started_utc": "2026-12-30T05:05:27+00:00",
+    "finished_utc": "2026-12-30T05:05:29+00:00",
+    "started_kst": "2026-12-30T14:05:27+09:00",
+    "finished_kst": "2026-12-30T14:05:29+09:00",
+    "started_et": "2026-12-30T00:05:27-05:00",
     "mode": "after_close_daily",
     "market_open_estimate": false,
-    "historical_data_end_utc": "2026-12-30T03:49:26+00:00"
+    "historical_data_end_utc": "2026-12-30T04:49:27+00:00"
   },
   "sources": {
     "constituents": "wikipedia",
@@ -265,9 +265,9 @@
       "close": 58.06,
       "box_position": 0.24202626641651023,
       "up_avg_volume": 3623070.3333333335,
-      "down_avg_volume": 2665870.090909091,
-      "up_down_volume_ratio": 1.359057347050931,
-      "up_down_volume_ratio_ex_max_day": 1.5540000606204099,
+      "down_avg_volume": 2665872.272727273,
+      "up_down_volume_ratio": 1.359056234763572,
+      "up_down_volume_ratio_ex_max_day": 1.5539984609294428,
       "fresh_support_break": false,
       "persistent_downtrend": false,
       "trend_guard_pass": true,
