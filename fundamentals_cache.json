@@ -1334,17 +1334,17 @@
         "analyst_buy_count": 18,
         "analyst_buy_pct": 78.3,
         "analyst_total": 23,
-        "pe": 24.76481,
-        "price_target_usd": 179.30435,
+        "pe": 26.892279,
+        "price_target_usd": 179.21739,
         "revenue_usd": 16232763000.0,
         "operating_income_usd": 794961000.0,
         "net_income_usd": 587081000.0,
         "statement_period": "2025-12-31",
         "financial_source": "Yahoo Finance annual income statement (unofficial)",
-        "estimated_revenue_usd": 20359101310.0,
+        "estimated_revenue_usd": 20247113980.0,
         "estimate_period": "+1y",
         "estimate_source": "Yahoo Finance analyst revenue estimates (unofficial)",
-        "estimated_net_income_usd": 865881070.77925,
+        "estimated_net_income_usd": 871405675.1904,
         "estimated_net_income_method": "EPS consensus x current shares (approximation)",
         "analyst_count_source": "Yahoo Finance recommendation trend (unofficial)",
         "analyst_consensus": "Buy",
@@ -1352,7 +1352,7 @@
         "source": "SEC EDGAR / Yahoo Finance"
       },
       "sec_at": 0,
-      "yahoo_at": 1795122324.6809094
+      "yahoo_at": 1798733118.525546
     },
     "DIS": {
       "data": {
@@ -5259,7 +5259,7 @@
         "analyst_buy_count": 5,
         "analyst_buy_pct": 29.4,
         "analyst_total": 17,
-        "pe": 18.93182,
+        "pe": 18.79708,
         "price_target_usd": 65.73333,
         "revenue_usd": 4246300000.0,
         "statement_period": "2026-10-31",
@@ -5275,7 +5275,7 @@
         "source": "SEC EDGAR / Yahoo Finance"
       },
       "sec_at": 0,
-      "yahoo_at": 1798729527.8022215
+      "yahoo_at": 1798733118.525546
     },
     "MCD": {
       "data": {
