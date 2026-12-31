@@ -4,8 +4,7 @@
 ## 신규 상단 돌파 신호
 
 <table><thead><tr><th>종목</th><th>회사명<br>테마</th><th>점수<br>투자의견</th><th>가격(USD)<br>목표가(USD)</th><th>기술지표</th><th>거래량<br>실적(십억 USD)</th><th>추세<br>예상(십억 USD)</th><th>기간<br>실적기준일</th></tr></thead><tbody>
-<tr><td rowspan="2">FCX</td><td>Freeport-McMoRan</td><td>83.3점 · 상단돌파 · 강함</td><td>56.30</td><td rowspan="2">상단 54.75</td><td>거래량 3.49x</td><td>-</td><td>21일</td></tr>
-<tr><td>소재</td><td>매수 18/23 · 매수비율 78.3%</td><td>73.68 · 여력 30.9%</td><td>25.91B / 6.50B (+25.1%) / 2.20B (+8.5%)</td><td>35.94B (+38.7%) /  / 5.83B (+16.2%) · 순이익 근사치(EPS×주식수)</td><td>2025-12-31 </td></tr>
+<tr><td colspan="8">없음</td></tr>
 </tbody></table>
 
 ## 박스권 하단 후보
@@ -54,8 +53,8 @@
 - VYLR: daily bars insufficient: 64 (need 127 for 126-day scan)
 
 ## 실행 결과 요약
-- 실행 시작(KST): 2027-01-01T06:05:35+09:00
-- 실행 종료(KST): 2027-01-01T06:05:36+09:00
+- 실행 시작(KST): 2027-01-01T07:05:37+09:00
+- 실행 종료(KST): 2027-01-01T07:05:39+09:00
 - 모드: after_close_daily
 - 전체 대상: 503
 - 고유 요청: 503
