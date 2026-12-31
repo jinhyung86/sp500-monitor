@@ -5259,7 +5259,7 @@
         "analyst_buy_count": 5,
         "analyst_buy_pct": 29.4,
         "analyst_total": 17,
-        "pe": 18.935066,
+        "pe": 18.93182,
         "price_target_usd": 65.73333,
         "revenue_usd": 4246300000.0,
         "statement_period": "2026-10-31",
@@ -5275,7 +5275,7 @@
         "source": "SEC EDGAR / Yahoo Finance"
       },
       "sec_at": 0,
-      "yahoo_at": 1798725922.7642736
+      "yahoo_at": 1798729527.8022215
     },
     "MCD": {
       "data": {
@@ -5384,6 +5384,32 @@
       },
       "sec_at": 0,
       "yahoo_at": 1798664728.2713737
+    },
+    "FCX": {
+      "data": {
+        "sector": "Basic Materials",
+        "industry": "Copper",
+        "analyst_buy_count": 18,
+        "analyst_buy_pct": 78.3,
+        "analyst_total": 23,
+        "pe": 23.987394,
+        "price_target_usd": 73.67727,
+        "revenue_usd": 25915000000.0,
+        "operating_income_usd": 6502000000.0,
+        "net_income_usd": 2204000000.0,
+        "statement_period": "2025-12-31",
+        "financial_source": "Yahoo Finance annual income statement (unofficial)",
+        "estimated_revenue_usd": 35941718200.0,
+        "estimate_period": "+1y",
+        "estimate_source": "Yahoo Finance analyst revenue estimates (unofficial)",
+        "estimated_net_income_usd": 5833345013.49782,
+        "estimated_net_income_method": "EPS consensus x current shares (approximation)",
+        "analyst_count_source": "Yahoo Finance recommendation trend (unofficial)",
+        "market_source": "Yahoo Finance (unofficial)",
+        "source": "SEC EDGAR / Yahoo Finance"
+      },
+      "sec_at": 0,
+      "yahoo_at": 1798729527.8022215
     }
   }
 }
