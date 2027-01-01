@@ -1,20 +1,20 @@
 {
   "run": {
-    "started_utc": "2027-01-01T14:05:21+00:00",
-    "finished_utc": "2027-01-01T14:05:22+00:00",
-    "started_kst": "2027-01-01T23:05:21+09:00",
-    "finished_kst": "2027-01-01T23:05:22+09:00",
-    "started_et": "2027-01-01T09:05:21-05:00",
-    "mode": "after_close_daily",
-    "market_open_estimate": false,
-    "historical_data_end_utc": "2027-01-01T13:49:21+00:00"
+    "started_utc": "2027-01-01T15:05:19+00:00",
+    "finished_utc": "2027-01-01T15:05:21+00:00",
+    "started_kst": "2027-01-02T00:05:19+09:00",
+    "finished_kst": "2027-01-02T00:05:21+09:00",
+    "started_et": "2027-01-01T10:05:19-05:00",
+    "mode": "intraday_delayed_sip",
+    "market_open_estimate": true,
+    "historical_data_end_utc": "2027-01-01T14:49:19+00:00"
   },
   "sources": {
     "constituents": "wikipedia",
     "constituent_warning": null,
     "market_data": "Alpaca Market Data",
     "historical_feed": "sip",
-    "snapshot_feed": null,
+    "snapshot_feed": "delayed_sip",
     "adjustment": "split"
   },
   "criteria": {
@@ -119,34 +119,11 @@
     "unrequested_symbols": [],
     "http_requests": {
       "daily": 14,
-      "snapshots": 0,
+      "snapshots": 7,
       "intraday_5m": 0
     }
   },
-  "confirmed_signals": [
-    {
-      "period": 21,
-      "box_high": 54.75,
-      "box_low": 47.1,
-      "box_width": 0.16242038216560517,
-      "first_close": 52.42,
-      "last_close": 50.03,
-      "first_last_move": -0.04559328500572302,
-      "valid_box": true,
-      "breakout_date": "2026-12-31",
-      "close": 56.3,
-      "prev_close": 50.03,
-      "volume": 42215137.0,
-      "avg20_volume": 12058775.75,
-      "volume_ratio": 3.5007813293152914,
-      "confirmed": true,
-      "strong": true,
-      "symbol": "FCX",
-      "name": "Freeport-McMoRan",
-      "mode": "after_close",
-      "signal_key": "FCX:21:54.7500:2026-12-31"
-    }
-  ],
+  "confirmed_signals": [],
   "new_breakout_signals": [],
   "upper_box_watch_candidates": [
     {
@@ -287,7 +264,7 @@
   "failures": [
     {
       "symbol": "VYLR",
-      "reason": "daily bars insufficient: 64 (need 127 for 126-day scan)"
+      "reason": "daily bars insufficient: 64 (need 126 for 126-day scan)"
     }
   ],
   "seen_signal_keys": [
